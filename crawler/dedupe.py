@@ -1,0 +1,81 @@
+"""Merge records of the same race found on several sources."""
+from __future__ import annotations
+
+import re
+from datetime import date
+
+from .common import Event
+
+STOP = {"the", "of", "and", "a", "run", "race", "marathon", "ultra", "trail", "edition", "season", "india", "by", "2026", "2027", "2028"}
+# Which source wins for each kind of field. Registration platforms know deadlines and prices;
+# organiser sites know their own race; calendars only fill gaps.
+RANK = {"zenmountain": 0, "district": 1, "konfhub": 1, "ifinish": 1, "mysamay": 1}
+
+
+def rank(source: str) -> int:
+    if source in RANK:
+        return RANK[source]
+    return 2 if source.startswith("organiser:") else 3
+
+
+def tokens(name: str) -> set[str]:
+    words = re.findall(r"[a-z0-9]+", name.lower())
+    return {w for w in words if w not in STOP and not re.fullmatch(r"\d+k?m?", w)} or set(words)
+
+
+def same_race(a: Event, b: Event) -> bool:
+    gap = abs((date.fromisoformat(a.start) - date.fromisoformat(b.start)).days)
+    if gap > 3:
+        return False
+    if a.state and b.state and a.state != b.state:
+        return False  # same series, different city (e.g. SBI Green Marathon Pune vs Bengaluru)
+    ca, cb = (a.city or "").lower(), (b.city or "").lower()
+    if ca and cb and ca not in cb and cb not in ca and a.state != b.state:
+        return False
+    ta, tb = tokens(a.name), tokens(b.name)
+    if not ta or not tb:
+        return False
+    overlap = len(ta & tb) / min(len(ta), len(tb))
+    if overlap >= 0.6:
+        return True
+    # same day, same city, and some shared word: likely the same race named differently
+    return gap == 0 and a.city and b.city and a.city.lower() == b.city.lower() and overlap > 0
+
+
+def merge(group: list[Event]) -> Event:
+    group = sorted(group, key=lambda e: rank(e.source))
+    best = group[0]
+    for other in group[1:]:
+        for f in ("organiser", "end", "city", "state", "regUrl", "priceFromInr"):
+            if getattr(best, f) in (None, "", []) and getattr(other, f) not in (None, "", []):
+                setattr(best, f, getattr(other, f))
+        if not best.regCloseConfirmed and other.regCloseConfirmed:
+            best.regClose, best.regCloseConfirmed, best.regCloseBasis = other.regClose, True, other.regCloseBasis
+            best.perDistanceClose = other.perDistanceClose or best.perDistanceClose
+            best.regStatus = other.regStatus
+        if len(other.distancesKm) > len(best.distancesKm):
+            best.distancesKm = other.distancesKm
+        # an organiser's own site is the best main link
+        if (other.source.startswith("organiser:") or other.source == "manual") and other.url and "zenmountain.in/event" in (best.url or ""):
+            best.url = other.url
+    best.sources = sorted({s for e in group for s in (e.sources or [e.source])}, key=rank)
+    return best
+
+
+def dedupe(events: list[Event]) -> list[Event]:
+    groups: list[list[Event]] = []
+    for ev in sorted(events, key=lambda e: (e.start, rank(e.source))):
+        for g in groups:
+            if any(same_race(ev, x) for x in g):
+                g.append(ev)
+                break
+        else:
+            groups.append([ev])
+    out = [merge(g) for g in groups]
+    ids: dict[str, int] = {}
+    for e in out:  # keep ids unique
+        n = ids.get(e.id, 0)
+        ids[e.id] = n + 1
+        if n:
+            e.id = f"{e.id}-{n + 1}"
+    return sorted(out, key=lambda e: (e.start, e.name))

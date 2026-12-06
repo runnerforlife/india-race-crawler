@@ -1,0 +1,16 @@
+{
+ "ranAt": "2026-12-06 trial (District pages and Zen Mountain fetched through the browser; parsed by this crawler)",
+ "upcomingRaces": 57,
+ "withConfirmedRegClose": 28,
+ "perSource": {
+  "district": 42,
+  "zenmountain": 17
+ },
+ "skipped": {
+  "indiarunning.com": "opt-out of AI/data crawlers",
+  "racesindia.com": "opt-out of AI crawlers",
+  "ahotu.com": "Cloudflare bot challenge",
+  "itra.run": "automated fetches refused",
+  "townscript.com": "shut down"
+ }
+}

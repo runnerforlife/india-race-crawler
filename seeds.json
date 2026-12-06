@@ -1,0 +1,26 @@
+{
+ "_comment": "Organiser websites to crawl for races and registration links. Add any organiser here; submissions can feed this list too.",
+ "organisers": [
+  "https://nebsports.in/schedule",
+  "https://thehellrace.com/",
+  "https://thejumpinggorilla.com/",
+  "https://www.wgrf.in/",
+  "https://www.vagamonultrail.in/",
+  "https://www.vtra.run/",
+  "https://dharak.sarmang.com/",
+  "https://manapasschallenge.sarmang.com/",
+  "https://ladakhumlinglachallenge.sarmang.com/",
+  "https://www.trailfemmes.com/",
+  "https://thehimalayanexpedition.in/",
+  "https://bisonultra.com/",
+  "https://jawaitrailrun.com/",
+  "https://www.godavariexpedition.in/",
+  "https://tatamumbaimarathon.procam.in/",
+  "https://vedantadelhihalfmarathon.procam.in/",
+  "https://tsw25k.impact360.org.in/",
+  "https://mysurumarathon.com/",
+  "https://www.udupimarathon.com/",
+  "https://www.kolkatafullmarathon.com/",
+  "https://newdelhimarathon.com/"
+ ]
+}

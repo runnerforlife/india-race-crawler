@@ -1,0 +1,39 @@
+name: Crawl races
+
+on:
+  schedule:
+    - cron: "30 0 * * *"   # 06:00 India time, daily
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Sources to run (comma list, blank = all)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: crawl
+  cancel-in-progress: false
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Tests
+        run: python -m unittest discover -s tests -t . -v
+      - name: Crawl
+        run: python -m crawler.run --only "${{ github.event.inputs.only }}"
+      - name: Commit results
+        run: |
+          git config user.name "race-crawler"
+          git config user.email "race-crawler@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "Crawl $(date -u +%Y-%m-%d)"
+          git push

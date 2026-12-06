@@ -1,0 +1,47 @@
+# India race crawler
+
+Finds running races across India (5K to 100 miles, road and trail) on registration platforms,
+organiser websites and race calendars, merges duplicates, and writes them in the calendar page's format.
+Standard-library Python only.
+
+## Run
+
+```
+python -m unittest discover -s tests -t .     # offline tests on saved pages
+python -m crawler.run                          # full crawl, about 20 to 40 minutes at 2 s per request per site
+python -m crawler.run --only zenmountain       # one source
+python scripts/update_page.py ../prototype/index.html   # merge results into the calendar page
+```
+
+GitHub Actions runs it daily at 06:00 India time (`.github/workflows/crawl.yml`) and commits `data/`.
+
+## Sources
+
+| Source | How | Gives |
+| --- | --- | --- |
+| Zen Mountain | JSON API | dates, places, distances, close date per distance (ticket sale end), price, places left |
+| District | events sitemap, filtered by running words, then each page's schema.org Event data | dates, venue, price, close date (offer `availabilityEnds`) |
+| KonfHub, iFinish, MySamay | followed from organiser sites; schema.org or page data | whatever the page publishes |
+| Organiser sites (`seeds.json`) | schema.org Event data plus links to registration pages; up to 12 pages per site | races and registration links; pages with no structured data go to `candidates.json` for review |
+| Ultra Race Calendar | India ultras list (schema.org ItemList) | name, date, place; used to find races and to cross-check coverage |
+
+## Rules it follows
+
+- Checks robots.txt before every fetch, identifies itself, waits 2 s between requests to the same site.
+- Never crawls sites that opt out of AI or data crawlers by name, or block bots: IndiaRunning, RacesIndia,
+  Ahotu (Cloudflare challenge), ITRA. Skipped sites are listed in `data/report.json`.
+- A close date is "confirmed" only when a platform publishes it. Sale ends on or after race day are
+  capped to the day before and marked unconfirmed. Nothing is guessed.
+
+## Output
+
+- `data/events.json`: one record per race: `id, name, organiser, start, end, city, state, terrain, distancesKm,
+  regClose, regCloseConfirmed, url` (the page's fields) plus `regUrl, priceFromInr, regStatus, regCloseBasis,
+  perDistanceClose, sources, sourceUrl`.
+- `data/candidates.json`: race-like pages without structured data, for review.
+- `data/report.json`: counts per source, skipped sites, errors.
+
+## Adding coverage
+
+Add organiser URLs to `seeds.json`. For a new registration platform, add a pattern to `PLATFORM_ROUTES`
+in `crawler/adapters/platforms.py`; pages with schema.org Event data work with no other code.

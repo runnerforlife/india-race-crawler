@@ -1,0 +1,137 @@
+"""Offline tests: parsers and merging, using pages saved from the live sites on 6 Dec 2026."""
+import unittest
+from pathlib import Path
+
+from crawler.adapters import platforms, discovery
+from crawler.common import Event, distances, parse_human_date, to_ist_date, Fetcher
+from crawler.dedupe import dedupe
+
+FIX = Path(__file__).parent / "fixtures"
+TODAY = "2026-12-06"
+
+
+class FakeFetcher(Fetcher):
+    def __init__(self, routes):
+        super().__init__(delay=0)
+        self.routes = routes
+
+    def allowed(self, url):
+        return True
+
+    def json(self, url):
+        for k, v in self.routes.items():
+            if url.endswith(k):
+                return v
+        raise KeyError(url)
+
+    def text(self, url):
+        return self.routes[url]
+
+
+class Helpers(unittest.TestCase):
+    def test_distances(self):
+        self.assertEqual(distances("100 Miles | 100 Kms | 50 Kms | 25K | 10K"), [10, 25, 50, 100, 160.9])
+        self.assertEqual(distances("Half Marathon, 10K and 5K fun run"), [5, 10, 21.1])
+
+    def test_dates(self):
+        self.assertEqual(to_ist_date("2026-12-03T23:59:00Z"), "2026-12-04")
+        self.assertEqual(parse_human_date("Sun, 31st January 2027"), "2027-01-31")
+        self.assertEqual(parse_human_date("January 24, 2027"), "2027-01-24")
+
+
+class District(unittest.TestCase):
+    def test_jsonld_event(self):
+        html = (FIX / "district_run2cure.html").read_text()
+        evs = platforms.from_jsonld(html, "https://www.district.in/events/x", "district", TODAY)
+        self.assertEqual(len(evs), 1)
+        e = evs[0]
+        self.assertEqual((e.name, e.start, e.city, e.state), ("Run2Cure Marathon", "2027-01-31", "Mumbai", "Maharashtra"))
+        self.assertEqual(e.distancesKm, [1, 3, 5, 10, 21])
+        self.assertEqual((e.regClose, e.regCloseConfirmed, e.regStatus), ("2027-01-30", True, "open"))
+        self.assertEqual(e.priceFromInr, 1200)
+
+
+def district_live_pages():
+    """Event data captured from 43 live District pages on 6 Dec 2026, rebuilt as schema.org JSON-LD pages."""
+    import json
+    rows = json.loads((FIX / "district_live_2026-12-06.json").read_text())
+    for r in rows:
+        ld = {"@context": "https://schema.org", "@type": "Event", "name": r["n"], "startDate": r["s"], "endDate": r["e"],
+              "url": "https://www.district.in/events/" + r["u"], "description": r["d"],
+              "location": {"@type": "Place", "address": r["a"]}, "organizer": {"name": r["o"]} if r["o"] else None,
+              "offers": {"@type": "AggregateOffer", "offers": [{"name": o[0], "price": o[1], "availabilityEnds": o[2]} for o in r["of"]]}}
+        yield ld["url"], '<script type="application/ld+json">' + json.dumps(ld) + "</script>"
+
+
+class DistrictLive(unittest.TestCase):
+    def test_live_pages(self):
+        evs = [e for url, html in district_live_pages() for e in platforms.from_jsonld(html, url, "district", TODAY)]
+        names = [e.name for e in evs]
+        self.assertEqual(len(evs), 42)                      # 43 pages minus the motorsport "Valley Run"
+        self.assertNotIn("The Valley Run | 17th Edition", names)
+        kochi = next(e for e in evs if e.name.startswith("Federal Bank Kochi"))
+        self.assertEqual((kochi.start, kochi.state), ("2027-02-14", "Kerala"))
+        self.assertIn(42.2, kochi.distancesKm)
+        sbi = next(e for e in evs if e.name == "SBI Green Marathon S7 | Mumbai")
+        self.assertEqual((sbi.regCloseConfirmed, sbi.regCloseBasis), (False, "sale_end_after_race_day_capped"))
+        self.assertTrue(all(e.state for e in evs), [e.name for e in evs if not e.state])
+
+
+class UltraRaceCalendar(unittest.TestCase):
+    def test_itemlist(self):
+        f = FakeFetcher({discovery.URC_PAGES[0]: (FIX / "urc_india.html").read_text()})
+        evs = discovery.ultraracecalendar(f, TODAY)
+        self.assertEqual([e.name for e in evs], ["Dudhsagar Ultra Trail, Goa", "Deccan Ultra"])
+        self.assertEqual(evs[1].state, "Maharashtra")
+        self.assertIsNone(evs[0].regUrl)
+
+
+class ZenMountain(unittest.TestCase):
+    def test_event_with_bad_sale_end(self):
+        f = FakeFetcher({
+            "/api/v1/events/deccan-ultra": {"event": {
+                "eventID": 58, "slug": "deccan-ultra", "title": "Deccan Ultra", "startDate": "2027-01-24T00:00:00Z",
+                "endDate": "2027-01-24T00:00:00Z", "eventStartAtUTC": None, "city": "AHMEDNAGAR", "state": "Maharashtra",
+                "subCategoryName": "Trail Running", "organizerName": "Grand Indian Trails", "websiteURL": None,
+                "bookTicketsOnWebsite": True, "regDeadline": None, "description": "", "rules": ""}},
+            "/api/v1/events/58/tickets": {"tickets": [
+                {"name": "115 KM - Race Fees", "price": 6950, "saleEnd": "2027-01-17T18:00:00Z", "availableQty": 48},
+                {"name": "21 KM - Race Fees", "price": 1950, "saleEnd": "2027-01-25T18:00:00Z", "availableQty": 49}]},
+        })
+        e = platforms.zenmountain_event(f, "deccan-ultra", TODAY)
+        self.assertEqual((e.start, e.city, e.end), ("2027-01-24", "Ahmednagar", None))
+        self.assertEqual(e.distancesKm, [21, 115])
+        self.assertEqual((e.regClose, e.regCloseConfirmed), ("2027-01-17", True))
+        self.assertEqual(e.priceFromInr, 1950)
+
+
+class Dedupe(unittest.TestCase):
+    def test_merge_platform_and_calendar(self):
+        a = Event(name="Deccan Ultra", start="2027-01-24", source="ultraracecalendar", url="u", city="Ahilyanagar").finish(TODAY)
+        b = Event(name="Deccan Ultra 2027", start="2027-01-24", source="zenmountain", url="https://www.zenmountain.in/event/deccan-ultra",
+                  regClose="2027-01-17", regCloseConfirmed=True, regCloseBasis="ticket_sale_end", distancesKm=[21, 115]).finish(TODAY)
+        c = Event(name="Mysuru Marathon", start="2027-01-24", source="organiser:x", url="m").finish(TODAY)
+        out = dedupe([a, b, c])
+        self.assertEqual(len(out), 2)
+        deccan = next(e for e in out if e.name == "Deccan Ultra")
+        self.assertEqual(deccan.sources, ["zenmountain", "ultraracecalendar"])
+        self.assertEqual(deccan.regClose, "2027-01-17")
+        self.assertEqual(deccan.city, "Ahilyanagar")
+
+
+class SeriesNotMerged(unittest.TestCase):
+    def test_same_series_other_city(self):
+        a = Event(name="SBI Green Marathon S7 | Pune", start="2027-01-31", source="district", url="a", city="Pune", state="Maharashtra").finish(TODAY)
+        b = Event(name="SBI Green Marathon S7 | Bengaluru", start="2027-01-31", source="district", url="b", city="Bengaluru", state="Karnataka").finish(TODAY)
+        self.assertEqual(len(dedupe([a, b])), 2)
+
+
+class Robots(unittest.TestCase):
+    def test_skip_list(self):
+        f = Fetcher(delay=0)
+        self.assertFalse(f.allowed("https://www.indiarunning.com/events/x"))
+        self.assertIn("indiarunning.com", f.skipped)
+
+
+if __name__ == "__main__":
+    unittest.main()
