@@ -78,6 +78,10 @@ def main(argv=None):
     }
     (out / "report.json").write_text(json.dumps(report, indent=1, ensure_ascii=False))
     print(json.dumps({k: v for k, v in report.items() if k not in ("errors", "skipped")}, indent=1))
+    for e in f.errors[:20]:
+        print("error:", e["source"], e["url"], e["error"], flush=True)
+    for url, why in list(f.skipped.items())[:20]:
+        print("skipped:", url, why, flush=True)
 
 
 if __name__ == "__main__":
