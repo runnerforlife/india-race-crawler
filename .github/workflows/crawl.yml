@@ -20,8 +20,8 @@ concurrency:
 jobs:
   crawl:
     # District and Zen Mountain refuse GitHub's hosted runners (HTTP 403). Set the repository
-    # variable CRAWL_RUNNER to "self-hosted" to run on a machine they accept.
-    runs-on: ${{ vars.CRAWL_RUNNER || 'ubuntu-latest' }}
+    # variable CRAWL_RUNNER (any value) to run on a self-hosted machine they accept.
+    runs-on: ${{ vars.CRAWL_RUNNER && 'self-hosted' || 'ubuntu-latest' }}
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
