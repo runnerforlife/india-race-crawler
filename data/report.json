@@ -1,16 +1,113 @@
 {
- "ranAt": "2026-12-06 trial (District pages and Zen Mountain fetched through the browser; parsed by this crawler)",
- "upcomingRaces": 57,
- "withConfirmedRegClose": 28,
+ "ranAt": "2026-12-06T07:20:50+00:00",
+ "recordsFound": 25,
+ "upcomingRaces": 24,
+ "withConfirmedRegClose": 0,
+ "onMoreThanOneSource": 1,
  "perSource": {
-  "district": 42,
-  "zenmountain": 17
+  "zenmountain": 0,
+  "district": 0,
+  "ultraracecalendar": 20,
+  "organisers": 5
+ },
+ "secondsPerSource": {
+  "zenmountain": 4,
+  "district": 1,
+  "ultraracecalendar": 3,
+  "organisers": 464
  },
  "skipped": {
-  "indiarunning.com": "opt-out of AI/data crawlers",
-  "racesindia.com": "opt-out of AI crawlers",
-  "ahotu.com": "Cloudflare bot challenge",
-  "itra.run": "automated fetches refused",
-  "townscript.com": "shut down"
- }
+  "https://cdn.district.in/sitemap/event-detail-pages.xml": "disallowed by robots.txt",
+  "https://www.district.in/events/sports-in-mumbai-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/fitness-events-in-mumbai-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/sports-in-navi-mumbai-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/fitness-events-in-navi-mumbai-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/sports-in-thane-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/fitness-events-in-thane-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/sports-in-pune-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/fitness-events-in-pune-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/sports-in-bengaluru-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/fitness-events-in-bengaluru-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/sports-in-new-delhi-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/fitness-events-in-new-delhi-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/sports-in-gurgaon-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/fitness-events-in-gurgaon-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/sports-in-noida-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/fitness-events-in-noida-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/sports-in-hyderabad-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/fitness-events-in-hyderabad-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/sports-in-chennai-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/fitness-events-in-chennai-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/sports-in-kolkata-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/fitness-events-in-kolkata-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/sports-in-ahmedabad-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/fitness-events-in-ahmedabad-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/sports-in-jaipur-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/fitness-events-in-jaipur-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/sports-in-chandigarh-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/fitness-events-in-chandigarh-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/sports-in-goa-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/fitness-events-in-goa-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/sports-in-kochi-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/fitness-events-in-kochi-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/sports-in-lucknow-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/fitness-events-in-lucknow-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/sports-in-indore-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/fitness-events-in-indore-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/sports-in-bhopal-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/fitness-events-in-bhopal-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/sports-in-coimbatore-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/fitness-events-in-coimbatore-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/sports-in-guwahati-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/fitness-events-in-guwahati-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/sports-in-nagpur-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/fitness-events-in-nagpur-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/sports-in-surat-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/fitness-events-in-surat-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/sports-in-vadodara-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/fitness-events-in-vadodara-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/sports-in-dehradun-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/fitness-events-in-dehradun-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/sports-in-visakhapatnam-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/fitness-events-in-visakhapatnam-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/sports-in-mysuru-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/fitness-events-in-mysuru-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/sports-in-trivandrum-book-tickets": "disallowed by robots.txt",
+  "https://www.district.in/events/fitness-events-in-trivandrum-book-tickets": "disallowed by robots.txt",
+  "https://thehimalayanexpedition.in/": "disallowed by robots.txt"
+ },
+ "errors": [
+  {
+   "source": "zenmountain",
+   "url": "zenmountain",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "organiser:dharak.sarmang.com",
+   "url": "https://dharak.sarmang.com/chapters/race-guide.php",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "organiser:manapasschallenge.sarmang.com",
+   "url": "https://manapasschallenge.sarmang.com/stories",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "organiser:manapasschallenge.sarmang.com",
+   "url": "https://manapasschallenge.sarmang.com/2027",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "konfhub",
+   "url": "https://konfhub.com/privacy",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "organiser:vedantadelhihalfmarathon.procam.in",
+   "url": "https://vedantadelhihalfmarathon.procam.in/initiatives/aa-rang-de-dilli",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  }
+ ],
+ "errorCount": 6,
+ "reviewCandidates": 41
 }
