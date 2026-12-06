@@ -1,0 +1,23 @@
+name: Diagnose site access
+
+on:
+  workflow_dispatch:
+
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Status codes seen from GitHub's runners
+        run: |
+          UA="IndiaRaceCalendarBot/0.1 (+running race calendar; respects robots.txt)"
+          for u in \
+            https://www.zenmountain.in/robots.txt \
+            "https://www.zenmountain.in/api/v1/events?categoryIDs=running&page=1&pageSize=5" \
+            https://www.district.in/robots.txt \
+            https://www.district.in/events/run2cure-marathon-2027-jan31-2027-buy-tickets \
+            https://cdn.district.in/sitemap/event-detail-pages.xml \
+            https://konfhub.com/robots.txt ; do
+            code=$(curl -s -o /tmp/body -w "%{http_code}" -A "$UA" "$u")
+            echo "$code  $u  server=$(curl -sI -A "$UA" "$u" | grep -i '^server:' | tr -d '\r')"
+            head -c 200 /tmp/body | tr '\n' ' '; echo
+          done
