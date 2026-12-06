@@ -25,9 +25,14 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      # Hosted runners get Python from setup-python. On a self-hosted Mac, setup-python tries to
+      # write to /Users/runner and fails, so use the machine's own python3 (3.9+ works).
+      - if: ${{ !vars.CRAWL_RUNNER }}
+        uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Python version
+        run: python3 --version
       - name: Tests
         run: python3 -m unittest discover -s tests -t . -v
       - name: Crawl
