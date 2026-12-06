@@ -1,1 +1,2569 @@
-[]
+[
+ {
+  "name": "Dwarka Legends Half Marathon",
+  "start": "2026-12-13",
+  "source": "district",
+  "url": "https://www.district.in/events/dwarka-legends-half-marathon-dec13-2026-buy-tickets",
+  "organiser": "Noble Foundation Trust",
+  "end": null,
+  "city": "Dwarka",
+  "state": "Delhi",
+  "terrain": "road",
+  "distancesKm": [
+   2,
+   5,
+   10,
+   21.1
+  ],
+  "regClose": "2026-12-12",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "offer_availability_ends",
+  "regUrl": "https://www.district.in/events/dwarka-legends-half-marathon-dec13-2026-buy-tickets",
+  "priceFromInr": 699.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "21.1 KM – Legends Run | Timed Run",
+    "saleEnd": "2026-12-12",
+    "priceInr": 1599
+   },
+   {
+    "name": "10 KM – Empower Run | Timed Run",
+    "saleEnd": "2026-12-12",
+    "priceInr": 1299
+   },
+   {
+    "name": "5 KM – Fitness Run | Timed Run",
+    "saleEnd": "2026-12-12",
+    "priceInr": 999
+   },
+   {
+    "name": "2 KM - Fun Run | Non-Timed Run",
+    "saleEnd": "2026-12-12",
+    "priceInr": 699
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/dwarka-legends-half-marathon-dec13-2026-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "dwarka-legends-half-marathon-2026"
+ },
+ {
+  "name": "SBI Green Marathon S7 | Bhopal",
+  "start": "2026-12-13",
+  "source": "district",
+  "url": "https://www.district.in/events/sbi-green-marathon-s7--bhopal-buy-tickets",
+  "organiser": "Entertainment Network India Limited - Radio Mirchi (Mumbai)",
+  "end": null,
+  "city": "Bhopal",
+  "state": "Madhya Pradesh",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1
+  ],
+  "regClose": "2026-12-12",
+  "regCloseConfirmed": false,
+  "regCloseBasis": "sale_end_after_race_day_capped",
+  "regUrl": "https://www.district.in/events/sbi-green-marathon-s7--bhopal-buy-tickets",
+  "priceFromInr": 826.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "Half Marathon",
+    "saleEnd": "2026-12-13",
+    "priceInr": 1416
+   },
+   {
+    "name": "5K Marathon",
+    "saleEnd": "2026-12-13",
+    "priceInr": 826
+   },
+   {
+    "name": "10K Marathon",
+    "saleEnd": "2026-12-13",
+    "priceInr": 1062
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/sbi-green-marathon-s7--bhopal-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "sbi-green-marathon-s7-bhopal-2026"
+ },
+ {
+  "name": "SBI Green Marathon S7 | Guwahati",
+  "start": "2026-12-13",
+  "source": "district",
+  "url": "https://www.district.in/events/sbi-green-marathon-s7--guwahati-buy-tickets",
+  "organiser": "Entertainment Network India Limited - Radio Mirchi (Mumbai)",
+  "end": null,
+  "city": "Guwahati",
+  "state": "Assam",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1
+  ],
+  "regClose": "2026-12-12",
+  "regCloseConfirmed": false,
+  "regCloseBasis": "sale_end_after_race_day_capped",
+  "regUrl": "https://www.district.in/events/sbi-green-marathon-s7--guwahati-buy-tickets",
+  "priceFromInr": 826.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "Half Marathon",
+    "saleEnd": "2026-12-13",
+    "priceInr": 1416
+   },
+   {
+    "name": "5K Marathon",
+    "saleEnd": "2026-12-13",
+    "priceInr": 826
+   },
+   {
+    "name": "10K Marathon",
+    "saleEnd": "2026-12-13",
+    "priceInr": 1062
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/sbi-green-marathon-s7--guwahati-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "sbi-green-marathon-s7-guwahati-2026"
+ },
+ {
+  "name": "THE BORDER 2026 - JAISALMER TO LAUNGEWALA | 100 MILES | 100 KM | 50 KM",
+  "start": "2026-12-19",
+  "source": "konfhub",
+  "url": "https://konfhub.com/the-border-2026",
+  "organiser": "The Hell Race",
+  "end": "2026-12-20",
+  "city": "Jaisalmer",
+  "state": "Rajasthan",
+  "terrain": "road",
+  "distancesKm": [
+   50,
+   100,
+   160.9
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://konfhub.com/the-border-2026",
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://konfhub.com/the-border-2026",
+  "sources": [
+   "konfhub"
+  ],
+  "id": "the-border-2026-jaisalmer-to-laungewala-100-miles-100-km-50-km-2026"
+ },
+ {
+  "name": "Athak Ultra Stadium Run",
+  "start": "2026-12-20",
+  "source": "ultraracecalendar",
+  "url": "https://ultraracecalendar.com/events/5100/athak-ultra-stadium-run/",
+  "organiser": null,
+  "end": null,
+  "city": "Lucknow",
+  "state": "Uttar Pradesh",
+  "terrain": "trail",
+  "distancesKm": [],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://ultraracecalendar.com/calendar/all/ultras/india/",
+  "sources": [
+   "ultraracecalendar"
+  ],
+  "id": "athak-ultra-stadium-run-2026"
+ },
+ {
+  "name": "CapitalTrails Race Series",
+  "start": "2026-12-20",
+  "source": "ultraracecalendar",
+  "url": "https://ultraracecalendar.com/events/5039/capitaltrails-race-series/",
+  "organiser": null,
+  "end": null,
+  "city": "Haryana",
+  "state": "Haryana",
+  "terrain": "trail",
+  "distancesKm": [],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://ultraracecalendar.com/calendar/all/ultras/india/",
+  "sources": [
+   "ultraracecalendar"
+  ],
+  "id": "capitaltrails-race-series-2026"
+ },
+ {
+  "name": "Healthon Half Marathon Kanpur",
+  "start": "2026-12-20",
+  "source": "district",
+  "url": "https://www.district.in/events/healthon-half-marathon-kanpur-buy-tickets",
+  "organiser": "JAGRAN PRAKASHAN LIMITED",
+  "end": null,
+  "city": "Kanpur",
+  "state": "Uttar Pradesh",
+  "terrain": "road",
+  "distancesKm": [
+   2,
+   5,
+   10,
+   21
+  ],
+  "regClose": "2026-12-19",
+  "regCloseConfirmed": false,
+  "regCloseBasis": "sale_end_after_race_day_capped",
+  "regUrl": "https://www.district.in/events/healthon-half-marathon-kanpur-buy-tickets",
+  "priceFromInr": 300.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "21 KM",
+    "saleEnd": "2026-12-20",
+    "priceInr": 1000
+   },
+   {
+    "name": "10 KM",
+    "saleEnd": "2026-12-20",
+    "priceInr": 700
+   },
+   {
+    "name": "5 KM",
+    "saleEnd": "2026-12-20",
+    "priceInr": 500
+   },
+   {
+    "name": "2 KM",
+    "saleEnd": "2026-12-20",
+    "priceInr": 300
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/healthon-half-marathon-kanpur-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "healthon-half-marathon-kanpur-2026"
+ },
+ {
+  "name": "SBI Green Marathon S7 | Hyderabad",
+  "start": "2026-12-20",
+  "source": "district",
+  "url": "https://www.district.in/events/sbi-green-marathon-s7--hyderabad-buy-tickets",
+  "organiser": "Entertainment Network India Limited - Radio Mirchi (Mumbai)",
+  "end": null,
+  "city": "Hyderabad",
+  "state": "Telangana",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1
+  ],
+  "regClose": "2026-12-19",
+  "regCloseConfirmed": false,
+  "regCloseBasis": "sale_end_after_race_day_capped",
+  "regUrl": "https://www.district.in/events/sbi-green-marathon-s7--hyderabad-buy-tickets",
+  "priceFromInr": 1062.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "Half Marathon",
+    "saleEnd": "2026-12-20",
+    "priceInr": 1770
+   },
+   {
+    "name": "5K Marathon",
+    "saleEnd": "2026-12-20",
+    "priceInr": 1062
+   },
+   {
+    "name": "10K Marathon",
+    "saleEnd": "2026-12-20",
+    "priceInr": 1416
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/sbi-green-marathon-s7--hyderabad-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "sbi-green-marathon-s7-hyderabad-2026"
+ },
+ {
+  "name": "Thump Celebration Bengaluru | Half Marathon and 10K Run",
+  "start": "2026-12-20",
+  "source": "district",
+  "url": "https://www.district.in/events/thump-celebration-bengaluru-12-marathon-and-10k-run-2026-dec19-2026-buy-tickets",
+  "organiser": "LIFE'S CALLING SPORTS MGMT PRIVATE LIMITED",
+  "end": null,
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21,
+   32.2
+  ],
+  "regClose": "2026-12-19",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "offer_availability_ends",
+  "regUrl": "https://www.district.in/events/thump-celebration-bengaluru-12-marathon-and-10k-run-2026-dec19-2026-buy-tickets",
+  "priceFromInr": 826.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "Entry Ticket | 5K Fun Run",
+    "saleEnd": "2026-12-19",
+    "priceInr": 826
+   },
+   {
+    "name": "Entry Ticket | 10K Timed Run",
+    "saleEnd": "2026-12-19",
+    "priceInr": 1770
+   },
+   {
+    "name": "Entry Ticket | 20 Miles | 32K",
+    "saleEnd": "2026-12-19",
+    "priceInr": 2124
+   },
+   {
+    "name": "Entry Ticket | 5K × 4 Team Relay",
+    "saleEnd": "2026-12-19",
+    "priceInr": 5900
+   },
+   {
+    "name": "Entry Ticket | Half Marathon |  21K",
+    "saleEnd": "2026-12-19",
+    "priceInr": 2006
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/thump-celebration-bengaluru-12-marathon-and-10k-run-2026-dec19-2026-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "thump-celebration-bengaluru-half-marathon-and-10k-run-2026"
+ },
+ {
+  "name": "Kaziranga Trail Ultra",
+  "start": "2026-12-27",
+  "source": "ultraracecalendar",
+  "url": "https://ultraracecalendar.com/events/11302/kaziranga-trail-ultra/",
+  "organiser": null,
+  "end": null,
+  "city": "Kaziranga",
+  "state": "Assam",
+  "terrain": "trail",
+  "distancesKm": [],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://ultraracecalendar.com/calendar/all/ultras/india/",
+  "sources": [
+   "ultraracecalendar"
+  ],
+  "id": "kaziranga-trail-ultra-2026"
+ },
+ {
+  "name": "Aravali Trails Gurgaon",
+  "start": "2027-01-03",
+  "source": "organiser:www.trailfemmes.com",
+  "url": "https://www.trailfemmes.com/event-details-registration/aravali-trails-gurgaon-1",
+  "organiser": null,
+  "end": null,
+  "city": "Gurugram",
+  "state": "Haryana",
+  "terrain": "trail",
+  "distancesKm": [],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://www.trailfemmes.com/event-details-registration/aravali-trails-gurgaon-1",
+  "priceFromInr": 102.5,
+  "regStatus": "unknown",
+  "perDistanceClose": [
+   {
+    "name": "Aravalli Trails",
+    "saleEnd": null,
+    "priceInr": "102.5"
+   }
+  ],
+  "sourceUrl": "https://www.trailfemmes.com/event-details-registration/aravali-trails-gurgaon-1",
+  "sources": [
+   "organiser:www.trailfemmes.com"
+  ],
+  "id": "aravali-trails-gurgaon-2027"
+ },
+ {
+  "name": "Vagamon Ultrail",
+  "start": "2027-01-09",
+  "source": "ultraracecalendar",
+  "url": "https://ultraracecalendar.com/events/4158/vagamon-ultrail/",
+  "organiser": null,
+  "end": null,
+  "city": "Vagamon",
+  "state": "Kerala",
+  "terrain": "trail",
+  "distancesKm": [],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://ultraracecalendar.com/calendar/all/ultras/india/",
+  "sources": [
+   "ultraracecalendar"
+  ],
+  "id": "vagamon-ultrail-2027"
+ },
+ {
+  "name": "BGRE Powai Run",
+  "start": "2027-01-10",
+  "source": "district",
+  "url": "https://www.district.in/events/bgre-powai-run-2027-buy-tickets",
+  "organiser": "ROTARY CLUB OF MUMBAI LAKERS CHARITIES TRUST",
+  "end": null,
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "terrain": "road",
+  "distancesKm": [
+   4,
+   10
+  ],
+  "regClose": "2027-01-09",
+  "regCloseConfirmed": false,
+  "regCloseBasis": "sale_end_after_race_day_capped",
+  "regUrl": "https://www.district.in/events/bgre-powai-run-2027-buy-tickets",
+  "priceFromInr": 825.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "4 KM Run",
+    "saleEnd": "2027-01-10",
+    "priceInr": 825
+   },
+   {
+    "name": "10 KM Run",
+    "saleEnd": "2027-01-10",
+    "priceInr": 1769
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/bgre-powai-run-2027-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "bgre-powai-run-2027"
+ },
+ {
+  "name": "I-Run Goa Marathon",
+  "start": "2027-01-10",
+  "source": "district",
+  "url": "https://www.district.in/events/irun-goa-marathon-2027-jan9-2027-buy-tickets",
+  "organiser": "IRUNGOA MARATHON WELFARE FOUNDATION",
+  "end": null,
+  "city": "Taleigao",
+  "state": "Goa",
+  "terrain": "road",
+  "distancesKm": [
+   2,
+   5,
+   10,
+   21,
+   32
+  ],
+  "regClose": "2027-01-09",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "offer_availability_ends",
+  "regUrl": "https://www.district.in/events/irun-goa-marathon-2027-jan9-2027-buy-tickets",
+  "priceFromInr": 799.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "32K Run | Timed Entry Pass",
+    "saleEnd": "2027-01-09",
+    "priceInr": 2200
+   },
+   {
+    "name": "21K Run | Timed Entry Pass",
+    "saleEnd": "2027-01-09",
+    "priceInr": 1900
+   },
+   {
+    "name": "10K Run | Timed Entry Pass",
+    "saleEnd": "2027-01-09",
+    "priceInr": 1600
+   },
+   {
+    "name": "5K Run | Timed Entry Pass",
+    "saleEnd": "2027-01-09",
+    "priceInr": 1350
+   },
+   {
+    "name": "5K Fun Run | Non-Timed Entry Pass",
+    "saleEnd": "2027-01-09",
+    "priceInr": 999
+   },
+   {
+    "name": "I-Run & Rave | 5K Entry Pass",
+    "saleEnd": "2027-01-09",
+    "priceInr": 999
+   },
+   {
+    "name": "2K Run | Entry Pass",
+    "saleEnd": "2027-01-09",
+    "priceInr": 799
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/irun-goa-marathon-2027-jan9-2027-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "i-run-goa-marathon-2027"
+ },
+ {
+  "name": "SBI Green Marathon S7 | Jaipur",
+  "start": "2027-01-10",
+  "source": "district",
+  "url": "https://www.district.in/events/sbi-green-marathon-s7--jaipur-buy-tickets",
+  "organiser": "Entertainment Network India Limited - Radio Mirchi (Mumbai)",
+  "end": null,
+  "city": "Jaipur",
+  "state": "Rajasthan",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1
+  ],
+  "regClose": "2027-01-09",
+  "regCloseConfirmed": false,
+  "regCloseBasis": "sale_end_after_race_day_capped",
+  "regUrl": "https://www.district.in/events/sbi-green-marathon-s7--jaipur-buy-tickets",
+  "priceFromInr": 826.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "Half Marathon",
+    "saleEnd": "2027-01-10",
+    "priceInr": 1416
+   },
+   {
+    "name": "10K Marathon",
+    "saleEnd": "2027-01-10",
+    "priceInr": 1062
+   },
+   {
+    "name": "5K Marathon",
+    "saleEnd": "2027-01-10",
+    "priceInr": 826
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/sbi-green-marathon-s7--jaipur-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "sbi-green-marathon-s7-jaipur-2027"
+ },
+ {
+  "name": "SBI Green Marathon S7 | Trivandrum",
+  "start": "2027-01-10",
+  "source": "district",
+  "url": "https://www.district.in/events/sbi-green-marathon-s7--trivandrum-buy-tickets",
+  "organiser": "Entertainment Network India Limited - Radio Mirchi (Mumbai)",
+  "end": null,
+  "city": "Trivandrum",
+  "state": "Kerala",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1
+  ],
+  "regClose": "2027-01-09",
+  "regCloseConfirmed": false,
+  "regCloseBasis": "sale_end_after_race_day_capped",
+  "regUrl": "https://www.district.in/events/sbi-green-marathon-s7--trivandrum-buy-tickets",
+  "priceFromInr": 826.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "Half Marathon",
+    "saleEnd": "2027-01-10",
+    "priceInr": 1416
+   },
+   {
+    "name": "10K Marathon",
+    "saleEnd": "2027-01-10",
+    "priceInr": 1062
+   },
+   {
+    "name": "5K Marathon",
+    "saleEnd": "2027-01-10",
+    "priceInr": 826
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/sbi-green-marathon-s7--trivandrum-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "sbi-green-marathon-s7-trivandrum-2027"
+ },
+ {
+  "name": "Climate Awareness Run India 2027 | Kochi",
+  "start": "2027-01-17",
+  "source": "district",
+  "url": "https://www.district.in/events/climate-awareness-run-india-2027-kochi-jan16-2027-buy-tickets",
+  "organiser": "Balaji Ramkumar",
+  "end": null,
+  "city": "Kochi",
+  "state": "Kerala",
+  "terrain": "road",
+  "distancesKm": [
+   3,
+   5,
+   10
+  ],
+  "regClose": "2027-01-16",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "offer_availability_ends",
+  "regUrl": "https://www.district.in/events/climate-awareness-run-india-2027-kochi-jan16-2027-buy-tickets",
+  "priceFromInr": 649.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "Entry Ticket | 3K Fun Run",
+    "saleEnd": "2027-01-16",
+    "priceInr": 649
+   },
+   {
+    "name": "Entry Ticket | 5K Run Timing Chip",
+    "saleEnd": "2027-01-16",
+    "priceInr": 849
+   },
+   {
+    "name": "Entry Ticket | 10K Run Timing Chip",
+    "saleEnd": "2027-01-16",
+    "priceInr": 949
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/climate-awareness-run-india-2027-kochi-jan16-2027-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "climate-awareness-run-india-2027-kochi-2027"
+ },
+ {
+  "name": "Empire Heritage Walk | Run",
+  "start": "2027-01-17",
+  "source": "district",
+  "url": "https://www.district.in/events/empire-heritage-walk-run-pedal-2027-jan16-2027-buy-tickets",
+  "organiser": "Thayiya Madilu",
+  "end": null,
+  "city": "Kasturba Road",
+  "state": "Karnataka",
+  "terrain": "road",
+  "distancesKm": [
+   3,
+   5,
+   10,
+   21
+  ],
+  "regClose": "2027-01-16",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "offer_availability_ends",
+  "regUrl": "https://www.district.in/events/empire-heritage-walk-run-pedal-2027-jan16-2027-buy-tickets",
+  "priceFromInr": 499.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "3K Little Champion ",
+    "saleEnd": "2027-01-16",
+    "priceInr": 499
+   },
+   {
+    "name": "3K Fun Run (Non-Timed)  | Early Bird",
+    "saleEnd": "2027-01-16",
+    "priceInr": 699
+   },
+   {
+    "name": "5K Timed Run | Early Bird",
+    "saleEnd": "2027-01-16",
+    "priceInr": 899
+   },
+   {
+    "name": "10K Timed Run | Early Bird",
+    "saleEnd": "2027-01-16",
+    "priceInr": 999
+   },
+   {
+    "name": "21K Timed Run | Early Bird ",
+    "saleEnd": "2027-01-16",
+    "priceInr": 1099
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/empire-heritage-walk-run-pedal-2027-jan16-2027-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "empire-heritage-walk-run-2027"
+ },
+ {
+  "name": "Healthon Half Marathon Dehradun",
+  "start": "2027-01-17",
+  "source": "district",
+  "url": "https://www.district.in/events/healthon-half-marathon-dehradun-jan10-2027-buy-tickets",
+  "organiser": "JAGRAN PRAKASHAN LIMITED",
+  "end": null,
+  "city": "Dehradun",
+  "state": "Uttarakhand",
+  "terrain": "road",
+  "distancesKm": [
+   2,
+   5,
+   10,
+   21
+  ],
+  "regClose": "2027-01-10",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "offer_availability_ends",
+  "regUrl": "https://www.district.in/events/healthon-half-marathon-dehradun-jan10-2027-buy-tickets",
+  "priceFromInr": 300.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "2 KM Fun Run",
+    "saleEnd": "2027-01-10",
+    "priceInr": 300
+   },
+   {
+    "name": "5 KM Smart Run",
+    "saleEnd": "2027-01-10",
+    "priceInr": 500
+   },
+   {
+    "name": "10 KM Fitness Run",
+    "saleEnd": "2027-01-10",
+    "priceInr": 700
+   },
+   {
+    "name": "21 KM Freedom Run",
+    "saleEnd": "2027-01-10",
+    "priceInr": 1000
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/healthon-half-marathon-dehradun-jan10-2027-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "healthon-half-marathon-dehradun-2027"
+ },
+ {
+  "name": "India Republic Half Marathon",
+  "start": "2027-01-17",
+  "source": "district",
+  "url": "https://www.district.in/events/india-republic-half-marathon-jan17-2027-buy-tickets",
+  "organiser": "Noble Foundation Trust",
+  "end": null,
+  "city": "Pragati Vihar",
+  "state": "Delhi",
+  "terrain": "road",
+  "distancesKm": [
+   2,
+   5,
+   10,
+   21.1
+  ],
+  "regClose": "2027-01-16",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "offer_availability_ends",
+  "regUrl": "https://www.district.in/events/india-republic-half-marathon-jan17-2027-buy-tickets",
+  "priceFromInr": 699.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "21.1KM-Freedom Soldier- Timed Run",
+    "saleEnd": "2027-01-16",
+    "priceInr": 1599
+   },
+   {
+    "name": "10KM-Freedom Warrior-Timed Run",
+    "saleEnd": "2027-01-16",
+    "priceInr": 1299
+   },
+   {
+    "name": "5KM-Freedom Fighter-Timed Run",
+    "saleEnd": "2027-01-16",
+    "priceInr": 999
+   },
+   {
+    "name": "2KM-Freedom FunRun Non-Timed Run",
+    "saleEnd": "2027-01-16",
+    "priceInr": 699
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/india-republic-half-marathon-jan17-2027-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "india-republic-half-marathon-2027"
+ },
+ {
+  "name": "Trunk Road Marathon 2.0",
+  "start": "2027-01-17",
+  "source": "district",
+  "url": "https://www.district.in/events/trunk-road-marathon-20-jan16-2027-buy-tickets",
+  "organiser": "RABINDRA PATH BHABAN ACADEMY",
+  "end": null,
+  "city": "Kolkata",
+  "state": "West Bengal",
+  "terrain": "road",
+  "distancesKm": [
+   3,
+   5,
+   10
+  ],
+  "regClose": "2027-01-16",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "offer_availability_ends",
+  "regUrl": "https://www.district.in/events/trunk-road-marathon-20-jan16-2027-buy-tickets",
+  "priceFromInr": 199.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "3 KM Ananda Run  (Non Timed)",
+    "saleEnd": "2027-01-16",
+    "priceInr": 199
+   },
+   {
+    "name": "5 KM Timed  Run",
+    "saleEnd": "2027-01-16",
+    "priceInr": 499
+   },
+   {
+    "name": "10 KM Timed Run",
+    "saleEnd": "2027-01-16",
+    "priceInr": 499
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/trunk-road-marathon-20-jan16-2027-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "trunk-road-marathon-2-0-2027"
+ },
+ {
+  "name": "Munnar Marathon",
+  "start": "2027-01-23",
+  "source": "ultraracecalendar",
+  "url": "https://ultraracecalendar.com/events/3715/munnar-marathon/",
+  "organiser": null,
+  "end": "2027-01-24",
+  "city": "Munnar",
+  "state": "Kerala",
+  "terrain": "road",
+  "distancesKm": [],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://ultraracecalendar.com/calendar/all/ultras/india/",
+  "sources": [
+   "ultraracecalendar"
+  ],
+  "id": "munnar-marathon-2027"
+ },
+ {
+  "name": "Deccan Ultra",
+  "start": "2027-01-24",
+  "source": "ultraracecalendar",
+  "url": "https://ultraracecalendar.com/events/6730/deccan-ultra/",
+  "organiser": null,
+  "end": null,
+  "city": "Ahilyanagar",
+  "state": "Maharashtra",
+  "terrain": "trail",
+  "distancesKm": [],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://ultraracecalendar.com/calendar/all/ultras/india/",
+  "sources": [
+   "ultraracecalendar"
+  ],
+  "id": "deccan-ultra-2027"
+ },
+ {
+  "name": "MIT-WPU Aarohan's Run for Peace Marathon",
+  "start": "2027-01-24",
+  "source": "district",
+  "url": "https://www.district.in/events/mitwpu-aarohans-run-for-peace-marathon-jan23-2027-buy-tickets",
+  "organiser": "PUSHKAR SANTOSH SARODE",
+  "end": null,
+  "city": "Pune",
+  "state": "Maharashtra",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10
+  ],
+  "regClose": "2027-01-23",
+  "regCloseConfirmed": false,
+  "regCloseBasis": "sale_end_after_race_day_capped",
+  "regUrl": "https://www.district.in/events/mitwpu-aarohans-run-for-peace-marathon-jan23-2027-buy-tickets",
+  "priceFromInr": 650.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "Entry Ticket | 5 KM",
+    "saleEnd": "2027-01-23",
+    "priceInr": 650
+   },
+   {
+    "name": "Entry Ticket | 10 KM",
+    "saleEnd": "2027-01-24",
+    "priceInr": 850
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/mitwpu-aarohans-run-for-peace-marathon-jan23-2027-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "mit-wpu-aarohan-s-run-for-peace-marathon-2027"
+ },
+ {
+  "name": "Red Stone Ultra",
+  "start": "2027-01-24",
+  "source": "konfhub",
+  "url": "https://konfhub.com/red-stone-ultra-2027",
+  "organiser": "The Hell Race",
+  "end": null,
+  "city": "Gurugram",
+  "state": "Haryana",
+  "terrain": "trail",
+  "distancesKm": [],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://konfhub.com/red-stone-ultra-2027",
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://konfhub.com/red-stone-ultra-2027",
+  "sources": [
+   "konfhub"
+  ],
+  "id": "red-stone-ultra-2027"
+ },
+ {
+  "name": "Telangana Half Marathon 2K27",
+  "start": "2027-01-24",
+  "source": "district",
+  "url": "https://www.district.in/events/telangana-half-marathon-2k27-jan23-2027-buy-tickets",
+  "organiser": "KADIRI SHAMYAA",
+  "end": null,
+  "city": "Hyderabad",
+  "state": "Telangana",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1
+  ],
+  "regClose": "2027-01-23",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "offer_availability_ends",
+  "regUrl": "https://www.district.in/events/telangana-half-marathon-2k27-jan23-2027-buy-tickets",
+  "priceFromInr": 599.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "5 KM Non Timed Run",
+    "saleEnd": "2027-01-23",
+    "priceInr": 599
+   },
+   {
+    "name": "5 KM Timed Run",
+    "saleEnd": "2027-01-23",
+    "priceInr": 799
+   },
+   {
+    "name": "10KM Timed Run",
+    "saleEnd": "2027-01-23",
+    "priceInr": 999
+   },
+   {
+    "name": "Half Marathon 21.1 KM",
+    "saleEnd": "2027-01-23",
+    "priceInr": 1199
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/telangana-half-marathon-2k27-jan23-2027-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "telangana-half-marathon-2k27-2027"
+ },
+ {
+  "name": "Green Noida Half Marathon 2.0",
+  "start": "2027-01-31",
+  "source": "district",
+  "url": "https://www.district.in/events/green-noida-half-marathon-20-oct9-2026-buy-tickets",
+  "organiser": "MAMTA",
+  "end": null,
+  "city": "Noida",
+  "state": "Uttar Pradesh",
+  "terrain": "road",
+  "distancesKm": [
+   2,
+   5,
+   10.5,
+   21
+  ],
+  "regClose": "2027-01-30",
+  "regCloseConfirmed": false,
+  "regCloseBasis": "sale_end_after_race_day_capped",
+  "regUrl": "https://www.district.in/events/green-noida-half-marathon-20-oct9-2026-buy-tickets",
+  "priceFromInr": 560.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "21Km Timed Run ",
+    "saleEnd": "2027-01-31",
+    "priceInr": 960
+   },
+   {
+    "name": "10.5K Timed Run ",
+    "saleEnd": "2027-01-31",
+    "priceInr": 840
+   },
+   {
+    "name": "2KM Fun Run ",
+    "saleEnd": "2027-01-31",
+    "priceInr": 560
+   },
+   {
+    "name": " 5K Timed Run",
+    "saleEnd": "2027-01-31",
+    "priceInr": 720
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/green-noida-half-marathon-20-oct9-2026-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "green-noida-half-marathon-2-0-2027"
+ },
+ {
+  "name": "Run2Cure Marathon",
+  "start": "2027-01-31",
+  "source": "district",
+  "url": "https://www.district.in/events/run2cure-marathon-2027-jan31-2027-buy-tickets",
+  "organiser": "jvm charitable foundation",
+  "end": null,
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "terrain": "road",
+  "distancesKm": [
+   1,
+   3,
+   5,
+   10,
+   21
+  ],
+  "regClose": "2027-01-30",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "offer_availability_ends",
+  "regUrl": "https://www.district.in/events/run2cure-marathon-2027-jan31-2027-buy-tickets",
+  "priceFromInr": 1200.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "Entry Ticket ",
+    "saleEnd": "2027-01-30",
+    "priceInr": 1200
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/run2cure-marathon-2027-jan31-2027-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "run2cure-marathon-2027"
+ },
+ {
+  "name": "SBI Green Marathon S7 | Bengaluru",
+  "start": "2027-01-31",
+  "source": "district",
+  "url": "https://www.district.in/events/sbi-green-marathon-s7--bengaluru-buy-tickets",
+  "organiser": "Entertainment Network India Limited - Radio Mirchi (Mumbai)",
+  "end": null,
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1
+  ],
+  "regClose": "2027-01-30",
+  "regCloseConfirmed": false,
+  "regCloseBasis": "sale_end_after_race_day_capped",
+  "regUrl": "https://www.district.in/events/sbi-green-marathon-s7--bengaluru-buy-tickets",
+  "priceFromInr": 1062.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "Half Marathon",
+    "saleEnd": "2027-01-31",
+    "priceInr": 1770
+   },
+   {
+    "name": "10K Marathon",
+    "saleEnd": "2027-01-31",
+    "priceInr": 1416
+   },
+   {
+    "name": "5K Marathon",
+    "saleEnd": "2027-01-31",
+    "priceInr": 1062
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/sbi-green-marathon-s7--bengaluru-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "sbi-green-marathon-s7-bengaluru-2027"
+ },
+ {
+  "name": "SBI Green Marathon S7 | Pune",
+  "start": "2027-01-31",
+  "source": "district",
+  "url": "https://www.district.in/events/sbi-green-marathon-s7--pune-buy-tickets",
+  "organiser": "Entertainment Network India Limited - Radio Mirchi (Mumbai)",
+  "end": null,
+  "city": "Pune",
+  "state": "Maharashtra",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1
+  ],
+  "regClose": "2027-01-30",
+  "regCloseConfirmed": false,
+  "regCloseBasis": "sale_end_after_race_day_capped",
+  "regUrl": "https://www.district.in/events/sbi-green-marathon-s7--pune-buy-tickets",
+  "priceFromInr": 1062.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "Half Marathon",
+    "saleEnd": "2027-01-31",
+    "priceInr": 1770
+   },
+   {
+    "name": "5K Marathon",
+    "saleEnd": "2027-01-31",
+    "priceInr": 1062
+   },
+   {
+    "name": "10K Marathon",
+    "saleEnd": "2027-01-31",
+    "priceInr": 1416
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/sbi-green-marathon-s7--pune-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "sbi-green-marathon-s7-pune-2027"
+ },
+ {
+  "name": "The Unity Ultra Run",
+  "start": "2027-01-31",
+  "source": "district",
+  "url": "https://www.district.in/events/the-unity-ultra-run-jan31-2027-buy-tickets",
+  "organiser": "Rajesh Anandan",
+  "end": null,
+  "city": "Bengaluru",
+  "state": "Bihar",
+  "terrain": "trail",
+  "distancesKm": [
+   3,
+   5,
+   10
+  ],
+  "regClose": "2027-01-30",
+  "regCloseConfirmed": false,
+  "regCloseBasis": "sale_end_after_race_day_capped",
+  "regUrl": "https://www.district.in/events/the-unity-ultra-run-jan31-2027-buy-tickets",
+  "priceFromInr": 299.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "3k kid's fun run non timed",
+    "saleEnd": "2027-01-31",
+    "priceInr": 299
+   },
+   {
+    "name": "3k walkathon non timed ",
+    "saleEnd": "2027-01-30",
+    "priceInr": 599
+   },
+   {
+    "name": "5k Fun Run non timed ",
+    "saleEnd": "2027-01-30",
+    "priceInr": 699
+   },
+   {
+    "name": "5k Timed run ",
+    "saleEnd": "2027-01-30",
+    "priceInr": 899
+   },
+   {
+    "name": "10k Timed run ",
+    "saleEnd": "2027-01-30",
+    "priceInr": 999
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/the-unity-ultra-run-jan31-2027-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "the-unity-ultra-run-2027"
+ },
+ {
+  "name": "DentCare Muvattupuzha Marathon",
+  "start": "2027-02-07",
+  "source": "district",
+  "url": "https://www.district.in/events/dentcare-muvattupuzha-marathon-2027-feb6-2027-buy-tickets",
+  "organiser": "MUVATTUPUZHA TOWN CLUB",
+  "end": null,
+  "city": "Muvattupuzha",
+  "state": "Kerala",
+  "terrain": "road",
+  "distancesKm": [
+   42.2
+  ],
+  "regClose": "2027-02-06",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "offer_availability_ends",
+  "regUrl": "https://www.district.in/events/dentcare-muvattupuzha-marathon-2027-feb6-2027-buy-tickets",
+  "priceFromInr": 1200.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "Entry Ticket | Full Marathon",
+    "saleEnd": "2027-02-06",
+    "priceInr": 1200
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/dentcare-muvattupuzha-marathon-2027-feb6-2027-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "dentcare-muvattupuzha-marathon-2027"
+ },
+ {
+  "name": "Hare Krishna Run 2027 - 2nd Edition",
+  "start": "2027-02-07",
+  "source": "district",
+  "url": "https://www.district.in/events/hare-krishna-run-2027-2nd-edition-feb6-2027-buy-tickets",
+  "organiser": "KADIRI SHAMYAA",
+  "end": null,
+  "city": "Hyderabad",
+  "state": "Telangana",
+  "terrain": "road",
+  "distancesKm": [
+   3,
+   5,
+   10
+  ],
+  "regClose": "2027-02-06",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "offer_availability_ends",
+  "regUrl": "https://www.district.in/events/hare-krishna-run-2027-2nd-edition-feb6-2027-buy-tickets",
+  "priceFromInr": 699.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "Harinaam 10K Run (Timed)",
+    "saleEnd": "2027-02-06",
+    "priceInr": 1099
+   },
+   {
+    "name": "Bhakti 5K Run (Timed)",
+    "saleEnd": "2027-02-06",
+    "priceInr": 999
+   },
+   {
+    "name": "Bhakti 5K Run (Non-Timed)",
+    "saleEnd": "2027-02-06",
+    "priceInr": 799
+   },
+   {
+    "name": "Sankirtan 3K Walk",
+    "saleEnd": "2027-02-06",
+    "priceInr": 699
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/hare-krishna-run-2027-2nd-edition-feb6-2027-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "hare-krishna-run-2027-2nd-edition-2027"
+ },
+ {
+  "name": "SBI Green Marathon S7 | Ahmedabad",
+  "start": "2027-02-07",
+  "source": "district",
+  "url": "https://www.district.in/events/sbi-green-marathon-s7--ahmedabad-buy-tickets",
+  "organiser": "Entertainment Network India Limited - Radio Mirchi (Mumbai)",
+  "end": null,
+  "city": "Ahmedabad",
+  "state": "Gujarat",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1
+  ],
+  "regClose": "2027-02-06",
+  "regCloseConfirmed": false,
+  "regCloseBasis": "sale_end_after_race_day_capped",
+  "regUrl": "https://www.district.in/events/sbi-green-marathon-s7--ahmedabad-buy-tickets",
+  "priceFromInr": 1062.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "Half Marathon",
+    "saleEnd": "2027-02-07",
+    "priceInr": 1770
+   },
+   {
+    "name": "5K Marathon",
+    "saleEnd": "2027-02-07",
+    "priceInr": 1062
+   },
+   {
+    "name": "10K Marathon",
+    "saleEnd": "2027-02-07",
+    "priceInr": 1416
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/sbi-green-marathon-s7--ahmedabad-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "sbi-green-marathon-s7-ahmedabad-2027"
+ },
+ {
+  "name": "Tata Electronics Guwahati International Marathon",
+  "start": "2027-02-07",
+  "source": "district",
+  "url": "https://www.district.in/events/tata-electronics-guwahati-international-marathon-buy-tickets",
+  "organiser": "PMG SPORTS LLP",
+  "end": null,
+  "city": "Guwahati",
+  "state": "Assam",
+  "terrain": "road",
+  "distancesKm": [
+   1.5,
+   5,
+   10,
+   21,
+   42.2
+  ],
+  "regClose": "2027-02-06",
+  "regCloseConfirmed": false,
+  "regCloseBasis": "sale_end_after_race_day_capped",
+  "regUrl": "https://www.district.in/events/tata-electronics-guwahati-international-marathon-buy-tickets",
+  "priceFromInr": 708.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "Phase 4 | Full Marathon",
+    "saleEnd": "2027-02-07",
+    "priceInr": 2007
+   },
+   {
+    "name": "TOPCEM Mazboot Run - 21 Km",
+    "saleEnd": "2027-02-07",
+    "priceInr": 1510
+   },
+   {
+    "name": "Phase 4 | 10 KM Run",
+    "saleEnd": "2027-02-07",
+    "priceInr": 1298
+   },
+   {
+    "name": "Phase 4 | 5 KM Run",
+    "saleEnd": "2027-02-07",
+    "priceInr": 991
+   },
+   {
+    "name": "Phase 4 | 1.5 KM  Run",
+    "saleEnd": "2027-02-07",
+    "priceInr": 708
+   },
+   {
+    "name": "Marathon (For international participants)",
+    "saleEnd": "2027-02-07",
+    "priceInr": 2880
+   },
+   {
+    "name": "Half Marathon (For international participants)",
+    "saleEnd": "2027-02-07",
+    "priceInr": 2399
+   },
+   {
+    "name": "10 KM Run (For international participants)",
+    "saleEnd": "2027-02-07",
+    "priceInr": 1920
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/tata-electronics-guwahati-international-marathon-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "tata-electronics-guwahati-international-marathon-2027"
+ },
+ {
+  "name": "AU Jaipur Marathon",
+  "start": "2027-02-14",
+  "source": "district",
+  "url": "https://www.district.in/events/au-jaipur-marathon-2027-buy-tickets",
+  "organiser": null,
+  "end": null,
+  "city": "Jaipur",
+  "state": "Rajasthan",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.097,
+   42.195,
+   42.2
+  ],
+  "regClose": "2027-02-13",
+  "regCloseConfirmed": false,
+  "regCloseBasis": "sale_end_after_race_day_capped",
+  "regUrl": "https://www.district.in/events/au-jaipur-marathon-2027-buy-tickets",
+  "priceFromInr": 1180.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "AU Jaipur Full Marathon",
+    "saleEnd": "2027-02-14",
+    "priceInr": 3540
+   },
+   {
+    "name": "AU Jaipur International Half Marathon",
+    "saleEnd": "2027-02-14",
+    "priceInr": 2950
+   },
+   {
+    "name": "IIEMR 10K",
+    "saleEnd": "2027-02-14",
+    "priceInr": 1770
+   },
+   {
+    "name": "GCL Dreams 5K",
+    "saleEnd": "2027-02-14",
+    "priceInr": 1180
+   },
+   {
+    "name": "Buddy Run 42.195 KM",
+    "saleEnd": "2027-02-14",
+    "priceInr": 5000
+   },
+   {
+    "name": "Buddy Run 21.097 KM",
+    "saleEnd": "2027-02-14",
+    "priceInr": 4500
+   },
+   {
+    "name": "Buddy Run - IIEMR 10 Km",
+    "saleEnd": "2027-02-14",
+    "priceInr": 2500
+   },
+   {
+    "name": "Buddy Run - GCL Dreams 5 Km",
+    "saleEnd": "2027-02-14",
+    "priceInr": 1500
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/au-jaipur-marathon-2027-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "au-jaipur-marathon-2027"
+ },
+ {
+  "name": "Federal Bank Kochi Marathon",
+  "start": "2027-02-14",
+  "source": "district",
+  "url": "https://www.district.in/events/federal-bank-kochi-marathon-2027-buy-tickets",
+  "organiser": "CLEOSPORTZ",
+  "end": null,
+  "city": "Kochi",
+  "state": "Kerala",
+  "terrain": "road",
+  "distancesKm": [
+   3,
+   10,
+   21.1,
+   42.2
+  ],
+  "regClose": "2027-02-13",
+  "regCloseConfirmed": false,
+  "regCloseBasis": "sale_end_after_race_day_capped",
+  "regUrl": "https://www.district.in/events/federal-bank-kochi-marathon-2027-buy-tickets",
+  "priceFromInr": 700.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "Marathon (Timed)",
+    "saleEnd": "2027-02-14",
+    "priceInr": 1700
+   },
+   {
+    "name": "Half Marathon (Timed)",
+    "saleEnd": "2027-02-14",
+    "priceInr": 1500
+   },
+   {
+    "name": "10 KM (Timed)",
+    "saleEnd": "2027-02-14",
+    "priceInr": 1250
+   },
+   {
+    "name": "3 KM Green Run",
+    "saleEnd": "2027-02-14",
+    "priceInr": 700
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/federal-bank-kochi-marathon-2027-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "federal-bank-kochi-marathon-2027"
+ },
+ {
+  "name": "Healthon Half Marathon Meerut",
+  "start": "2027-02-14",
+  "source": "district",
+  "url": "https://www.district.in/events/healthon-half-marathon-meerut-jan10-2027-buy-tickets",
+  "organiser": "JAGRAN PRAKASHAN LIMITED",
+  "end": null,
+  "city": "Meerut",
+  "state": "Uttar Pradesh",
+  "terrain": "road",
+  "distancesKm": [
+   2,
+   5,
+   10,
+   21
+  ],
+  "regClose": "2027-01-10",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "offer_availability_ends",
+  "regUrl": "https://www.district.in/events/healthon-half-marathon-meerut-jan10-2027-buy-tickets",
+  "priceFromInr": 300.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "2 KM Fun Run",
+    "saleEnd": "2027-01-10",
+    "priceInr": 300
+   },
+   {
+    "name": "5 KM Smart Run",
+    "saleEnd": "2027-01-10",
+    "priceInr": 500
+   },
+   {
+    "name": "10 KM Fitness Run",
+    "saleEnd": "2027-01-10",
+    "priceInr": 700
+   },
+   {
+    "name": "21 KM Freedom Run",
+    "saleEnd": "2027-01-10",
+    "priceInr": 1000
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/healthon-half-marathon-meerut-jan10-2027-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "healthon-half-marathon-meerut-2027"
+ },
+ {
+  "name": "SBI Green Marathon S7 | Delhi",
+  "start": "2027-02-14",
+  "source": "district",
+  "url": "https://www.district.in/events/sbi-green-marathon-s7--delhi-buy-tickets",
+  "organiser": "Entertainment Network India Limited - Radio Mirchi (Mumbai)",
+  "end": null,
+  "city": "Delhi",
+  "state": "Delhi",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1
+  ],
+  "regClose": "2027-02-13",
+  "regCloseConfirmed": false,
+  "regCloseBasis": "sale_end_after_race_day_capped",
+  "regUrl": "https://www.district.in/events/sbi-green-marathon-s7--delhi-buy-tickets",
+  "priceFromInr": 1062.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "Half Marathon",
+    "saleEnd": "2027-02-14",
+    "priceInr": 1770
+   },
+   {
+    "name": "5K Marathon",
+    "saleEnd": "2027-02-14",
+    "priceInr": 1062
+   },
+   {
+    "name": "10K Marathon",
+    "saleEnd": "2027-02-14",
+    "priceInr": 1416
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/sbi-green-marathon-s7--delhi-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "sbi-green-marathon-s7-delhi-2027"
+ },
+ {
+  "name": "Times Internet Half Marathon | Mumbai",
+  "start": "2027-02-14",
+  "source": "district",
+  "url": "https://www.district.in/events/times-internet-half-marathon--mumbai-buy-tickets",
+  "organiser": "Times Internet Limited",
+  "end": null,
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "terrain": "road",
+  "distancesKm": [
+   3,
+   5,
+   10,
+   21
+  ],
+  "regClose": "2027-02-13",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "offer_availability_ends",
+  "regUrl": "https://www.district.in/events/times-internet-half-marathon--mumbai-buy-tickets",
+  "priceFromInr": 1799.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "5 KM Timed Run",
+    "saleEnd": "2027-02-13",
+    "priceInr": 950
+   },
+   {
+    "name": "10 KM Timed Run",
+    "saleEnd": "2027-02-13",
+    "priceInr": 950
+   },
+   {
+    "name": "21 KM Timed Run",
+    "saleEnd": "2027-02-13",
+    "priceInr": 950
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/times-internet-half-marathon--mumbai-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "times-internet-half-marathon-mumbai-2027"
+ },
+ {
+  "name": "Accord Faridabad Half Marathon 5.O",
+  "start": "2027-02-21",
+  "source": "district",
+  "url": "https://www.district.in/events/accord-faridabad-half-marathon-5o-feb20-2027-buy-tickets",
+  "organiser": "SCL HEALTHCARE PRIVATE LIMITED (Haryana - 1)",
+  "end": null,
+  "city": "Faridabad",
+  "state": "Haryana",
+  "terrain": "road",
+  "distancesKm": [
+   3,
+   5,
+   10,
+   21.1
+  ],
+  "regClose": "2027-02-20",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "offer_availability_ends",
+  "regUrl": "https://www.district.in/events/accord-faridabad-half-marathon-5o-feb20-2027-buy-tickets",
+  "priceFromInr": 350.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "Entry Ticket | Family Run 3 KM",
+    "saleEnd": "2027-02-20",
+    "priceInr": 350
+   },
+   {
+    "name": "Entry Ticket | Fun Run 5 KM",
+    "saleEnd": "2027-02-20",
+    "priceInr": 560
+   },
+   {
+    "name": "Entry Ticket | Timed Run 10 KM",
+    "saleEnd": "2027-02-20",
+    "priceInr": 840
+   },
+   {
+    "name": "Entry Ticket | Half Marathon 21.1 KM",
+    "saleEnd": "2027-02-20",
+    "priceInr": 1050
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/accord-faridabad-half-marathon-5o-feb20-2027-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "accord-faridabad-half-marathon-5-o-2027"
+ },
+ {
+  "name": "IEM - UEM Kolkata Marathon",
+  "start": "2027-02-21",
+  "source": "district",
+  "url": "https://www.district.in/events/iem---uem-kolkata-marathon-2027-buy-tickets",
+  "organiser": "Institute of Engineering & Management Trust",
+  "end": null,
+  "city": "Bidhannagar",
+  "state": "West Bengal",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.0975,
+   42.195
+  ],
+  "regClose": "2027-02-20",
+  "regCloseConfirmed": false,
+  "regCloseBasis": "sale_end_after_race_day_capped",
+  "regUrl": "https://www.district.in/events/iem---uem-kolkata-marathon-2027-buy-tickets",
+  "priceFromInr": 600.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "Early Bird | Full Marathon (42.195 KM)",
+    "saleEnd": "2027-02-21",
+    "priceInr": 1300
+   },
+   {
+    "name": "Early Bird | Half Marathon (21.0975 KM)",
+    "saleEnd": "2027-02-21",
+    "priceInr": 1100
+   },
+   {
+    "name": "Early Bird | 10 KM Run",
+    "saleEnd": "2027-02-21",
+    "priceInr": 800
+   },
+   {
+    "name": "Early Bird | 5 KM Run",
+    "saleEnd": "2027-02-21",
+    "priceInr": 600
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/iem---uem-kolkata-marathon-2027-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "iem-uem-kolkata-marathon-2027"
+ },
+ {
+  "name": "SBI Green Marathon S7 | Mumbai",
+  "start": "2027-02-21",
+  "source": "district",
+  "url": "https://www.district.in/events/sbi-green-marathon-s7--mumbai-buy-tickets",
+  "organiser": "Entertainment Network India Limited - Radio Mirchi (Mumbai)",
+  "end": null,
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1
+  ],
+  "regClose": "2027-02-20",
+  "regCloseConfirmed": false,
+  "regCloseBasis": "sale_end_after_race_day_capped",
+  "regUrl": "https://www.district.in/events/sbi-green-marathon-s7--mumbai-buy-tickets",
+  "priceFromInr": 1062.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "Half Marathon",
+    "saleEnd": "2027-02-28",
+    "priceInr": 1770
+   },
+   {
+    "name": "5K Marathon",
+    "saleEnd": "2027-02-28",
+    "priceInr": 1062
+   },
+   {
+    "name": "10K Marathon",
+    "saleEnd": "2027-02-28",
+    "priceInr": 1416
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/sbi-green-marathon-s7--mumbai-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "sbi-green-marathon-s7-mumbai-2027"
+ },
+ {
+  "name": "JBG Aravalli Ultra",
+  "start": "2027-02-28",
+  "source": "ultraracecalendar",
+  "url": "https://ultraracecalendar.com/events/10595/jbg-aravalli-ultra/",
+  "organiser": null,
+  "end": null,
+  "city": "Aravalli",
+  "state": "Gujarat",
+  "terrain": "trail",
+  "distancesKm": [],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://ultraracecalendar.com/calendar/all/ultras/india/",
+  "sources": [
+   "ultraracecalendar"
+  ],
+  "id": "jbg-aravalli-ultra-2027"
+ },
+ {
+  "name": "SBI Green Marathon S7 | Chennai",
+  "start": "2027-02-28",
+  "source": "district",
+  "url": "https://www.district.in/events/sbi-green-marathon-s7--chennai-buy-tickets",
+  "organiser": "Entertainment Network India Limited - Radio Mirchi (Mumbai)",
+  "end": null,
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1
+  ],
+  "regClose": "2027-02-21",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "offer_availability_ends",
+  "regUrl": "https://www.district.in/events/sbi-green-marathon-s7--chennai-buy-tickets",
+  "priceFromInr": 1062.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "Half Marathon",
+    "saleEnd": "2027-02-21",
+    "priceInr": 1770
+   },
+   {
+    "name": "5K Marathon",
+    "saleEnd": "2027-02-21",
+    "priceInr": 1062
+   },
+   {
+    "name": "10K Marathon",
+    "saleEnd": "2027-02-21",
+    "priceInr": 1416
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/sbi-green-marathon-s7--chennai-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "sbi-green-marathon-s7-chennai-2027"
+ },
+ {
+  "name": "Bhatti Mines Ultra",
+  "start": "2027-03-07",
+  "source": "ultraracecalendar",
+  "url": "https://ultraracecalendar.com/events/11305/bhatti-mines-ultra/",
+  "organiser": null,
+  "end": null,
+  "city": "Faridabad",
+  "state": "Haryana",
+  "terrain": "trail",
+  "distancesKm": [],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://ultraracecalendar.com/calendar/all/ultras/india/",
+  "sources": [
+   "ultraracecalendar"
+  ],
+  "id": "bhatti-mines-ultra-2027"
+ },
+ {
+  "name": "International Women's Day Run - Mana Hyderabad Half Marathon",
+  "start": "2027-03-07",
+  "source": "district",
+  "url": "https://www.district.in/events/international-womens-day-run-mana-hyderabad-half-marathon-2027-mar6-2027-buy-tickets",
+  "organiser": "Balaji Ramkumar",
+  "end": null,
+  "city": "Hyderabad",
+  "state": "Telangana",
+  "terrain": "road",
+  "distancesKm": [
+   3,
+   5,
+   10,
+   21
+  ],
+  "regClose": "2027-03-06",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "offer_availability_ends",
+  "regUrl": "https://www.district.in/events/international-womens-day-run-mana-hyderabad-half-marathon-2027-mar6-2027-buy-tickets",
+  "priceFromInr": 699.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "3K FUN RUN ",
+    "saleEnd": "2027-03-06",
+    "priceInr": 699
+   },
+   {
+    "name": "5K RUN  OPEN TO ALL ( TIMING CHIP )",
+    "saleEnd": "2027-03-06",
+    "priceInr": 849
+   },
+   {
+    "name": "10K RUN OPEN TO ALL ( TIMING CHIP )",
+    "saleEnd": "2027-03-06",
+    "priceInr": 949
+   },
+   {
+    "name": "21K HALF MARATHON ( TIMING CHIP )",
+    "saleEnd": "2027-03-06",
+    "priceInr": 1099
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/international-womens-day-run-mana-hyderabad-half-marathon-2027-mar6-2027-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "international-women-s-day-run-mana-hyderabad-half-marathon-2027"
+ },
+ {
+  "name": "Chase Delhi Half marathon",
+  "start": "2027-03-14",
+  "source": "district",
+  "url": "https://www.district.in/events/chase-delhi-half-marathon-2027-mar14-2027-buy-tickets",
+  "organiser": "MAMTA",
+  "end": null,
+  "city": "Dwarka",
+  "state": "Delhi",
+  "terrain": "road",
+  "distancesKm": [
+   2,
+   5,
+   10,
+   21.1
+  ],
+  "regClose": "2027-03-13",
+  "regCloseConfirmed": false,
+  "regCloseBasis": "sale_end_after_race_day_capped",
+  "regUrl": "https://www.district.in/events/chase-delhi-half-marathon-2027-mar14-2027-buy-tickets",
+  "priceFromInr": 800.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "Entry Ticket | 2K Non Timed BIB",
+    "saleEnd": "2027-03-14",
+    "priceInr": 800
+   },
+   {
+    "name": "Entry Ticket | 5K Timed BIB Run",
+    "saleEnd": "2027-03-14",
+    "priceInr": 1200
+   },
+   {
+    "name": "Entry Ticket | 10K Timed BIB Run",
+    "saleEnd": "2027-03-14",
+    "priceInr": 1400
+   },
+   {
+    "name": "Half Marathon Ticket | Timed BIB Run",
+    "saleEnd": "2027-03-14",
+    "priceInr": 1600
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/chase-delhi-half-marathon-2027-mar14-2027-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "chase-delhi-half-marathon-2027"
+ },
+ {
+  "name": "Velachery Women's Day Run",
+  "start": "2027-03-14",
+  "source": "district",
+  "url": "https://www.district.in/events/velachery-womens-day-run-mar13-2027-buy-tickets",
+  "organiser": "RAJESH P",
+  "end": null,
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "terrain": "road",
+  "distancesKm": [
+   3,
+   5,
+   10
+  ],
+  "regClose": "2027-03-13",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "offer_availability_ends",
+  "regUrl": "https://www.district.in/events/velachery-womens-day-run-mar13-2027-buy-tickets",
+  "priceFromInr": 599.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "Entry Ticket | 3KM",
+    "saleEnd": "2027-03-13",
+    "priceInr": 599
+   },
+   {
+    "name": "Entry Ticket | 3 KM x 4 Relay",
+    "saleEnd": "2027-03-13",
+    "priceInr": 2400
+   },
+   {
+    "name": "Entry Ticket | 5 KM",
+    "saleEnd": "2027-03-13",
+    "priceInr": 699
+   },
+   {
+    "name": "Entry Ticket | 5 KM Easy Run ",
+    "saleEnd": "2027-03-13",
+    "priceInr": 699
+   },
+   {
+    "name": "Entry Ticket | 5 KM Fun Run",
+    "saleEnd": "2027-03-13",
+    "priceInr": 699
+   },
+   {
+    "name": "Entry Ticket | 10 KM",
+    "saleEnd": "2027-03-13",
+    "priceInr": 799
+   },
+   {
+    "name": "Entry Ticket | 10 KM Run",
+    "saleEnd": "2027-03-13",
+    "priceInr": 799
+   },
+   {
+    "name": "Entry Ticket | 10 KM Fun Run",
+    "saleEnd": "2027-03-13",
+    "priceInr": 799
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/velachery-womens-day-run-mar13-2027-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "velachery-women-s-day-run-2027"
+ },
+ {
+  "name": "Ootyultra",
+  "start": "2027-03-21",
+  "source": "ultraracecalendar",
+  "url": "https://ultraracecalendar.com/events/2458/ootyultra/",
+  "organiser": null,
+  "end": null,
+  "city": "Ooty",
+  "state": "Tamil Nadu",
+  "terrain": "trail",
+  "distancesKm": [],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://ultraracecalendar.com/calendar/all/ultras/india/",
+  "sources": [
+   "ultraracecalendar"
+  ],
+  "id": "ootyultra-2027"
+ },
+ {
+  "name": "World Women’s Day Run – Namma Chennai",
+  "start": "2027-03-21",
+  "source": "district",
+  "url": "https://www.district.in/events/world-womens-day-run-namma-chennai-2027-mar20-2027-buy-tickets",
+  "organiser": "Balaji Ramkumar",
+  "end": null,
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "terrain": "road",
+  "distancesKm": [
+   3,
+   5,
+   10
+  ],
+  "regClose": "2027-03-20",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "offer_availability_ends",
+  "regUrl": "https://www.district.in/events/world-womens-day-run-namma-chennai-2027-mar20-2027-buy-tickets",
+  "priceFromInr": 599.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "3K Fun Run ",
+    "saleEnd": "2027-03-20",
+    "priceInr": 599
+   },
+   {
+    "name": "5K Run | Below 50",
+    "saleEnd": "2027-03-20",
+    "priceInr": 699
+   },
+   {
+    "name": "5K Run | Above 50",
+    "saleEnd": "2027-03-20",
+    "priceInr": 699
+   },
+   {
+    "name": "10K Run | Below 50",
+    "saleEnd": "2027-03-20",
+    "priceInr": 799
+   },
+   {
+    "name": "10K Run | Above 50",
+    "saleEnd": "2027-03-20",
+    "priceInr": 799
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/world-womens-day-run-namma-chennai-2027-mar20-2027-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "world-women-s-day-run-namma-chennai-2027"
+ },
+ {
+  "name": "WHITE SAND ULTRA 2027 | KUTCH, BHUJ",
+  "start": "2027-03-27",
+  "source": "konfhub",
+  "url": "https://konfhub.com/white-sand-ultra-2027",
+  "organiser": "The Hell Race",
+  "end": "2027-03-29",
+  "city": "Bhuj",
+  "state": "Gujarat",
+  "terrain": "trail",
+  "distancesKm": [],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://konfhub.com/white-sand-ultra-2027",
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://konfhub.com/white-sand-ultra-2027",
+  "sources": [
+   "konfhub"
+  ],
+  "id": "white-sand-ultra-2027-kutch-bhuj-2027"
+ },
+ {
+  "name": "Times Internet Half Marathon | Delhi",
+  "start": "2027-03-28",
+  "source": "district",
+  "url": "https://www.district.in/events/times-internet-half-marathon--delhi-buy-tickets",
+  "organiser": "Times Internet Limited",
+  "end": null,
+  "city": "Delhi",
+  "state": "Delhi",
+  "terrain": "road",
+  "distancesKm": [
+   3,
+   5,
+   10,
+   21
+  ],
+  "regClose": "2027-03-27",
+  "regCloseConfirmed": false,
+  "regCloseBasis": "sale_end_after_race_day_capped",
+  "regUrl": "https://www.district.in/events/times-internet-half-marathon--delhi-buy-tickets",
+  "priceFromInr": 1799.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "General 3K",
+    "saleEnd": "2027-03-28",
+    "priceInr": 1799
+   },
+   {
+    "name": "Premium Pass 3K",
+    "saleEnd": "2027-03-28",
+    "priceInr": 5500
+   },
+   {
+    "name": "General 5K",
+    "saleEnd": "2027-03-28",
+    "priceInr": 2199
+   },
+   {
+    "name": "Premium Pass 5K",
+    "saleEnd": "2027-03-28",
+    "priceInr": 6999
+   },
+   {
+    "name": "General 10K",
+    "saleEnd": "2027-03-28",
+    "priceInr": 2499
+   },
+   {
+    "name": "Premium Pass 10K",
+    "saleEnd": "2027-03-28",
+    "priceInr": 8499
+   },
+   {
+    "name": "General 21K",
+    "saleEnd": "2027-03-28",
+    "priceInr": 2999
+   },
+   {
+    "name": "Premium Pass 21K",
+    "saleEnd": "2027-03-28",
+    "priceInr": 9999
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/times-internet-half-marathon--delhi-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "times-internet-half-marathon-delhi-2027"
+ },
+ {
+  "name": "The - Silk Route Ultra Trail",
+  "start": "2027-04-10",
+  "source": "ultraracecalendar",
+  "url": "https://ultraracecalendar.com/events/3628/the-silk-route-ultra-trail/",
+  "organiser": null,
+  "end": null,
+  "city": "Narkanda",
+  "state": "Himachal Pradesh",
+  "terrain": "trail",
+  "distancesKm": [],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://ultraracecalendar.com/calendar/all/ultras/india/",
+  "sources": [
+   "ultraracecalendar"
+  ],
+  "id": "the-silk-route-ultra-trail-2027"
+ },
+ {
+  "name": "Mukteshwar Ultra by Ultrawarrior",
+  "start": "2027-04-11",
+  "source": "ultraracecalendar",
+  "url": "https://ultraracecalendar.com/events/5873/mukteshwar-ultra-by-ultrawarrior/",
+  "organiser": null,
+  "end": null,
+  "city": "Mukteshwar",
+  "state": "Uttarakhand",
+  "terrain": "trail",
+  "distancesKm": [],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://ultraracecalendar.com/calendar/all/ultras/india/",
+  "sources": [
+   "ultraracecalendar"
+  ],
+  "id": "mukteshwar-ultra-by-ultrawarrior-2027"
+ },
+ {
+  "name": "Nanda Sacred Trails",
+  "start": "2027-04-11",
+  "source": "ultraracecalendar",
+  "url": "https://ultraracecalendar.com/events/7528/nanda-sacred-trails/",
+  "organiser": null,
+  "end": null,
+  "city": "Kuling",
+  "state": "Uttarakhand",
+  "terrain": "trail",
+  "distancesKm": [],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://ultraracecalendar.com/calendar/all/ultras/india/",
+  "sources": [
+   "ultraracecalendar"
+  ],
+  "id": "nanda-sacred-trails-2027"
+ },
+ {
+  "name": "JBG Goechala Trail Ultra",
+  "start": "2027-05-01",
+  "source": "ultraracecalendar",
+  "url": "https://ultraracecalendar.com/events/6224/jbg-goechala-trail-ultra/",
+  "organiser": null,
+  "end": null,
+  "city": "West",
+  "state": "Sikkim",
+  "terrain": "trail",
+  "distancesKm": [],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://ultraracecalendar.com/calendar/all/ultras/india/",
+  "sources": [
+   "ultraracecalendar"
+  ],
+  "id": "jbg-goechala-trail-ultra-2027"
+ },
+ {
+  "name": "Patnitop Marathon",
+  "start": "2027-05-30",
+  "source": "ultraracecalendar",
+  "url": "https://ultraracecalendar.com/events/6256/patnitop-marathon/",
+  "organiser": null,
+  "end": null,
+  "city": "Pathankot",
+  "state": "Punjab",
+  "terrain": "road",
+  "distancesKm": [],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://ultraracecalendar.com/calendar/all/ultras/india/",
+  "sources": [
+   "ultraracecalendar"
+  ],
+  "id": "patnitop-marathon-2027"
+ },
+ {
+  "name": "Himalayan Xtreme Trail Running Fest",
+  "start": "2027-07-03",
+  "source": "ultraracecalendar",
+  "url": "https://ultraracecalendar.com/events/6454/himalayan-xtreme-trail-running-fest/",
+  "organiser": null,
+  "end": null,
+  "city": "Himachal Pradesh",
+  "state": "Himachal Pradesh",
+  "terrain": "trail",
+  "distancesKm": [],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://ultraracecalendar.com/calendar/all/ultras/india/",
+  "sources": [
+   "ultraracecalendar"
+  ],
+  "id": "himalayan-xtreme-trail-running-fest-2027"
+ },
+ {
+  "name": "Ladakh Umling La Challenge",
+  "start": "2027-07-10",
+  "source": "organiser:ladakhumlinglachallenge.sarmang.com",
+  "url": "https://ladakhumlinglachallenge.sarmang.com/",
+  "organiser": "Sarmang Society",
+  "end": null,
+  "city": "Ladakh",
+  "state": "Ladakh",
+  "terrain": "road",
+  "distancesKm": [
+   10,
+   21,
+   42,
+   50,
+   70
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://ladakhumlinglachallenge.sarmang.com/",
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://ladakhumlinglachallenge.sarmang.com/",
+  "sources": [
+   "organiser:ladakhumlinglachallenge.sarmang.com",
+   "ultraracecalendar"
+  ],
+  "id": "ladakh-umling-la-challenge-2027"
+ },
+ {
+  "name": "Bir Billing Ultra",
+  "start": "2027-07-17",
+  "source": "ultraracecalendar",
+  "url": "https://ultraracecalendar.com/events/7865/bir-billing-ultra/",
+  "organiser": null,
+  "end": null,
+  "city": "Bir",
+  "state": "Himachal Pradesh",
+  "terrain": "trail",
+  "distancesKm": [],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://ultraracecalendar.com/calendar/all/ultras/india/",
+  "sources": [
+   "ultraracecalendar"
+  ],
+  "id": "bir-billing-ultra-2027"
+ },
+ {
+  "name": "Bangalore Ultra Marathon",
+  "start": "2027-07-25",
+  "source": "ultraracecalendar",
+  "url": "https://ultraracecalendar.com/events/6041/bangalore-ultra-marathon/",
+  "organiser": null,
+  "end": null,
+  "city": "Kempapura Agrahara",
+  "state": "Karnataka",
+  "terrain": "trail",
+  "distancesKm": [],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://ultraracecalendar.com/calendar/all/ultras/india/",
+  "sources": [
+   "ultraracecalendar"
+  ],
+  "id": "bangalore-ultra-marathon-2027"
+ },
+ {
+  "name": "Rajdari Monsoon Ultra | Ultrawarrior",
+  "start": "2027-08-01",
+  "source": "ultraracecalendar",
+  "url": "https://ultraracecalendar.com/events/7418/rajdari-monsoon-ultra-ultrawarrior/",
+  "organiser": null,
+  "end": null,
+  "city": "Uttar Pradesh",
+  "state": "Uttar Pradesh",
+  "terrain": "trail",
+  "distancesKm": [],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://ultraracecalendar.com/calendar/all/ultras/india/",
+  "sources": [
+   "ultraracecalendar"
+  ],
+  "id": "rajdari-monsoon-ultra-ultrawarrior-2027"
+ },
+ {
+  "name": "Chennai Trail Ultra",
+  "start": "2027-09-05",
+  "source": "ultraracecalendar",
+  "url": "https://ultraracecalendar.com/events/4124/chennai-trail-ultra/",
+  "organiser": null,
+  "end": null,
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "terrain": "trail",
+  "distancesKm": [],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://ultraracecalendar.com/calendar/all/ultras/india/",
+  "sources": [
+   "ultraracecalendar"
+  ],
+  "id": "chennai-trail-ultra-2027"
+ }
+]
