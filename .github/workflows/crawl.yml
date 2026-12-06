@@ -2,7 +2,7 @@ name: Crawl races
 
 on:
   schedule:
-    - cron: "30 0 * * *"   # 06:00 India time, daily
+    - cron: "30 0 * * 1"   # 06:00 India time, every Monday
   workflow_dispatch:
     inputs:
       only:
