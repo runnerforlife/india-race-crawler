@@ -45,3 +45,11 @@ GitHub Actions runs it daily at 06:00 India time (`.github/workflows/crawl.yml`)
 
 Add organiser URLs to `seeds.json`. For a new registration platform, add a pattern to `PLATFORM_ROUTES`
 in `crawler/adapters/platforms.py`; pages with schema.org Event data work with no other code.
+
+## Race thumbnails
+
+Each run reads the event page's `og:image` (or `twitter:image`), crops it to 480x300 WebP (quality 68)
+and saves it as `data/thumbs/<id>.webp`; the record gets `thumb` and `thumbCredit` (the page it came from).
+Images under 300x160, and images shared by several races (usually a logo), are skipped.
+`data/thumbs/index.json` caches what was found, so later runs only fetch new races. Needs Pillow
+(the workflow installs it); `--no-thumbs` turns this off.

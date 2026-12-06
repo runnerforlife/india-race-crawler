@@ -126,6 +126,58 @@ class SeriesNotMerged(unittest.TestCase):
         self.assertEqual(len(dedupe([a, b])), 2)
 
 
+class StaleDate(unittest.TestCase):
+    def test_same_name_other_date_merges_but_monthly_series_does_not(self):
+        a = Event(name="Ladakh Umling La Challenge", start="2027-07-10", source="organiser:ladakhumlinglachallenge.sarmang.com", url="o").finish(TODAY)
+        b = Event(name="Ladakh Umlingla Challenge", start="2027-07-20", source="manual", url="c").finish(TODAY)
+        out = dedupe([a, b])
+        self.assertEqual([e.start for e in out], ["2027-07-10"])
+        m1 = Event(name="Cubbon Park Monthly 10K", start="2027-01-10", source="district", url="1").finish(TODAY)
+        m2 = Event(name="Cubbon Park Monthly 10K", start="2027-02-07", source="district", url="2").finish(TODAY)
+        self.assertEqual(len(dedupe([m1, m2])), 2)
+
+
+class Thumbs(unittest.TestCase):
+    def test_og_image_crop_and_shared_logo(self):
+        import io, json, tempfile
+        try:
+            from PIL import Image
+        except ImportError:
+            self.skipTest("Pillow not installed")
+        from crawler.thumbs import add_thumbs, image_url
+
+        self.assertEqual(image_url('<meta property="og:image" content="/img/a.jpg">', "https://x.in/race/"), "https://x.in/img/a.jpg")
+        self.assertEqual(image_url('<meta name="twitter:image" content="https://cdn.x/b.png">', "https://x.in/"), "https://cdn.x/b.png")
+
+        def png(w, h):
+            b = io.BytesIO()
+            Image.new("RGB", (w, h), (200, 30, 30)).save(b, "PNG")
+            return b.getvalue()
+        pages = {"https://a.in/": '<meta property="og:image" content="https://a.in/hero.jpg">',
+                 "https://b.in/": '<meta property="og:image" content="https://b.in/tiny.png">',
+                 "https://c.in/": '<meta property="og:image" content="https://site.in/brand.png">',
+                 "https://d.in/": '<meta property="og:image" content="https://site.in/brand.png">'}
+        imgs = {"https://a.in/hero.jpg": png(1200, 630), "https://b.in/tiny.png": png(200, 100), "https://site.in/brand.png": png(800, 800)}
+
+        class F(FakeFetcher):
+            def _raw(self, url, check=True, accept="*/*"):
+                return imgs[url]
+        f = F(pages)
+        evs = [Event(name=n, start="2027-02-01", source="district", url=u).finish(TODAY)
+               for n, u in [("Alpha Run", "https://a.in/"), ("Beta Run", "https://b.in/"), ("Gamma Run", "https://c.in/"), ("Delta Run", "https://d.in/")]]
+        with tempfile.TemporaryDirectory() as d:
+            stats = add_thumbs(evs, f, Path(d), log=lambda *_: None)
+            self.assertEqual(stats["withThumb"], 1)
+            self.assertEqual(evs[0].thumb, f"thumbs/{evs[0].id}.webp")
+            self.assertEqual(evs[0].thumbCredit, "https://a.in/")
+            self.assertEqual(Image.open(Path(d) / evs[0].thumb).size, (480, 300))
+            self.assertIsNone(evs[2].thumb)
+            # second run reuses the cache without fetching pages
+            f.routes = {}
+            self.assertEqual(add_thumbs(evs, f, Path(d), log=lambda *_: None)["reused"], 1)
+            json.loads((Path(d) / "thumbs" / "index.json").read_text())
+
+
 class Robots(unittest.TestCase):
     def test_skip_list(self):
         f = Fetcher(delay=0)

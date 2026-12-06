@@ -23,10 +23,20 @@ def tokens(name: str) -> set[str]:
     return {w for w in words if w not in STOP and not re.fullmatch(r"\d+k?m?", w)} or set(words)
 
 
+def squash(name: str) -> str:
+    """Name with spaces, punctuation and years removed: "Umling La" and "Umlingla" match."""
+    return "".join(re.findall(r"[a-z0-9]+", re.sub(r"\b20\d\d\b", "", name.lower())))
+
+
 def same_race(a: Event, b: Event) -> bool:
     gap = abs((date.fromisoformat(a.start) - date.fromisoformat(b.start)).days)
     if gap > 3:
-        return False
+        # Calendars and hand-entered records sometimes carry a stale date (e.g. Ladakh Umling La:
+        # 10 Jul on the organiser site, 20 Jul elsewhere). Same exact name, same year, within a
+        # month, and not two registration-platform listings (which can be a monthly series).
+        return (gap <= 31 and a.start[:4] == b.start[:4] and max(rank(a.source), rank(b.source)) >= 2
+                and not (a.state and b.state and a.state != b.state)
+                and squash(a.name) == squash(b.name) and len(squash(a.name)) >= 8)
     if a.state and b.state and a.state != b.state:
         return False  # same series, different city (e.g. SBI Green Marathon Pune vs Bengaluru)
     ca, cb = (a.city or "").lower(), (b.city or "").lower()
@@ -49,6 +59,8 @@ def merge(group: list[Event]) -> Event:
         for f in ("organiser", "end", "city", "state", "regUrl", "priceFromInr"):
             if getattr(best, f) in (None, "", []) and getattr(other, f) not in (None, "", []):
                 setattr(best, f, getattr(other, f))
+        if not best.thumb and other.thumb:
+            best.thumb, best.thumbCredit = other.thumb, other.thumbCredit
         if not best.regCloseConfirmed and other.regCloseConfirmed:
             best.regClose, best.regCloseConfirmed, best.regCloseBasis = other.regClose, True, other.regCloseBasis
             best.perDistanceClose = other.perDistanceClose or best.perDistanceClose

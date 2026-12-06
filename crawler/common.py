@@ -324,6 +324,8 @@ class Event:
     sourceUrl: str | None = None
     sources: list = field(default_factory=list)
     id: str | None = None
+    thumb: str | None = None            # thumbs/<id>.webp, made by crawler.thumbs
+    thumbCredit: str | None = None      # page the image came from
 
     def finish(self, today: str) -> "Event":
         self.name = re.sub(r"\s*[-|–]?\s*\b20\d\d\b\s*$", "", " ".join(self.name.split())).strip() or self.name
