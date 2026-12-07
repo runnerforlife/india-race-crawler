@@ -233,6 +233,8 @@ PLATFORM_ROUTES = [
     (re.compile(r"konfhub\.com/[a-z0-9-]+/?$"), "konfhub"),
     (re.compile(r"ifinish\.in/running/[A-Za-z0-9_-]+"), "ifinish"),
     (re.compile(r"mysamay\.in/e/[A-Za-z0-9_-]+"), "mysamay"),
+    (re.compile(r"bookmyrace\.in/events/[a-z0-9-]+/?$"), "bookmyrace"),
+    (re.compile(r"kheldwar\.com/event/[a-z0-9-]+"), "kheldwar"),
 ]
 
 
@@ -251,6 +253,12 @@ def fetch_platform_link(f: Fetcher, url: str, today: str) -> list[Event]:
         return [ev] if ev else []
     if name == "konfhub":
         return f.safe(lambda u: konfhub_page(f, u, today), url, "konfhub") or []
+    if name == "bookmyrace":
+        from .pages import bookmyrace_page
+        return f.safe(lambda u: bookmyrace_page(f, u, today), url, "bookmyrace") or []
+    if name == "kheldwar":
+        from .pages import meta_page
+        return f.safe(lambda u: meta_page(f, u, "kheldwar", today), url, "kheldwar") or []
     if name:
         return f.safe(lambda u: jsonld_page(f, u, name, today), url, name) or []
     return []

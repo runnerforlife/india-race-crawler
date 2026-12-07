@@ -10,6 +10,7 @@ import re
 import urllib.parse
 
 from ..common import Fetcher, Event, links, parse_human_date, is_running
+from .pages import page_event
 from .platforms import fetch_platform_link, from_jsonld, route
 
 URC_PAGES = ["https://ultraracecalendar.com/calendar/all/ultras/india/"]  # page 2 uses ?page=, which robots.txt disallows
@@ -59,6 +60,11 @@ def organiser_sites(f: Fetcher, seeds: list[str], today: str, max_pages: int = 1
                         events += fetch_platform_link(f, href, today)
                 elif urllib.parse.urlsplit(href).netloc == host and href not in seen and (RACE_LINK.search(href) or RACE_LINK.search(text)):
                     queue.append(href)
+            if not found:  # no structured data: read the race date from the page's own words
+                ev = page_event(html, url, f"organiser:{host}", today)
+                if ev:
+                    events.append(ev)
+                    found = [ev]
             if not found:
                 cand = candidate(html, url, today)
                 if cand:

@@ -7,10 +7,10 @@ from datetime import date
 from . import details
 from .common import Event
 
-STOP = {"the", "of", "and", "a", "run", "race", "marathon", "ultra", "trail", "edition", "season", "india", "by", "2026", "2027", "2028"}
+STOP = {"the", "of", "and", "a", "run", "race", "marathon", "half", "full", "ultra", "trail", "edition", "season", "india", "by", "2026", "2027", "2028"}
 # Which source wins for each kind of field. Registration platforms know deadlines and prices;
 # organiser sites know their own race; calendars only fill gaps.
-RANK = {"zenmountain": 0, "district": 1, "konfhub": 1, "ifinish": 1, "mysamay": 1}
+RANK = {"zenmountain": 0, "district": 1, "konfhub": 1, "ifinish": 1, "mysamay": 1, "bookmyrace": 1, "kheldwar": 1}
 
 
 def rank(source: str) -> int:
@@ -43,6 +43,8 @@ def same_race(a: Event, b: Event) -> bool:
     ca, cb = (a.city or "").lower(), (b.city or "").lower()
     if ca and cb and ca not in cb and cb not in ca and a.state != b.state:
         return False
+    if squash(a.name) == squash(b.name) and len(squash(a.name)) >= 6:
+        return True  # "OotyUltra" and "Ooty Ultra"
     ta, tb = tokens(a.name), tokens(b.name)
     if not ta or not tb:
         return False
@@ -50,7 +52,10 @@ def same_race(a: Event, b: Event) -> bool:
     if overlap >= 0.6:
         return True
     # same day, same city, and some shared word: likely the same race named differently
-    return gap == 0 and a.city and b.city and a.city.lower() == b.city.lower() and overlap > 0
+    if not (gap == 0 and a.city and b.city and a.city.lower() == b.city.lower()):
+        return False
+    place = set(re.findall(r"[a-z0-9]+", f"{a.city} {a.state or ''} {b.state or ''}".lower()))
+    return bool((ta & tb) - place)  # a shared word other than the city's name
 
 
 def merge(group: list[Event]) -> Event:

@@ -1001,5 +1001,738 @@
   "id": "trimbak-2027",
   "thumb": null,
   "thumbCredit": null
+ },
+ {
+  "name": "Araku Valley Ultra Trail Run",
+  "start": "2027-02-12",
+  "source": "manual",
+  "url": "https://arakuultrarun.com/",
+  "organiser": "Sports Authority of Andhra Pradesh",
+  "end": "2027-02-14",
+  "city": "Araku Valley",
+  "state": "Andhra Pradesh",
+  "terrain": "trail",
+  "distancesKm": [
+   60,
+   100,
+   161,
+   167
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://kheldwar.com/event/araku-ultra",
+  "priceFromInr": null,
+  "regStatus": "open",
+  "perDistanceClose": [],
+  "sourceUrl": "https://arakuultrarun.com/",
+  "sources": [
+   "manual"
+  ],
+  "id": "araku-valley-ultra-trail-run-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "elevationGainM": 7490,
+  "detailsFrom": "https://arakuultrarun.com/"
+ },
+ {
+  "name": "Auroville Marathon 2027",
+  "start": "2027-02-14",
+  "source": "manual",
+  "url": "https://www.aurovillemarathon.com/",
+  "organiser": null,
+  "end": null,
+  "city": "Auroville",
+  "state": "Tamil Nadu",
+  "terrain": "road",
+  "distancesKm": [
+   10,
+   21.1,
+   42.2
+  ],
+  "regClose": "2026-12-31",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "organiser_published",
+  "regUrl": "https://racesregistrations.com/event/610",
+  "priceFromInr": null,
+  "regStatus": "open",
+  "perDistanceClose": [],
+  "sourceUrl": "https://www.aurovillemarathon.com/",
+  "sources": [
+   "manual"
+  ],
+  "id": "auroville-marathon-2027",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "Ooty Ultra",
+  "start": "2027-03-21",
+  "source": "manual",
+  "url": "https://ootyultra.com/",
+  "organiser": "KaysFIT Academy",
+  "end": null,
+  "city": "Ooty",
+  "state": "Tamil Nadu",
+  "terrain": "trail",
+  "distancesKm": [
+   15,
+   30,
+   50,
+   60,
+   75,
+   90
+  ],
+  "regClose": "2027-02-28",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "organiser_published",
+  "regUrl": "https://ootyultra.com/register.html",
+  "priceFromInr": 1950,
+  "regStatus": "open",
+  "perDistanceClose": [],
+  "sourceUrl": "https://ootyultra.com/",
+  "sources": [
+   "manual"
+  ],
+  "id": "ooty-ultra-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "elevationGainM": 2853,
+  "detailsFrom": "https://ootyultra.com/",
+  "cutoffs": [
+   {
+    "km": 30,
+    "hours": 5.5
+   },
+   {
+    "km": 50,
+    "hours": 9.5
+   },
+   {
+    "km": 60,
+    "hours": 10.5
+   },
+   {
+    "km": 75,
+    "hours": 12
+   },
+   {
+    "km": 90,
+    "hours": 12
+   }
+  ]
+ },
+ {
+  "name": "The Fort Ultra",
+  "start": "2027-02-06",
+  "source": "manual",
+  "url": "https://konfhub.com/thefortultra",
+  "organiser": null,
+  "end": null,
+  "city": "Udaipur",
+  "state": "Rajasthan",
+  "terrain": "trail",
+  "distancesKm": [
+   50,
+   100,
+   161
+  ],
+  "regClose": "2027-01-25",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "organiser_published",
+  "regUrl": "https://konfhub.com/thefortultra",
+  "priceFromInr": 6999,
+  "regStatus": "open",
+  "perDistanceClose": [],
+  "sourceUrl": "https://konfhub.com/thefortultra",
+  "sources": [
+   "manual"
+  ],
+  "id": "the-fort-ultra-2027",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "Tata Ultra Marathon 2027",
+  "start": "2027-02-21",
+  "source": "manual",
+  "url": "https://www.tataultramarathon.com/",
+  "organiser": null,
+  "end": null,
+  "city": "Lonavala",
+  "state": "Maharashtra",
+  "terrain": "trail",
+  "distancesKm": [
+   35,
+   50
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://www.tataultramarathon.com/",
+  "priceFromInr": null,
+  "regStatus": "open",
+  "perDistanceClose": [],
+  "sourceUrl": "https://www.tataultramarathon.com/",
+  "sources": [
+   "manual"
+  ],
+  "id": "tata-ultra-marathon-2027",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "Pangong Frozen Lake Marathon 2027",
+  "start": "2027-02-24",
+  "source": "manual",
+  "url": "https://pangongfrozenlakemarathon.com/",
+  "organiser": "Adventure Sports Foundation of Ladakh",
+  "end": "2027-02-25",
+  "city": "Pangong Tso",
+  "state": "Ladakh",
+  "terrain": "trail",
+  "distancesKm": [
+   5,
+   10,
+   21.1,
+   42.2,
+   55
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://pangongfrozenlakemarathon.com/",
+  "priceFromInr": null,
+  "regStatus": "open",
+  "perDistanceClose": [],
+  "sourceUrl": "https://pangongfrozenlakemarathon.com/",
+  "sources": [
+   "manual"
+  ],
+  "id": "pangong-frozen-lake-marathon-2027",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "Dhanaulti Ultra 2027",
+  "start": "2027-02-07",
+  "source": "manual",
+  "url": "https://bookmyrace.in/events/dhanaulti-ultra-dehradun-2027",
+  "organiser": "RunGreen",
+  "end": null,
+  "city": "Dehradun",
+  "state": "Uttarakhand",
+  "terrain": "trail",
+  "distancesKm": [
+   10,
+   25,
+   50,
+   76
+  ],
+  "regClose": "2027-01-15",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "organiser_published",
+  "regUrl": "https://bookmyrace.in/events/dhanaulti-ultra-dehradun-2027",
+  "priceFromInr": 2500,
+  "regStatus": "open",
+  "perDistanceClose": [],
+  "sourceUrl": "https://bookmyrace.in/events/dhanaulti-ultra-dehradun-2027",
+  "sources": [
+   "manual"
+  ],
+  "id": "dhanaulti-ultra-2027",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "Deathman: The Mountain Trail 2027",
+  "start": "2027-05-02",
+  "source": "manual",
+  "url": "https://bookmyrace.in/events/deathman-the-mountain-trail-2027-2nd-edition",
+  "organiser": "Ambhos",
+  "end": null,
+  "city": "Dehradun",
+  "state": "Uttarakhand",
+  "terrain": "trail",
+  "distancesKm": [
+   75
+  ],
+  "regClose": "2026-12-14",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "organiser_published",
+  "regUrl": "https://bookmyrace.in/events/deathman-the-mountain-trail-2027-2nd-edition",
+  "priceFromInr": 9999,
+  "regStatus": "open",
+  "perDistanceClose": [],
+  "sourceUrl": "https://bookmyrace.in/events/deathman-the-mountain-trail-2027-2nd-edition",
+  "sources": [
+   "manual"
+  ],
+  "id": "deathman-the-mountain-trail-2027",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "Deathman: The Jungle Run 2027",
+  "start": "2027-08-14",
+  "source": "manual",
+  "url": "https://bookmyrace.in/events/deathman-the-jungle-run-125-km-rohtas",
+  "organiser": "Ambhos",
+  "end": "2027-08-15",
+  "city": "Rohtas",
+  "state": "Bihar",
+  "terrain": "trail",
+  "distancesKm": [
+   125
+  ],
+  "regClose": "2026-12-14",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "organiser_published",
+  "regUrl": "https://bookmyrace.in/events/deathman-the-jungle-run-125-km-rohtas",
+  "priceFromInr": 11500,
+  "regStatus": "open",
+  "perDistanceClose": [],
+  "sourceUrl": "https://bookmyrace.in/events/deathman-the-jungle-run-125-km-rohtas",
+  "sources": [
+   "manual"
+  ],
+  "id": "deathman-the-jungle-run-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "cutoffs": [
+   {
+    "km": 125,
+    "hours": 22
+   }
+  ],
+  "detailsFrom": "https://bookmyrace.in/events/deathman-the-jungle-run-125-km-rohtas"
+ },
+ {
+  "name": "SKF Goa River Marathon 2026",
+  "start": "2026-12-13",
+  "source": "manual",
+  "url": "https://www.skfgoarivermarathon.com/",
+  "organiser": "Vasco Sports Club",
+  "end": null,
+  "city": "Vasco da Gama",
+  "state": "Goa",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1,
+   32.2,
+   42.2
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://ifinish.in/running/SKF_2026",
+  "priceFromInr": null,
+  "regStatus": "open",
+  "perDistanceClose": [],
+  "sourceUrl": "https://www.skfgoarivermarathon.com/",
+  "sources": [
+   "manual"
+  ],
+  "id": "skf-goa-river-marathon-2026",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "Rotary Queen City Half Marathon 2026",
+  "start": "2026-12-20",
+  "source": "manual",
+  "url": "https://bookmyrace.in/events/rotary-queen-city-half-marathon-2026",
+  "organiser": "Rotary Club of Bombay Queen City",
+  "end": null,
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1
+  ],
+  "regClose": "2026-12-12",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "organiser_published",
+  "regUrl": "https://registrations.indiarunning.com/rotaryqueencityhalfmarathon2026-38601",
+  "priceFromInr": null,
+  "regStatus": "open",
+  "perDistanceClose": [],
+  "sourceUrl": "https://bookmyrace.in/events/rotary-queen-city-half-marathon-2026",
+  "sources": [
+   "manual"
+  ],
+  "id": "rotary-queen-city-half-marathon-2026",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "Freshworks Chennai Marathon 2027",
+  "start": "2027-01-03",
+  "source": "manual",
+  "url": "https://thechennaimarathon.com/",
+  "organiser": "Chennai Runners",
+  "end": null,
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "terrain": "road",
+  "distancesKm": [
+   10,
+   21.1,
+   32,
+   42.2
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://myprofile.thechennaimarathon.com/",
+  "priceFromInr": null,
+  "regStatus": "open",
+  "perDistanceClose": [],
+  "sourceUrl": "https://thechennaimarathon.com/",
+  "sources": [
+   "manual"
+  ],
+  "id": "freshworks-chennai-marathon-2027",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "Ekal Run Kolkata 2027",
+  "start": "2027-01-10",
+  "source": "manual",
+  "url": "https://bookmyrace.in/events/ekal-run-kolkata-2027",
+  "organiser": "FTS Yuva Kolkata",
+  "end": null,
+  "city": "Kolkata",
+  "state": "West Bengal",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1
+  ],
+  "regClose": "2026-12-31",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "organiser_published",
+  "regUrl": "https://registrations.indiarunning.com/ekal_run_52496",
+  "priceFromInr": null,
+  "regStatus": "open",
+  "perDistanceClose": [],
+  "sourceUrl": "https://bookmyrace.in/events/ekal-run-kolkata-2027",
+  "sources": [
+   "manual"
+  ],
+  "id": "ekal-run-kolkata-2027",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "Hindustan Marathon 2027",
+  "start": "2027-01-31",
+  "source": "manual",
+  "url": "https://bookmyrace.in/events/hindustan-marathon-12th-edition-2027",
+  "organiser": "Hindustan Marathon",
+  "end": null,
+  "city": "New Delhi",
+  "state": "Delhi",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1
+  ],
+  "regClose": "2026-12-30",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "organiser_published",
+  "regUrl": "https://registrations.indiarunning.com/hindustan_marathon_12th_edition_24063",
+  "priceFromInr": null,
+  "regStatus": "open",
+  "perDistanceClose": [],
+  "sourceUrl": "https://bookmyrace.in/events/hindustan-marathon-12th-edition-2027",
+  "sources": [
+   "manual"
+  ],
+  "id": "hindustan-marathon-2027",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "Indian Navy Half Marathon 2027",
+  "start": "2027-02-07",
+  "source": "manual",
+  "url": "https://bookmyrace.in/events/indian-navy-half-marathon-2027",
+  "organiser": "Indian Navy",
+  "end": null,
+  "city": "New Delhi",
+  "state": "Delhi",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1
+  ],
+  "regClose": "2027-01-26",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "organiser_published",
+  "regUrl": "https://registrations.indiarunning.com/indiannavyhalfmarathon2027-21281",
+  "priceFromInr": 675,
+  "regStatus": "open",
+  "perDistanceClose": [],
+  "sourceUrl": "https://bookmyrace.in/events/indian-navy-half-marathon-2027",
+  "sources": [
+   "manual"
+  ],
+  "id": "indian-navy-half-marathon-2027",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "Run-E-Awadh 2027",
+  "start": "2027-02-07",
+  "source": "manual",
+  "url": "https://bookmyrace.in/events/run-the-spirit-of-awadh",
+  "organiser": null,
+  "end": null,
+  "city": "Lucknow",
+  "state": "Uttar Pradesh",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10
+  ],
+  "regClose": "2027-01-31",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "organiser_published",
+  "regUrl": "https://bookmyrace.in/events/run-the-spirit-of-awadh",
+  "priceFromInr": 699,
+  "regStatus": "open",
+  "perDistanceClose": [],
+  "sourceUrl": "https://bookmyrace.in/events/run-the-spirit-of-awadh",
+  "sources": [
+   "manual"
+  ],
+  "id": "run-e-awadh-2027",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "Coorg Infinity Run 2027",
+  "start": "2027-01-24",
+  "source": "manual",
+  "url": "https://idovent.com/",
+  "organiser": null,
+  "end": null,
+  "city": "Coorg",
+  "state": "Karnataka",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1,
+   42.2
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://idovent.com/register",
+  "priceFromInr": 699,
+  "regStatus": "open",
+  "perDistanceClose": [],
+  "sourceUrl": "https://idovent.com/",
+  "sources": [
+   "manual"
+  ],
+  "id": "coorg-infinity-run-2027",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "La Ultra: The High 2027",
+  "start": "2027-08-23",
+  "source": "manual",
+  "url": "https://laultra.in/",
+  "organiser": null,
+  "end": "2027-08-28",
+  "city": "Leh",
+  "state": "Ladakh",
+  "terrain": "road",
+  "distancesKm": [
+   111,
+   222,
+   333,
+   555
+  ],
+  "regClose": "2026-12-31",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "organiser_published",
+  "regUrl": "https://docs.google.com/forms/d/e/1FAIpQLSc7Z-B93rpNOFTLKxOt3MTSjBTBKoPB2NtdHR77bbGm0kYTyA/viewform",
+  "priceFromInr": null,
+  "regStatus": "open",
+  "perDistanceClose": [],
+  "sourceUrl": "https://laultra.in/",
+  "sources": [
+   "manual"
+  ],
+  "id": "la-ultra-the-high-2027",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "Ladakh Marathon 2027",
+  "start": "2027-09-09",
+  "source": "manual",
+  "url": "https://ladakhmarathon.com/",
+  "organiser": null,
+  "end": "2027-09-12",
+  "city": "Leh",
+  "state": "Ladakh",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   11.2,
+   21.1,
+   42.2,
+   72,
+   122,
+   180
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://ladakhmarathon.com/",
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://ladakhmarathon.com/",
+  "sources": [
+   "manual"
+  ],
+  "id": "ladakh-marathon-2027",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "TCS World 10K Bengaluru 2027",
+  "start": "2027-04-25",
+  "source": "manual",
+  "url": "https://tcsworld10k.procam.in/",
+  "organiser": "Procam International",
+  "end": null,
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "terrain": "road",
+  "distancesKm": [
+   10
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://tcsworld10k.procam.in/",
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://tcsworld10k.procam.in/",
+  "sources": [
+   "manual"
+  ],
+  "id": "tcs-world-10k-bengaluru-2027",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "Vasai-Virar Mayor's Marathon 2026",
+  "start": "2026-12-13",
+  "source": "manual",
+  "url": "https://www.vvmmm.in/",
+  "organiser": "Vasai-Virar City Municipal Corporation",
+  "end": null,
+  "city": "Vasai-Virar",
+  "state": "Maharashtra",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1,
+   42.2
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://www.vvmmm.in/",
+  "priceFromInr": null,
+  "regStatus": "open",
+  "perDistanceClose": [],
+  "sourceUrl": "https://www.vvmmm.in/",
+  "sources": [
+   "manual"
+  ],
+  "id": "vasai-virar-mayor-s-marathon-2026",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "Go Heritage Run Hampi 2027",
+  "start": "2027-01-24",
+  "source": "manual",
+  "url": "https://www.goheritagerun.com/",
+  "organiser": "Go Heritage Run",
+  "end": null,
+  "city": "Hampi",
+  "state": "Karnataka",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://www.ifinish.in/running/GHRH_2027",
+  "priceFromInr": 900,
+  "regStatus": "open",
+  "perDistanceClose": [],
+  "sourceUrl": "https://www.goheritagerun.com/",
+  "sources": [
+   "manual"
+  ],
+  "id": "go-heritage-run-hampi-2027",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "Thump Celebration Bengaluru Half Marathon and 10K 2026",
+  "start": "2026-12-20",
+  "source": "manual",
+  "url": "https://www.district.in/events/thump-celebration-bengaluru-12-marathon-and-10k-run-2026-dec19-2026-buy-tickets",
+  "organiser": "Life Is Calling Sports Management",
+  "end": null,
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1,
+   32
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://www.district.in/events/thump-celebration-bengaluru-12-marathon-and-10k-run-2026-dec19-2026-buy-tickets",
+  "priceFromInr": 826,
+  "regStatus": "open",
+  "perDistanceClose": [],
+  "sourceUrl": "https://www.district.in/events/thump-celebration-bengaluru-12-marathon-and-10k-run-2026-dec19-2026-buy-tickets",
+  "sources": [
+   "manual"
+  ],
+  "id": "thump-celebration-bengaluru-half-marathon-and-10k-2026",
+  "thumb": null,
+  "thumbCredit": null
  }
 ]

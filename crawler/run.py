@@ -17,7 +17,7 @@ import time
 from datetime import date, datetime, timezone
 from pathlib import Path
 
-from .adapters import discovery, platforms
+from .adapters import discovery, pages, platforms
 from .common import Fetcher
 from .details import add_details
 from .score import add_scores
@@ -29,7 +29,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 def main(argv=None):
     ap = argparse.ArgumentParser()
-    ap.add_argument("--only", default="", help="comma list: zenmountain,district,ultraracecalendar,organisers")
+    ap.add_argument("--only", default="", help="comma list: zenmountain,district,bookmyrace,ultraracecalendar,capitaltrails,organisers")
     ap.add_argument("--delay", type=float, default=2.0, help="seconds between requests to the same site")
     ap.add_argument("--district-limit", type=int, default=400)
     ap.add_argument("--out", default=str(ROOT / "data"))
@@ -58,6 +58,10 @@ def main(argv=None):
         run("zenmountain", lambda: platforms.zenmountain(f, today))
     if want("district"):
         run("district", lambda: platforms.district(f, today, args.district_limit))
+    if want("bookmyrace"):
+        run("bookmyrace", lambda: pages.bookmyrace(f, today))
+    if want("capitaltrails"):
+        run("capitaltrails", lambda: pages.capitaltrails(f, today))
     if want("ultraracecalendar"):
         run("ultraracecalendar", lambda: discovery.ultraracecalendar(f, today))
     if want("organisers"):
