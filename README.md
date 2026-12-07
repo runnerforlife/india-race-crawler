@@ -9,7 +9,7 @@ Standard-library Python only.
 ```
 python -m unittest discover -s tests -t .     # offline tests on saved pages
 python -m crawler.run                          # full crawl, about 20 to 40 minutes at 2 s per request per site
-python -m crawler.run --only zenmountain       # one source
+python -m crawler.run --only zenmountain       # one source (zenmountain, district, bookmyrace, ultraracecalendar, capitaltrails, organisers)
 python scripts/update_page.py ../prototype/index.html   # merge results into the calendar page
 ```
 
@@ -23,6 +23,10 @@ GitHub Actions runs it weekly, Mondays at 06:00 India time, (`.github/workflows/
 | District | events sitemap, filtered by running words, then each page's schema.org Event data | dates, venue, price, close date (offer `availabilityEnds`) |
 | KonfHub, iFinish, MySamay | followed from organiser sites; schema.org or page data | whatever the page publishes |
 | Organiser sites (`seeds.json`) | schema.org Event data plus links to registration pages; up to 12 pages per site | races and registration links; pages with no structured data go to `candidates.json` for review |
+| BookMyRace | events list and sitemap, then each event page (robots.txt welcomes AI crawlers) | dates, venue, distances, prices, registration deadline, link to the race's own sign-up page |
+| Capital Trails | trail race calendar page, then each race page | name, date, place, distances with climb; a listing, not a place to register |
+| Kheldwar | event pages linked from organiser sites; title and meta description | date range and place |
+| Organiser pages without structured data | page text and meta tags (`crawler/adapters/pages.py`): a date counts only next to words like "race day", "is on", "will be held on", and a close date only after "registration closes on" or "deadline" | race date, confirmed close date, distances |
 | Ultra Race Calendar | India ultras list (schema.org ItemList) | name, date, place; used to find races and to cross-check coverage |
 
 ## Rules it follows
@@ -111,3 +115,10 @@ Alerts run on Supabase (free tier, project `mynextrun`), code in `supabase/`:
 Mail goes through a Gmail app password (`GMAIL_USER`, `GMAIL_APP_PASSWORD` function secrets; 500 a day) until
 the site has its own domain; set `RESEND_API_KEY` and `MAIL_FROM` then and Resend is used instead.
 `SITE_URL` sets the site address used in links and for `races.json`.
+
+## Not crawled, by their own rules
+
+RunRadar (runradar.in) forbids bulk scraping in its terms, and IndiaRunning blocks AI crawlers by name, so neither
+is crawled. Many city races register on IndiaRunning; the crawler reaches them through organiser sites and
+BookMyRace, which link out to it. Races added by hand, after checking the race's own site or sign-up page, go
+in `data/manual.json`.
