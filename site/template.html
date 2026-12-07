@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mynextrun</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap">
+<style>
+/* VOICE premium sports brand: calm, confident, lots of air, nothing shouting but the one thing that matters
+   IDEA a race-day start board: black board, white condensed type, one signal-orange light for what's urgent
+   PICTURE the season strip (monochrome month cells with race ticks), then each race's poster or a quiet drawn scene
+   COLOUR ink #0d0d0f board, white page, greys for everything else, signal orange #ff5a1f only for closing soon and actions
+   TYPE Barlow Condensed 800 for dates, titles, brand + Barlow for text
+   LAYOUT black board with brand, headline, tally and months; sticky filter bar; month sections of quiet cards */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0d0f);--ink:light-dark(#0d0d0f,#f3f3f4);--mut:light-dark(#6b6c72,#9a9ba3);--line:light-dark(#e7e7ea,#25262b);--card:light-dark(#ffffff,#141418);--soft:light-dark(#f4f4f5,#1b1b20);--acc:#ff5a1f;--ok:light-dark(#0d0d0f,#f3f3f4)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding:clamp(22px,4vw,48px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.top{background:#0d0d0f;color:#f3f3f4;border-bottom:1px solid #25262b}
+.brand{display:flex;align-items:center;gap:10px;font:800 24px/1 "Barlow Condensed",sans-serif;letter-spacing:-.01em;margin-bottom:28px}
+.brand svg{width:26px;height:26px}
+.head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 40px;align-items:end}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;letter-spacing:-.01em;line-height:1.05;margin:0}
+h1{font-size:clamp(36px,5vw,56px);font-weight:800;text-wrap:balance;max-width:15ch}
+.lede{margin:12px 0 0;max-width:56ch;font-size:17px;color:#a9aab1}
+.tally{display:flex;gap:32px;flex-wrap:wrap}
+.tally div{font:800 clamp(32px,4vw,44px)/1 "Barlow Condensed",sans-serif}
+.tally div.hot{color:var(--acc)}
+.tally small{display:block;font:500 14px/1.3 Barlow,sans-serif;color:#a9aab1;margin-top:6px}
+.months{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;margin-top:32px}
+.mo{position:relative;padding:10px 8px 36px;border-radius:6px;border:1px solid #25262b;background:#151518;cursor:pointer;color:#f3f3f4;text-align:left;font:inherit;overflow:hidden}
+.mo:hover{border-color:#5a5b62}
+.mo:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.mo .ml{font:600 14px/1 "Barlow Condensed",sans-serif;color:#a9aab1}
+.mo .mc{font:800 26px/1 "Barlow Condensed",sans-serif;margin-top:6px}
+.ticks{position:absolute;left:8px;right:8px;bottom:8px;height:20px}
+.tk{position:absolute;bottom:0;width:3px;border-radius:2px 2px 0 0;background:#f3f3f4}
+.tk.road{background:#6b6c72}
+.tk.hot{background:var(--acc)}
+.key{display:flex;gap:20px;flex-wrap:wrap;margin-top:12px;font-size:14px;color:#a9aab1}
+.key i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:12px max(5vw,16px)}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.grp[hidden]{display:none}
+.grp{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.grp>span{font-size:14px;color:var(--mut);margin-right:2px}
+.chip{min-height:40px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 15px/1 Barlow,sans-serif;cursor:pointer}
+.chip:hover{border-color:var(--mut)}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.search{flex:1 1 220px;min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:16px Barlow,sans-serif}
+.views{margin-left:auto}
+.note{font-size:14px;color:var(--mut);margin:0 0 24px;max-width:90ch}
+.month{margin-bottom:44px}
+.month h2{font-size:30px;font-weight:800;padding-bottom:10px;border-bottom:2px solid var(--ink);margin-bottom:4px;display:flex;justify-content:space-between;align-items:baseline}
+.month h2 small{font:500 15px Barlow,sans-serif;color:var(--mut)}
+.ev{display:grid;grid-template-columns:176px 60px minmax(0,1fr) 220px;gap:6px 22px;padding:18px 0;border-bottom:1px solid var(--line);align-items:start}
+.th{position:relative;aspect-ratio:16/10;border-radius:8px;overflow:hidden;background:var(--soft);border:1px solid var(--line)}
+.th img,.th svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.th .cr{position:absolute;right:4px;bottom:4px;font-size:11px;line-height:1;padding:3px 5px;border-radius:4px;background:rgba(0,0,0,.6);color:#fff;text-decoration:none}
+.dt{font-family:"Barlow Condensed",sans-serif;line-height:1}
+.dt b{display:block;font-size:42px;font-weight:800}
+.dt span{font-size:15px;font-weight:600;color:var(--mut)}
+.ter{display:inline-flex;align-items:center;gap:6px;font:600 13px/1 Barlow,sans-serif;color:var(--mut);margin-bottom:6px}
+.ter svg{width:14px;height:14px}
+.ev h3{font-size:24px;font-weight:800}
+.loc{display:flex;align-items:center;gap:5px;font-size:16px;font-weight:500;margin-top:4px}
+.loc svg{width:14px;height:14px;flex:none;color:var(--mut)}
+.org{color:var(--mut);font-size:14px;margin-top:2px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.tg{font:500 13px/1 Barlow,sans-serif;padding:6px 9px;border-radius:999px;border:1px solid var(--line);white-space:nowrap}
+.price{font-size:14px;color:var(--mut);margin-top:8px}
+.spec{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;font-size:14px;line-height:1.3}
+.spec>span{display:inline-flex;align-items:center;gap:6px}
+.spec svg{width:13px;height:13px;flex:none;color:var(--mut)}
+.spec b{font-weight:600}
+.spec .q{font-weight:600}
+.spec .q::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--ink)}
+.spec a{color:var(--mut);font-size:13px}
+.chip:disabled{opacity:.35;cursor:default}
+.chip small{font-size:13px;color:inherit;opacity:.6;margin-left:4px}
+fieldset{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+fieldset legend{font-weight:600;font-size:15px;padding:0;margin-bottom:6px;width:100%}
+fieldset label{font-weight:500;display:inline-flex;align-items:center;gap:6px}
+fieldset input{min-height:auto;width:18px;height:18px;accent-color:var(--acc)}
+.side{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.reg{font-size:15px;line-height:1.3}
+.reg b{display:block;font-weight:600}
+.reg.hot b{color:var(--acc)}
+.reg em{font-style:normal;font-size:13px;color:var(--mut)}
+.links{display:flex;flex-wrap:wrap;gap:8px}
+.go{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:8px 16px;border-radius:999px;background:var(--ink);color:var(--bg);font-weight:600;text-decoration:none;white-space:nowrap}
+.go:hover{background:var(--acc);color:#fff}
+.go.alt{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.go.alt:hover{border-color:var(--acc);color:var(--acc);background:transparent}
+.fol{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:6px 2px;border:0;background:none;color:var(--ink);font:600 14px Barlow,sans-serif;cursor:pointer;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px}
+.fol:hover{color:var(--acc);text-decoration-color:var(--acc)}
+.fol svg,.alert svg{width:15px;height:15px}
+.alert{display:inline-flex;align-items:center;gap:6px}
+.alert[hidden]{display:none}
+dialog{border:1px solid var(--line);border-radius:16px;padding:0;max-width:440px;width:calc(100% - 32px);background:var(--card);color:var(--ink)}
+dialog::backdrop{background:rgba(13,13,15,.55)}
+dialog form{display:flex;flex-direction:column;gap:12px;border:0;border-radius:0;padding:24px;background:none}
+dialog h3{font-size:28px;font-weight:800}
+dialog p{margin:0;color:var(--mut);font-size:15px}
+dialog .what{color:var(--ink);font-weight:600}
+dialog .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:4px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.msg{font-size:15px;margin:0}
+.msg.bad{color:var(--acc)}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:20;background:#0d0d0f;color:#f3f3f4;padding:14px 20px;border-radius:12px;font-weight:500;max-width:calc(100% - 32px);box-shadow:0 8px 30px rgba(0,0,0,.25)}
+.toast[hidden]{display:none}
+.empty{padding:40px 0;color:var(--mut);font-size:17px}
+.cal{margin-bottom:28px}
+.calhead{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.calhead h2{font-size:30px;font-weight:800;flex:1}
+.nav{min-width:44px;min-height:44px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 20px Barlow,sans-serif;cursor:pointer}
+.nav:disabled{opacity:.3;cursor:default}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border-top:2px solid var(--ink);border-left:1px solid var(--line)}
+.dow{font:600 14px "Barlow Condensed",sans-serif;color:var(--mut);padding:6px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.day{min-height:104px;padding:6px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.day.out,.day.past{background:var(--soft);color:var(--mut)}
+.day.today{box-shadow:inset 0 0 0 2px var(--ink)}
+.dn{font:800 18px "Barlow Condensed",sans-serif}
+.ce{display:block;margin-top:4px;font-size:13px;line-height:1.25;padding:3px 6px;border-radius:4px;text-decoration:none;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;background:var(--ink);color:var(--bg)}
+.ce.road{background:var(--soft);color:var(--ink);border:1px solid var(--line)}
+.ce.hot{box-shadow:inset 3px 0 0 var(--acc)}
+.sub{background:#0d0d0f;color:#f3f3f4}
+.subgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:40px}
+.sub h2{font-size:clamp(30px,4vw,44px);font-weight:800}
+.sub p{max-width:60ch;color:#c9cad0}
+.sub .hint{color:#9a9ba3}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;background:var(--card);color:var(--ink);border-radius:14px;padding:22px;border:1px solid #25262b}
+.f{display:flex;flex-direction:column;gap:5px}
+.f.w{grid-column:1/-1}
+label{font-weight:600;font-size:15px}
+label i{color:var(--acc);font-style:normal}
+input,select,textarea{font:16px Barlow,sans-serif;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+textarea{min-height:88px;resize:vertical}
+.hint{font-size:13px;color:var(--mut)}
+.btn{min-height:46px;padding:10px 22px;border:0;border-radius:999px;background:var(--acc);color:#fff;font:600 16px Barlow,sans-serif;cursor:pointer}
+.btn.alt{background:var(--ink);color:var(--bg)}
+.out{grid-column:1/-1;display:none}
+.out.on{display:block}
+.out p{margin:0 0 8px;font-weight:600}
+pre{overflow-x:auto;background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:12px;font-size:13px;margin:0 0 10px}
+.err{color:var(--acc);font-size:14px;grid-column:1/-1;margin:0}
+footer{padding:24px max(5vw,16px) 40px;font-size:14px;color:var(--mut)}
+@media(max-width:980px){.ev{grid-template-columns:140px 52px minmax(0,1fr)}.side{grid-column:3;flex-direction:row;flex-wrap:wrap;align-items:center;gap:12px}}
+@media(max-width:860px){.subgrid{grid-template-columns:minmax(0,1fr)}.months{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media(max-width:600px){.head{grid-template-columns:minmax(0,1fr)}.ev{grid-template-columns:48px minmax(0,1fr)}.th{grid-column:1/-1}.side{grid-column:1/-1}.dt b{font-size:34px}.mo{padding-bottom:10px}.ticks{display:none}.views{margin-left:0}form{grid-template-columns:minmax(0,1fr)}.day{min-height:56px;padding:4px}.ce{font-size:0;height:8px;padding:0;margin-top:3px}.month h2,.calhead h2{font-size:26px}}
+@media(prefers-reduced-motion:no-preference){.ev{animation:in .25s ease both}@keyframes in{from{opacity:0;transform:translateY(4px)}}}
+</style>
+</head>
+<body>
+<header class="top band">
+  <div class="wrap">
+    <div class="brand"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M3 21L11 6l5 9 3-5 4 11z" fill="#f3f3f4"/><circle cx="20" cy="5" r="2.5" fill="#ff5a1f"/></svg>mynextrun</div>
+    <div class="head">
+      <div>
+        <h1>Find your next race in India, 5K to 100 miles</h1>
+        <p class="lede">Every road and trail race in one calendar. See what's coming up, when registration closes, and go straight to the race's own site.</p>
+      </div>
+      <div class="tally" id="tally"></div>
+    </div>
+    <div class="months" id="months"></div>
+    <div class="key"><span><i style="background:#f3f3f4"></i>Trail</span><span><i style="background:#6b6c72"></i>Road</span><span><i style="background:#ff5a1f"></i>Closing in 2 weeks</span><span>Tap a month to jump to it</span></div>
+  </div>
+</header>
+
+<div class="bar" role="search">
+  <div class="wrap">
+    <input class="search" id="q" type="search" placeholder="Search race, city, organiser" aria-label="Search races">
+    <div class="grp" id="terrain"><span>Terrain</span></div>
+    <div class="grp" id="dist"><span>Distance</span></div>
+    <div class="grp" id="more" hidden><span>Race</span></div>
+    <div class="grp" id="reg"><span>Registration</span></div>
+    <button class="chip alert" type="button" id="alertBtn" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a4.5 4.5 0 0 0-4.5 4.5v3L2 11.5h12L12.5 9V6A4.5 4.5 0 0 0 8 1.5zM6.3 13a1.8 1.8 0 0 0 3.4 0" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linejoin="round"/></svg>Email me new races like these</button>
+    <div class="grp views" id="views"></div>
+  </div>
+</div>
+
+<main class="band">
+  <div class="wrap">
+    <p class="note">Preview with real races from public listings, last crawled 6 Dec 2026. Only races you can still enter are listed: races that have started or whose entries have closed drop off automatically. Where an organiser hasn't published a closing date we estimate one. Elevation, cut-offs, ITRA points and qualifiers appear only where the race's own pages state them. Always confirm on the race's website.</p>
+    <div id="cal"></div>
+    <div id="list"></div>
+  </div>
+</main>
+
+<section class="sub band" id="submit">
+  <div class="wrap subgrid">
+    <div>
+      <h2>Know a race we're missing?</h2>
+      <p>Organisers and runners can send a race for review. Each entry is checked against the organiser's site before it goes live.</p>
+      <p class="hint">Preview: submissions aren't sent anywhere yet. Fill the form to see the record it would create, and copy it if you want to send it now.</p>
+    </div>
+    <form id="form" novalidate>
+      <div class="f w"><label for="s-name">Race name <i>*</i></label><input id="s-name" name="name" required placeholder="e.g. Sahyadri Sunrise Trail 2027"></div>
+      <div class="f"><label for="s-org">Organiser <i>*</i></label><input id="s-org" name="organiser" required></div>
+      <div class="f"><label for="s-terrain">Terrain <i>*</i></label><select id="s-terrain" name="terrain"><option value="road">Road</option><option value="trail">Trail</option></select></div>
+      <div class="f"><label for="s-start">Race date <i>*</i></label><input id="s-start" name="start" type="date" required></div>
+      <div class="f"><label for="s-end">Last day (multi-day)</label><input id="s-end" name="end" type="date"></div>
+      <div class="f"><label for="s-city">City or venue <i>*</i></label><input id="s-city" name="city" required></div>
+      <div class="f"><label for="s-state">State <i>*</i></label><input id="s-state" name="state" required list="states"></div>
+      <div class="f w"><label for="s-dist">Distances in km <i>*</i></label><input id="s-dist" name="distances" required placeholder="5, 10, 21.1, 42.2" inputmode="decimal"><span class="hint">Separate with commas. 100 miles is 161.</span></div>
+      <div class="f"><label for="s-close">Registration closes</label><input id="s-close" name="regClose" type="date"></div>
+      <div class="f"><label for="s-mail">Your email <i>*</i></label><input id="s-mail" name="contact" type="email" required></div>
+      <div class="f w"><label for="s-url">Event website <i>*</i></label><input id="s-url" name="url" type="url" required placeholder="https://"></div>
+      <div class="f"><label for="s-elev">Elevation gain in metres</label><input id="s-elev" name="elevationGainM" inputmode="numeric" placeholder="e.g. 2400"><span class="hint">Longest distance. Leave blank for flat road races.</span></div>
+      <div class="f"><label for="s-itra">ITRA points</label><select id="s-itra" name="itraPoints"><option value="">None or not sure</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div>
+      <div class="f w"><label for="s-cut">Cut-off times</label><input id="s-cut" name="cutoffs" placeholder="50K 12h, 100K 28h"><span class="hint">Distance then hours, separated with commas.</span></div>
+      <fieldset class="f w"><legend>Race status</legend><label><input type="checkbox" name="q" value="comrades">Comrades qualifier</label><label><input type="checkbox" name="q" value="boston">Boston qualifier</label><label><input type="checkbox" name="utmb" value="yes">UTMB Index race</label><label><input type="checkbox" name="cert" value="AIMS">AIMS-certified course</label></fieldset>
+      <div class="f w"><label for="s-img">Race photo or poster link</label><input id="s-img" name="image" type="url" placeholder="https://"><span class="hint">Only send a photo you have the right to share.</span></div>
+      <div class="f w"><label for="s-notes">Anything else</label><textarea id="s-notes" name="notes" placeholder="Price, early-bird dates, anything runners should know"></textarea></div>
+      <p class="err" id="err" role="alert"></p>
+      <div class="f w" style="flex-direction:row;gap:10px;flex-wrap:wrap"><button class="btn" type="submit">Submit for review</button><button class="btn alt" type="reset">Clear</button></div>
+      <div class="out" id="out"><p>Ready for review. This is the record it would create:</p><pre id="json"></pre><button class="btn alt" type="button" id="copy">Copy record</button></div>
+    </form>
+  </div>
+</section>
+
+<dialog id="dlg" aria-labelledby="dlgT">
+  <form method="dialog" id="dlgF" novalidate>
+    <h3 id="dlgT">Get reminders</h3>
+    <p id="dlgD"></p>
+    <label for="dlgE">Your email</label>
+    <input id="dlgE" type="email" autocomplete="email" required placeholder="you@example.com">
+    <div class="hp" aria-hidden="true"><label for="dlgW">Website</label><input id="dlgW" tabindex="-1" autocomplete="off"></div>
+    <p class="msg" id="dlgM" role="status"></p>
+    <div class="row"><button class="btn" type="submit" id="dlgS">Send me reminders</button><button class="btn alt" type="button" id="dlgC">Close</button></div>
+    <p style="font-size:13px">We'll send one email to confirm. Every alert has a one-click unsubscribe.</p>
+  </form>
+</dialog>
+<div class="toast" id="toast" role="status" hidden></div>
+
+<footer>
+  <div class="wrap">mynextrun preview. Race data from Zen Mountain, District, UltraRaceCalendar and organiser sites. Photos belong to the race organisers and link to their pages; drawn scenes stand in where no photo is available.</div>
+</footer>
+
+<datalist id="states"><option>Andhra Pradesh</option><option>Assam</option><option>Delhi</option><option>Goa</option><option>Gujarat</option><option>Haryana</option><option>Himachal Pradesh</option><option>Jammu and Kashmir</option><option>Karnataka</option><option>Kerala</option><option>Ladakh</option><option>Madhya Pradesh</option><option>Maharashtra</option><option>Rajasthan</option><option>Sikkim</option><option>Tamil Nadu</option><option>Telangana</option><option>Uttar Pradesh</option><option>Uttarakhand</option><option>West Bengal</option></datalist>
+
+<!-- Data: one record per race. Swap this block for the crawler's output (same fields) without touching the page code.
+     regClose: YYYY-MM-DD or null. regCloseConfirmed: true when the organiser published it. thumb: optional path to a photo file shipped with the page. -->
+<script type="application/json" id="events-data">
+/*EVENTS*/
+</script>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^https?:\/\//i.test(u||'')?u:'#';
+const safePath=u=>/^thumbs\/[\w.-]+\.(webp|jpe?g|png)$/i.test(u||'')?u:'';
+const pd=s=>{if(!s)return null;const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const now=new Date();const today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+const DAY=864e5;
+const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const MONL=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const fmt=d=>d.getDate()+' '+MON[d.getMonth()];
+/* No published close date: assume entries stay open until a few days out (road 2, trail 7) so real races aren't hidden early */
+const EST={road:2,trail:7};
+const SOON=14;
+const SMALL=new Set(['to','of','and','the','by','in','at','for']);
+const tidy=n=>{n=String(n||'').replace(/\s*[-|–]?\s*\b20\d\d\b\s*/g,' ').replace(/\s+/g,' ').trim();
+  const L=n.replace(/[^A-Za-z]/g,'');if(L&&L.replace(/[^A-Z]/g,'').length/L.length>.7)n=n.toLowerCase().split(' ').map((w,i)=>/^\d+$/.test(w)||(i&&SMALL.has(w))?w:w==='mi'?'mi':w.charAt(0).toUpperCase()+w.slice(1)).join(' ');
+  return n.split(/\s*\|\s*/).filter((p,i)=>!i||!/^\d+\s*(miles?|mi|km|k)$/i.test(p)).join(' | ')};
+const norm=s=>String(s||'').toLowerCase().replace(/\b20\d\d\b/g,'').replace(/[^a-z0-9]/g,'');
+
+/* load, tidy, de-duplicate, keep only races that haven't started yet */
+const raw=JSON.parse($('#events-data').textContent);
+const seen=new Map();
+raw.forEach(e=>{const k=norm(e.name)+e.start;const o=seen.get(k);
+  if(!o){seen.set(k,{...e});return}
+  for(const f in e)if(o[f]==null||o[f]===''||(Array.isArray(o[f])&&!o[f].length))o[f]=e[f];
+  if(e.regCloseConfirmed&&!o.regCloseConfirmed){o.regClose=e.regClose;o.regCloseConfirmed=true}});
+const events=[...seen.values()].map(e=>{
+  const s=pd(e.start),en=pd(e.end)||s;
+  let close=pd(e.regClose),est=!e.regCloseConfirmed;
+  const ter=e.terrain==='trail'?'trail':'road';
+  if(!close)close=new Date(s.getTime()-EST[ter]*DAY);
+  const left=Math.round((close-today)/DAY);
+  const raceDay=+s===+today;
+  const st=raceDay?'today':e.regStatus==='sold_out'||left<0?'closed':left<=SOON?'hot':'open';
+  return{...e,name:tidy(e.name),organiser:e.organiser?tidy(e.organiser):e.organiser,terrain:ter,distancesKm:e.distancesKm||[],s,en,close,est,left,st};
+}).filter(e=>e.s>today&&e.st!=='closed'&&e.st!=='today').sort((a,b)=>a.s-b.s||a.name.localeCompare(b.name));
+
+const DIST=[['10','Up to 10K',d=>d<=10],['21','Half',d=>d>10&&d<=25],['42','Marathon',d=>d>25&&d<=45],['50','Ultra 50K+',d=>d>45&&d<100],['100','100K+',d=>d>=100&&d<160],['161','100 mi+',d=>d>=160]];
+/* race details from the crawler: only shown and filterable where a race's pages state them */
+const MORE=[['climb','1,000 m+ climb',e=>e.elevationGainM>=1000],['itra','ITRA points',e=>e.itraPoints>0],['utmb','UTMB Index',e=>!!e.utmbIndex],['comrades','Comrades qualifier',e=>(e.qualifiers||[]).includes('comrades')],['boston','Boston qualifier',e=>(e.qualifiers||[]).includes('boston')]];
+const st={q:'',terrain:'all',dist:new Set(),more:new Set(),reg:'all',view:'list',calM:new Date(today.getFullYear(),today.getMonth(),1)};
+try{const v=localStorage.getItem('mnr-view');if(v)st.view=v}catch(e){}
+
+const chips=(id,items,isOn,on)=>{const g=$(id);g.querySelectorAll('button').forEach(b=>b.remove());items.forEach(([k,l])=>{const b=document.createElement('button');b.className='chip';b.type='button';b.dataset.k=k;b.textContent=l;b.setAttribute('aria-pressed',isOn(k));b.onclick=()=>{on(k);render()};g.appendChild(b)})};
+const drawChips=()=>{
+  chips('#terrain',[['all','All'],['road','Road'],['trail','Trail']],k=>st.terrain===k,k=>st.terrain=k);
+  chips('#dist',DIST.map(([k,l])=>[k,l]),k=>st.dist.has(k),k=>st.dist.has(k)?st.dist.delete(k):st.dist.add(k));
+  const avail=MORE.map(([k,l,f])=>[k,l,events.filter(f).length]).filter(x=>x[2]);
+  $('#more').hidden=!avail.length;
+  chips('#more',avail.map(([k,l])=>[k,l]),k=>st.more.has(k),k=>st.more.has(k)?st.more.delete(k):st.more.add(k));
+  avail.forEach(([k,,n])=>{const b=$('#more').querySelector(`[data-k="${k}"]`);b.insertAdjacentHTML('beforeend',`<small>${n}</small>`);b.setAttribute('aria-label',`${b.firstChild.textContent}, ${n} race${n>1?'s':''}`)});
+  chips('#reg',[['all','All open'],['hot','Closing in 2 weeks']],k=>st.reg===k,k=>st.reg=k);
+  chips('#views',[['list','List'],['cal','Month']],k=>st.view===k,k=>{st.view=k;try{localStorage.setItem('mnr-view',k)}catch(e){}});
+};
+
+const match=e=>{
+  if(st.terrain!=='all'&&e.terrain!==st.terrain)return false;
+  if(st.reg==='hot'&&e.st!=='hot')return false;
+  if(st.more.size&&!MORE.every(([k,,f])=>!st.more.has(k)||f(e)))return false;
+  if(st.dist.size&&!DIST.some(([k,,f])=>st.dist.has(k)&&e.distancesKm.some(f)))return false;
+  if(st.q){const t=[e.name,e.city,e.state,e.organiser].join(' ').toLowerCase();if(!st.q.toLowerCase().split(/\s+/).every(w=>t.includes(w)))return false}
+  return true;
+};
+const km=d=>d>=42&&d<=42.3?'Marathon':d>=21&&d<=21.2?'Half':d>=160&&d<=162?'100 mi':d>=321&&d<=323?'200 mi':(+(+d).toFixed(1))+'K';
+const regHtml=e=>e.st==='hot'
+  ?`<div class="reg hot"><b>${e.left===0?'Entries close today':'Entries close in '+e.left+' day'+(e.left>1?'s':'')}</b><em>${e.est?'Estimate: organiser hasn\'t published a date':fmt(e.close)}</em></div>`
+  :(e.est?`<div class="reg"><b>Entries open</b><em>Closing date not published</em></div>`:`<div class="reg"><b>Entries open until ${fmt(e.close)}</b></div>`);
+const dateTxt=e=>e.en>e.s?'to '+fmt(e.en):['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][e.s.getDay()];
+
+/* drawn poster for races without a photo: a seeded mountain or city scene in a colour of its own */
+const hash=s=>{let h=7;for(const c of String(s))h=(h*31+c.charCodeAt(0))>>>0;return h};
+const PAL=[['#e9e9ec','#b9bac0','#6b6c72'],['#dcdcdf','#9fa0a7','#3a3b41'],['#ececee','#c4c5ca','#55565c']];
+const scene=e=>{
+  let r=hash(e.id||e.name);const rnd=()=>(r=r*16807%2147483647)/2147483647;
+  const [a,b,c]=PAL[r%PAL.length];
+  const max=Math.max(0,...e.distancesKm);
+  let g=`<rect width="160" height="100" fill="${a}"/><circle cx="${30+rnd()*100}" cy="${18+rnd()*14}" r="${6+rnd()*4}" fill="#ff5a1f"/>`;
+  if(e.terrain==='trail'){
+    const ridge=(base,amp,col)=>{let d=`M0 100L0 ${base}`;for(let x=0;x<=160;x+=20)d+=`L${x} ${base-rnd()*amp}`;return`<path d="${d}L160 100Z" fill="${col}"/>`};
+    g+=ridge(62,34,b)+ridge(78,22,c)+`<path d="M0 100Q60 74 90 86T160 80V100Z" fill="#0d0d0f"/><path d="M10 98Q60 82 92 90T150 86" stroke="#fff" stroke-width="2" stroke-dasharray="4 4" fill="none"/>`;
+  }else{
+    let x=0,bld='';while(x<160){const w=10+rnd()*16,h=18+rnd()*36;bld+=`<rect x="${x.toFixed(1)}" y="${(74-h).toFixed(1)}" width="${w.toFixed(1)}" height="${h.toFixed(1)}" fill="${rnd()>.5?b:c}"/>`;x+=w+2}
+    g+=bld+`<path d="M0 74H160V100H0Z" fill="#0d0d0f"/><path d="M0 87H160" stroke="#fff" stroke-width="2.5" stroke-dasharray="10 8"/>`;
+  }
+  if(max)g+=`<rect x="6" y="6" width="${12+km(max).length*8}" height="20" rx="10" fill="#0d0d0f"/><text x="${12+km(max).length*4}" y="20.5" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-weight="800" font-size="14" fill="#fff">${esc(km(max))}</text>`;
+  return`<svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${g}</svg>`;
+};
+const thumb=e=>{const p=safePath(e.thumb);
+  return p?`<div class="th"><img src="${esc(p)}" alt="${esc(e.name)} poster" loading="lazy"><a class="cr" href="${esc(safeUrl(e.thumbCredit||e.url))}" target="_blank" rel="noopener">Photo: organiser</a></div>`:`<div class="th">${scene(e)}</div>`};
+
+const ICON={trail:'<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M1 12L5.5 4l3 5 1.5-2.5L13 12z" fill="currentColor"/></svg>',road:'<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M4 1h6l3 12H1z" fill="currentColor"/><path d="M7 3v2M7 7v2M7 11v1" stroke="var(--bg)" stroke-width="1.2"/></svg>'};
+const hrs=h=>{const H=Math.floor(h),M=Math.round((h-H)*60);return H+'h'+(M?String(M).padStart(2,'0'):'')};
+const QUAL={comrades:'Comrades qualifier',boston:'Boston qualifier',western_states:'Western States qualifier',utmb:'UTMB World Series'};
+const SI={up:'<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M1 12l4-6 3 3 5-7" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linejoin="round"/></svg>',clock:'<svg viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.6" stroke="currentColor" stroke-width="1.4" fill="none"/><path d="M7 4v3.3l2.2 1.4" stroke="currentColor" stroke-width="1.4" fill="none"/></svg>'};
+const spec=e=>{const p=[];
+  if(e.elevationGainM>0)p.push(`<span>${SI.up}<b>${esc(Math.round(e.elevationGainM).toLocaleString('en-IN'))} m</b> climb</span>`);
+  const cs=(e.cutoffs||[]).filter(c=>c&&c.hours>0);
+  if(cs.length)p.push(`<span>${SI.clock}Cut-off ${cs.slice(0,4).map(c=>`${c.km?esc(km(c.km))+' ':''}<b>${esc(hrs(c.hours))}</b>`).join(', ')}</span>`);
+  if(e.itraPoints>0)p.push(`<span><b>${esc(e.itraPoints)}</b> ITRA point${e.itraPoints>1?'s':''}</span>`);
+  if(e.utmbIndex)p.push(`<span>UTMB Index${e.utmbIndex!=='yes'?' <b>'+esc(e.utmbIndex)+'</b>':''}</span>`);
+  (e.qualifiers||[]).filter(q=>QUAL[q]).forEach(q=>p.push(`<span class="q">${QUAL[q]}</span>`));
+  if(e.courseCert)p.push(`<span>${esc(e.courseCert)}-certified course</span>`);
+  if(!p.length)return'';
+  if(e.detailsFrom)p.push(`<a href="${esc(safeUrl(e.detailsFrom))}" target="_blank" rel="noopener">Source ↗</a>`);
+  return`<div class="spec" aria-label="Race details">${p.join('')}</div>`};
+const BELL='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a4.5 4.5 0 0 0-4.5 4.5v3L2 11.5h12L12.5 9V6A4.5 4.5 0 0 0 8 1.5zM6.3 13a1.8 1.8 0 0 0 3.4 0" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linejoin="round"/></svg>';
+const PIN='<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1a4.5 4.5 0 0 0-4.5 4.5C2.5 9 7 13 7 13s4.5-4 4.5-7.5A4.5 4.5 0 0 0 7 1zm0 6.2A1.7 1.7 0 1 1 7 3.8a1.7 1.7 0 0 1 0 3.4z" fill="currentColor"/></svg>';
+const card=e=>`<article class="ev ${e.terrain}">
+${thumb(e)}
+<div class="dt"><b>${e.s.getDate()}</b><span>${esc(dateTxt(e))}</span></div>
+<div><div class="ter">${ICON[e.terrain]}${e.terrain==='trail'?'Trail race':'Road race'}</div><h3>${esc(e.name)}</h3>
+<div class="loc">${PIN}${esc([e.city,e.state].filter(Boolean).join(', ')||'Location to be announced')}</div>
+${e.organiser?`<div class="org">by ${esc(e.organiser)}</div>`:''}
+<div class="tags" aria-label="Distances">${e.distancesKm.map(d=>`<span class="tg">${esc(km(d))}</span>`).join('')}</div>
+${spec(e)}
+${e.priceFromInr?`<div class="price">Entry from ₹${esc(Math.round(Number(e.priceFromInr)).toLocaleString('en-IN'))}</div>`:''}</div>
+<div class="side">${regHtml(e)}<div class="links"><a class="go" href="${esc(safeUrl(e.url))}" target="_blank" rel="noopener">Race website ↗</a>${e.regUrl&&e.regUrl!==e.url?`<a class="go alt" href="${esc(safeUrl(e.regUrl))}" target="_blank" rel="noopener">Register ↗</a>`:''}</div><button class="fol" type="button" data-id="${esc(e.id)}">${BELL}Remind me before entries close</button></div></article>`;
+
+const filterNow=()=>{const f={};if(st.terrain!=='all')f.terrain=st.terrain;if(st.dist.size)f.dist=[...st.dist];if(st.more.size)f.more=[...st.more];if(st.q)f.q=st.q;return Object.keys(f).length?f:null};
+const filterText=f=>[f.terrain&&(f.terrain==='trail'?'Trail':'Road'),f.dist&&f.dist.map(k=>DIST.find(d=>d[0]===k)[1]).join(' or '),f.more&&f.more.map(k=>MORE.find(d=>d[0]===k)[1]).join(', '),f.q&&'“'+f.q+'”'].filter(Boolean).join(' · ');
+const render=()=>{
+  drawChips();
+  $('#alertBtn').hidden=!filterNow();
+  const list=events.filter(match);
+  const groups=new Map();
+  list.forEach(e=>{const k=e.s.getFullYear()*12+e.s.getMonth();if(!groups.has(k))groups.set(k,[]);groups.get(k).push(e)});
+  if(st.view==='cal'){
+    $('#cal').innerHTML=calHtml(list);
+    const k=st.calM.getFullYear()*12+st.calM.getMonth();
+    const es=groups.get(k)||[];
+    $('#list').innerHTML=es.length?es.map(card).join(''):'<p class="empty">No races match in this month.</p>';
+    $('#prev').onclick=()=>{st.calM=new Date(st.calM.getFullYear(),st.calM.getMonth()-1,1);render()};
+    $('#next').onclick=()=>{st.calM=new Date(st.calM.getFullYear(),st.calM.getMonth()+1,1);render()};
+  }else{
+    $('#cal').innerHTML='';
+    $('#list').innerHTML=[...groups].map(([k,es])=>`<section class="month" id="m${k}"><h2>${MONL[k%12]} ${Math.floor(k/12)}<small>${es.length} race${es.length>1?'s':''}</small></h2>${es.map(card).join('')}</section>`).join('')||'<p class="empty">No races match these filters. Try clearing a distance or terrain.</p>';
+  }
+};
+
+const calHtml=list=>{
+  const m=st.calM,y=m.getFullYear(),mo=m.getMonth();
+  const first=new Date(y,mo,1),off=(first.getDay()+6)%7;
+  const start=new Date(y,mo,1-off);
+  const atStart=y===today.getFullYear()&&mo===today.getMonth();
+  let cells='';
+  for(let i=0;i<42;i++){
+    const d=new Date(start.getFullYear(),start.getMonth(),start.getDate()+i);
+    if(i>=35&&d.getMonth()!==mo)break;
+    const es=d<today?[]:list.filter(e=>d>=e.s&&d<=e.en);
+    cells+=`<div class="day${d.getMonth()!==mo?' out':''}${d<today?' past':''}${+d===+today?' today':''}"><div class="dn">${d.getDate()}</div>${es.map(e=>`<a class="ce ${e.terrain}${e.st==='hot'?' hot':''}" href="${esc(safeUrl(e.url))}" target="_blank" rel="noopener" title="${esc(e.name)}">${esc(e.name)}</a>`).join('')}</div>`;
+  }
+  return`<div class="cal"><div class="calhead"><button class="nav" id="prev" aria-label="Previous month"${atStart?' disabled':''}>‹</button><h2>${MONL[mo]} ${y}</h2><button class="nav" id="next" aria-label="Next month">›</button></div>
+<div class="grid">${['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].map(d=>`<div class="dow">${d}</div>`).join('')}${cells}</div></div>`;
+};
+
+/* banner: tally and month tiles */
+const trailN=events.filter(e=>e.terrain==='trail').length;
+$('#tally').innerHTML=`<div>${events.length}<small>races open for entry</small></div><div>${trailN}<small>trail</small></div><div>${events.length-trailN}<small>road</small></div><div class="hot">${events.filter(e=>e.st==='hot').length}<small>closing in 2 weeks</small></div>`;
+const months=[];for(let i=0;i<12;i++)months.push(new Date(today.getFullYear(),today.getMonth()+i,1));
+$('#months').innerHTML=months.map((m,i)=>{
+  const es=events.filter(e=>e.s.getFullYear()===m.getFullYear()&&e.s.getMonth()===m.getMonth());
+  const dim=new Date(m.getFullYear(),m.getMonth()+1,0).getDate();
+  const ticks=es.map(e=>`<span class="tk ${e.terrain}${e.st==='hot'?' hot':''}" style="left:${((e.s.getDate()-1)/dim*92).toFixed(1)}%;height:${8+Math.min(14,Math.max(0,...e.distancesKm)/12)}px"></span>`).join('');
+  return`<button class="mo" type="button" data-k="${m.getFullYear()*12+m.getMonth()}"><div class="ml">${MON[m.getMonth()]}${m.getMonth()===0||i===0?' '+m.getFullYear():''}</div><div class="mc">${es.length||'·'}</div><div class="ticks">${ticks}</div></button>`;
+}).join('');
+$('#months').addEventListener('click',ev=>{
+  const b=ev.target.closest('.mo');if(!b)return;const k=+b.dataset.k;
+  if(st.view==='cal'){st.calM=new Date(Math.floor(k/12),k%12,1);render();$('#cal').scrollIntoView({behavior:'smooth'});return}
+  const t=document.getElementById('m'+k);if(t)t.scrollIntoView({behavior:'smooth'});
+});
+$('#q').addEventListener('input',e=>{st.q=e.target.value.trim();render()});
+
+/* submission form */
+const form=$('#form');
+form.addEventListener('submit',ev=>{
+  ev.preventDefault();
+  const f=Object.fromEntries(new FormData(form));
+  const dists=(f.distances||'').split(',').map(s=>parseFloat(s)).filter(n=>n>0);
+  const miss=[...form.querySelectorAll('[required]')].filter(i=>!i.value.trim()).map(i=>form.querySelector(`label[for=${i.id}]`).firstChild.textContent.trim());
+  const errs=[];
+  if(miss.length)errs.push('Please fill: '+miss.join(', ')+'.');
+  if(f.distances&&!dists.length)errs.push('Distances should be numbers in km.');
+  if(f.url&&!/^https?:\/\//i.test(f.url))errs.push('Event website should start with https://');
+  if(f.image&&!/^https?:\/\//i.test(f.image))errs.push('Photo link should start with https://');
+  if(f.end&&f.start&&f.end<f.start)errs.push('Last day is before the race date.');
+  const elev=f.elevationGainM?parseInt(String(f.elevationGainM).replace(/[^0-9]/g,''),10):null;
+  if(f.elevationGainM&&!(elev>0&&elev<15000))errs.push('Elevation gain should be a number of metres.');
+  const cuts=(f.cutoffs||'').split(',').map(s=>s.trim()).filter(Boolean).map(s=>{const m=s.match(/^(?:(\d+(?:\.\d+)?)\s*k?m?\s+)?(\d+(?:\.\d+)?)\s*h(?:rs?|ours?)?\s*(\d{1,2})?$/i);return m?{km:m[1]?+m[1]:null,hours:+m[2]+(m[3]?+m[3]/60:0)}:null});
+  if(cuts.includes(null))errs.push('Write cut-offs like "50K 12h, 100K 28h".');
+  $('#err').textContent=errs.join(' ');
+  if(errs.length){$('#out').classList.remove('on');return}
+  const slug=f.name.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+  const rec={id:slug,name:f.name.trim(),organiser:f.organiser.trim(),start:f.start,end:f.end||null,city:f.city.trim(),state:f.state.trim(),terrain:f.terrain,distancesKm:dists,regClose:f.regClose||null,regCloseConfirmed:!!f.regClose,elevationGainM:elev,cutoffs:cuts,itraPoints:f.itraPoints?+f.itraPoints:null,utmbIndex:f.utmb?'yes':null,qualifiers:new FormData(form).getAll('q'),courseCert:f.cert||null,url:f.url.trim(),imageUrl:(f.image||'').trim()||null,status:'pending_review',submittedBy:f.contact.trim(),notes:f.notes.trim()};
+  $('#json').textContent=JSON.stringify(rec,null,2);
+  $('#out').classList.add('on');
+});
+form.addEventListener('reset',()=>{$('#out').classList.remove('on');$('#err').textContent=''});
+$('#copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('#json').textContent);$('#copy').textContent='Copied'}catch(e){$('#copy').textContent='Select the text above to copy'}});
+
+/* deadline alerts: follow a race or the current filters; emails come from the alerts service once confirmed */
+const ALERTS_API='https://ctyiqzlnlyshhavglgvr.supabase.co/functions/v1';
+const dlg=$('#dlg');let pending=null;
+const toast=t=>{const el=$('#toast');el.textContent=t;el.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>el.hidden=true,6000)};
+const openDlg=(p,title,desc)=>{pending=p;$('#dlgT').textContent=title;$('#dlgD').innerHTML=desc;$('#dlgM').textContent='';$('#dlgM').className='msg';$('#dlgS').disabled=false;
+  try{$('#dlgE').value=localStorage.getItem('mnr-email')||''}catch(e){}
+  if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','');$('#dlgE').focus()};
+$('#list').addEventListener('click',ev=>{const b=ev.target.closest('.fol');if(!b)return;const e=events.find(x=>x.id===b.dataset.id);if(!e)return;
+  openDlg({race:{id:e.id}},'Remind me',`<span class="what">${esc(e.name)}</span><br>${e.est?'The organiser hasn\'t published a closing date yet. We\'ll email you a week before and the day before it closes, once they do.':'We\'ll email you a week before entries close on '+esc(fmt(e.close))+', and again the day before.'}`)});
+$('#alertBtn').addEventListener('click',()=>{const f=filterNow();if(!f)return;
+  openDlg({filter:f},'Email me new races',`<span class="what">${esc(filterText(f))}</span><br>We'll email you when a new race matches, and a week before entries close for races that match.`)});
+$('#dlgC').addEventListener('click',()=>dlg.close());
+$('#dlgF').addEventListener('submit',async ev=>{ev.preventDefault();
+  const email=$('#dlgE').value.trim(),m=$('#dlgM');
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){m.textContent='Please enter a valid email.';m.className='msg bad';return}
+  try{localStorage.setItem('mnr-email',email)}catch(e){}
+  $('#dlgS').disabled=true;m.className='msg';m.textContent='Saving…';
+  try{
+    const r=await fetch(ALERTS_API+'/follow',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email,website:$('#dlgW').value,...pending})});
+    const j=await r.json().catch(()=>({}));
+    if(!r.ok)throw new Error(j.error||'Something went wrong. Please try again.');
+    m.textContent=j.status==='following'?'Done. You\'ll get alerts for this at '+email+'.':'Almost done: check '+email+' and tap the link to confirm.';
+  }catch(e){m.className='msg bad';m.textContent=e instanceof TypeError?'Alerts only work on the live site, mynextrun.vercel.app.':e.message;$('#dlgS').disabled=false}
+});
+{const a=new URLSearchParams(location.search).get('alerts');
+ const T={confirmed:'Email confirmed. Your alerts are on.',unsubscribed:'You\'re unsubscribed. No more emails from mynextrun.',unfollowed:'Done. You won\'t get alerts for that any more.',invalid:'That link has expired or was already used.'};
+ if(T[a]){toast(T[a]);try{history.replaceState(null,'',location.pathname)}catch(e){}}}
+
+render();
+}
+</script>
+</body>
+</html>

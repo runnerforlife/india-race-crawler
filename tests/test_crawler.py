@@ -237,6 +237,21 @@ class Details(unittest.TestCase):
         self.assertNotIn("qualifiers", plain)
 
 
+class Site(unittest.TestCase):
+    def test_build_site(self):
+        import json, tempfile
+        from scripts import build_site
+        with tempfile.TemporaryDirectory() as d:
+            out = Path(d) / "public"
+            build_site.main(str(out))  # absolute path: ROOT / out == out
+            html = (out / "index.html").read_text()
+            races = json.loads((out / "races.json").read_text())
+            self.assertNotIn("/*EVENTS*/", html)
+            self.assertRegex(html, r'id="events-data">\s*\[')
+            self.assertTrue(races and all(r.get("id") for r in races))
+            self.assertEqual(len({r["id"] for r in races}), len(races))
+
+
 class Robots(unittest.TestCase):
     def test_skip_list(self):
         f = Fetcher(delay=0)

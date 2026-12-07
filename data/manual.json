@@ -1,0 +1,1005 @@
+[
+ {
+  "name": "Dudhsagar Ultra Trail",
+  "start": "2026-12-06",
+  "source": "zenmountain",
+  "url": "https://www.zenmountain.in/event/dudhsagar-ultra-trail",
+  "organiser": "Grand Indian Trails",
+  "end": null,
+  "city": "South Goa",
+  "state": "Goa",
+  "terrain": "trail",
+  "distancesKm": [
+   3,
+   10,
+   21,
+   50,
+   100
+  ],
+  "regClose": "2026-12-04",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "ticket_sale_end",
+  "regUrl": "https://www.zenmountain.in/event/dudhsagar-ultra-trail",
+  "priceFromInr": 950,
+  "regStatus": "closed",
+  "perDistanceClose": [],
+  "sourceUrl": null,
+  "sources": [
+   "zenmountain"
+  ],
+  "id": "zm-dudhsagar-ultra-trail",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "Ultribe Paderu",
+  "start": "2026-12-06",
+  "source": "zenmountain",
+  "url": "https://www.vtra.run/ultribe-paderu",
+  "organiser": "Vishaka Trail Running Association",
+  "end": "2026-12-07",
+  "city": "Alluri Sitharama Raju",
+  "state": "Andhra Pradesh",
+  "terrain": "trail",
+  "distancesKm": [
+   10,
+   25,
+   50,
+   110
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://www.vtra.run/ultribe-paderu",
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": null,
+  "sources": [
+   "zenmountain"
+  ],
+  "id": "zm-ultribe-paderu-2026",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "SRT Ultra",
+  "start": "2026-12-12",
+  "source": "zenmountain",
+  "url": "https://www.wgrf.in/",
+  "organiser": "Western Ghats Running Foundation",
+  "end": null,
+  "city": "Satara",
+  "state": "Maharashtra",
+  "terrain": "trail",
+  "distancesKm": [
+   11,
+   25,
+   53,
+   100
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://www.wgrf.in/",
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": null,
+  "sources": [
+   "zenmountain",
+   "manual"
+  ],
+  "id": "zm-srt-ultra",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "Mysuru Marathon",
+  "start": "2026-12-13",
+  "source": "manual",
+  "url": "https://mysurumarathon.com/",
+  "organiser": "NEB Sports",
+  "end": null,
+  "city": "Mysuru",
+  "state": "Karnataka",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1,
+   42.2
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": null,
+  "sources": [
+   "manual"
+  ],
+  "id": "mysuru-marathon-2026",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "Goda Epic Trail Marathon",
+  "start": "2026-12-20",
+  "source": "manual",
+  "url": "https://www.godavariexpedition.in/",
+  "organiser": "G5 Foundation",
+  "end": null,
+  "city": "Nashik",
+  "state": "Maharashtra",
+  "terrain": "trail",
+  "distancesKm": [
+   5,
+   10,
+   15,
+   21,
+   46
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": null,
+  "sources": [
+   "manual"
+  ],
+  "id": "goda-epic-2026",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "Tata Steel World 25K Kolkata",
+  "start": "2026-12-20",
+  "source": "zenmountain",
+  "url": "https://tsw25k.impact360.org.in/",
+  "organiser": "Procam International",
+  "end": null,
+  "city": "Kolkata",
+  "state": "West Bengal",
+  "terrain": "road",
+  "distancesKm": [
+   25
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://tsw25k.impact360.org.in/",
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": null,
+  "sources": [
+   "zenmountain"
+  ],
+  "id": "zm-tata-steel-world-25k-kolkata",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "Times Internet Half Marathon | Bengaluru",
+  "start": "2026-12-20",
+  "source": "district",
+  "url": "https://www.district.in/events/times-internet-half-marathon--bangalore-buy-tickets",
+  "organiser": "Times Internet Limited",
+  "end": null,
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "terrain": "road",
+  "distancesKm": [
+   3,
+   5,
+   10,
+   21
+  ],
+  "regClose": "2026-12-13",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "offer_availability_ends",
+  "regUrl": "https://www.district.in/events/times-internet-half-marathon--bangalore-buy-tickets",
+  "priceFromInr": 1799.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "General 3K",
+    "saleEnd": "2026-12-13",
+    "priceInr": 1799
+   },
+   {
+    "name": "General 5K",
+    "saleEnd": "2026-12-13",
+    "priceInr": 2199
+   },
+   {
+    "name": "General 10K",
+    "saleEnd": "2026-12-13",
+    "priceInr": 2499
+   },
+   {
+    "name": "General 21K",
+    "saleEnd": "2026-12-13",
+    "priceInr": 2999
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/times-internet-half-marathon--bangalore-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "times-internet-half-marathon-bengaluru-2026",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "Udupi Full Marathon",
+  "start": "2026-12-20",
+  "source": "manual",
+  "url": "https://www.udupimarathon.com",
+  "organiser": "NEB Sports",
+  "end": null,
+  "city": "Udupi",
+  "state": "Karnataka",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1,
+   42.2
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": null,
+  "sources": [
+   "manual"
+  ],
+  "id": "udupi-marathon-2026",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "Garhwal Highline",
+  "start": "2026-12-25",
+  "source": "zenmountain",
+  "url": "https://www.zenmountain.in/event/globeracers-garhwal-highline",
+  "organiser": "Globeracers",
+  "end": "2026-12-27",
+  "city": "Pauri Garhwal",
+  "state": "Uttarakhand",
+  "terrain": "trail",
+  "distancesKm": [
+   50,
+   100,
+   161,
+   220
+  ],
+  "regClose": "2026-11-11",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "ticket_sale_end",
+  "regUrl": "https://www.zenmountain.in/event/globeracers-garhwal-highline",
+  "priceFromInr": 4000,
+  "regStatus": "closed",
+  "perDistanceClose": [],
+  "sourceUrl": null,
+  "sources": [
+   "zenmountain"
+  ],
+  "id": "zm-globeracers-garhwal-highline",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "Kaziranga Ultra Trails",
+  "start": "2026-12-27",
+  "source": "zenmountain",
+  "url": "https://www.zenmountain.in/event/kaziranga-ultra-trails",
+  "organiser": "Adian Business Solutions",
+  "end": null,
+  "city": "Golaghat",
+  "state": "Assam",
+  "terrain": "road",
+  "distancesKm": [
+   10,
+   25,
+   50
+  ],
+  "regClose": "2026-12-24",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "ticket_sale_end",
+  "regUrl": "https://www.zenmountain.in/event/kaziranga-ultra-trails",
+  "priceFromInr": 1477,
+  "regStatus": "open",
+  "perDistanceClose": [],
+  "sourceUrl": null,
+  "sources": [
+   "zenmountain",
+   "ultraracecalendar"
+  ],
+  "id": "zm-kaziranga-ultra-trails",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "Matheran Ultra",
+  "start": "2027-01-09",
+  "source": "zenmountain",
+  "url": "https://www.zenmountain.in/event/matheran-ultra",
+  "organiser": "Run Monks",
+  "end": "2027-01-10",
+  "city": "Raigad",
+  "state": "Maharashtra",
+  "terrain": "trail",
+  "distancesKm": [
+   10,
+   30,
+   50
+  ],
+  "regClose": "2027-01-08",
+  "regCloseConfirmed": false,
+  "regCloseBasis": "sale_end_after_race_day_capped",
+  "regUrl": "https://www.zenmountain.in/event/matheran-ultra",
+  "priceFromInr": 1997,
+  "regStatus": "open",
+  "perDistanceClose": [],
+  "sourceUrl": null,
+  "sources": [
+   "zenmountain"
+  ],
+  "id": "zm-matheran-ultra",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "Vagamon Ultrail",
+  "start": "2027-01-10",
+  "source": "zenmountain",
+  "url": "https://www.vagamonultrail.in/",
+  "organiser": "Soles of Cochin",
+  "end": null,
+  "city": "Idukki",
+  "state": "Kerala",
+  "terrain": "trail",
+  "distancesKm": [
+   10,
+   36,
+   60
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://www.vagamonultrail.in/",
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": null,
+  "sources": [
+   "zenmountain",
+   "ultraracecalendar",
+   "manual"
+  ],
+  "id": "zm-vagamon-ultrail-2027",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "Tata Mumbai Marathon",
+  "start": "2027-01-17",
+  "source": "zenmountain",
+  "url": "https://tatamumbaimarathon.procam.in/",
+  "organiser": "Procam International",
+  "end": null,
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "terrain": "road",
+  "distancesKm": [
+   10,
+   21.1,
+   42.2
+  ],
+  "regClose": "2026-08-18",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "none",
+  "regUrl": "https://tatamumbaimarathon.procam.in/",
+  "priceFromInr": null,
+  "regStatus": "closed",
+  "perDistanceClose": [],
+  "sourceUrl": null,
+  "sources": [
+   "zenmountain",
+   "manual"
+  ],
+  "id": "zm-tata-mumbai-marathon-2027",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "BURJ 100 Mountain Ultra Championship",
+  "start": "2027-01-22",
+  "source": "zenmountain",
+  "url": "https://www.zenmountain.in/event/burj-mountain-trail-run",
+  "organiser": "The Jumping Gorilla",
+  "end": "2027-01-24",
+  "city": "Pune",
+  "state": "Maharashtra",
+  "terrain": "trail",
+  "distancesKm": [
+   10,
+   25,
+   50,
+   100,
+   161
+  ],
+  "regClose": "2027-01-18",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "ticket_sale_end",
+  "regUrl": "https://www.zenmountain.in/event/burj-mountain-trail-run",
+  "priceFromInr": 2000,
+  "regStatus": "open",
+  "perDistanceClose": [],
+  "sourceUrl": null,
+  "sources": [
+   "zenmountain"
+  ],
+  "id": "zm-burj-mountain-trail-run",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "BMF Bengaluru Mountain Festival",
+  "start": "2027-01-31",
+  "source": "zenmountain",
+  "url": "https://www.zenmountain.in/event/bengaluru-mountain-festival",
+  "organiser": "BMF Trails",
+  "end": null,
+  "city": "Bengaluru Rural",
+  "state": "Karnataka",
+  "terrain": "trail",
+  "distancesKm": [
+   5,
+   10,
+   21
+  ],
+  "regClose": "2027-01-25",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "ticket_sale_end",
+  "regUrl": "https://www.zenmountain.in/event/bengaluru-mountain-festival",
+  "priceFromInr": 999,
+  "regStatus": "open",
+  "perDistanceClose": [],
+  "sourceUrl": null,
+  "sources": [
+   "zenmountain"
+  ],
+  "id": "zm-bengaluru-mountain-festival",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "Jawai Trail Run",
+  "start": "2027-01-31",
+  "source": "zenmountain",
+  "url": "https://jawaitrailrun.com",
+  "organiser": "Sab Tera Sports",
+  "end": null,
+  "city": "Jawai, Pali",
+  "state": "Rajasthan",
+  "terrain": "trail",
+  "distancesKm": [
+   12,
+   25
+  ],
+  "regClose": "2027-01-01",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "ticket_sale_end",
+  "regUrl": "https://www.zenmountain.in/event/jawai-trail-run",
+  "priceFromInr": 1500,
+  "regStatus": "open",
+  "perDistanceClose": [],
+  "sourceUrl": null,
+  "sources": [
+   "zenmountain"
+  ],
+  "id": "jawai-2027",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "The Unity Ultra Run",
+  "start": "2027-01-31",
+  "source": "district",
+  "url": "https://www.district.in/events/the-unity-ultra-run-jan31-2027-buy-tickets",
+  "organiser": "Rajesh Anandan",
+  "end": null,
+  "city": "Bengaluru",
+  "state": "Bihar",
+  "terrain": "trail",
+  "distancesKm": [
+   3,
+   5,
+   10
+  ],
+  "regClose": "2027-01-30",
+  "regCloseConfirmed": false,
+  "regCloseBasis": "sale_end_after_race_day_capped",
+  "regUrl": "https://www.district.in/events/the-unity-ultra-run-jan31-2027-buy-tickets",
+  "priceFromInr": 299.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "3k kid's fun run non timed",
+    "saleEnd": "2027-01-31",
+    "priceInr": 299
+   },
+   {
+    "name": "3k walkathon non timed ",
+    "saleEnd": "2027-01-30",
+    "priceInr": 599
+   },
+   {
+    "name": "5k Fun Run non timed ",
+    "saleEnd": "2027-01-30",
+    "priceInr": 699
+   },
+   {
+    "name": "5k Timed run ",
+    "saleEnd": "2027-01-30",
+    "priceInr": 899
+   },
+   {
+    "name": "10k Timed run ",
+    "saleEnd": "2027-01-30",
+    "priceInr": 999
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/the-unity-ultra-run-jan31-2027-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "the-unity-ultra-run-2027-2",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "Kolkata Full Marathon",
+  "start": "2027-02-07",
+  "source": "manual",
+  "url": "https://www.kolkatafullmarathon.com/",
+  "organiser": "NEB Sports",
+  "end": null,
+  "city": "Kolkata",
+  "state": "West Bengal",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1,
+   42.2
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": null,
+  "sources": [
+   "manual"
+  ],
+  "id": "kolkata-fm-2027",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "Cognizant New Delhi Marathon",
+  "start": "2027-02-28",
+  "source": "manual",
+  "url": "https://mysamay.in/e/cognizant-new-delhi-marathon-27",
+  "organiser": "NEB Sports",
+  "end": null,
+  "city": "New Delhi",
+  "state": "Delhi",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1,
+   42.2
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": null,
+  "sources": [
+   "manual"
+  ],
+  "id": "cndm-2027",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "DHARAK: Dehradun Trails",
+  "start": "2027-02-28",
+  "source": "manual",
+  "url": "https://dharak.sarmang.com/chapters/dehradun-trails.php",
+  "organiser": "Sarmang Society",
+  "end": null,
+  "city": "Dehradun",
+  "state": "Uttarakhand",
+  "terrain": "trail",
+  "distancesKm": [
+   5,
+   12,
+   33
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": null,
+  "sources": [
+   "manual"
+  ],
+  "id": "dharak-dehradun-2027",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "Bhatti Mines Ultra",
+  "start": "2027-03-07",
+  "source": "manual",
+  "url": "https://www.trailfemmes.com/bhattiminesultra2025",
+  "organiser": "Trail Femmes",
+  "end": null,
+  "city": "Asola Bhatti",
+  "state": "Delhi",
+  "terrain": "trail",
+  "distancesKm": [
+   10,
+   25,
+   50
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": null,
+  "sources": [
+   "manual"
+  ],
+  "id": "bhatti-mines-2027",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "The Ultra Beast",
+  "start": "2027-04-09",
+  "source": "zenmountain",
+  "url": "https://www.zenmountain.in/event/the-ultra-beast",
+  "organiser": "Globeracers",
+  "end": "2027-04-12",
+  "city": "Jaisalmer",
+  "state": "Rajasthan",
+  "terrain": "trail",
+  "distancesKm": [
+   25,
+   50,
+   75,
+   100,
+   161
+  ],
+  "regClose": "2027-04-06",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "ticket_sale_end",
+  "regUrl": "https://www.zenmountain.in/event/the-ultra-beast",
+  "priceFromInr": 3500,
+  "regStatus": "open",
+  "perDistanceClose": [],
+  "sourceUrl": null,
+  "sources": [
+   "zenmountain"
+  ],
+  "id": "zm-the-ultra-beast",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "Silk Route Ultra Trail",
+  "start": "2027-04-10",
+  "source": "manual",
+  "url": "https://thehimalayanexpedition.in/the-silk-route-ultra-trail/",
+  "organiser": "The Himalayan Expedition",
+  "end": null,
+  "city": "Narkanda",
+  "state": "Himachal Pradesh",
+  "terrain": "trail",
+  "distancesKm": [
+   13,
+   30,
+   55,
+   102
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": null,
+  "sources": [
+   "ultraracecalendar",
+   "manual"
+  ],
+  "id": "silk-route-2027",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "DHARAK: Nanda Sacred Trails",
+  "start": "2027-04-11",
+  "source": "manual",
+  "url": "https://dharak.sarmang.com/chapters/nanda/",
+  "organiser": "Sarmang Society",
+  "end": null,
+  "city": "Lohajung",
+  "state": "Uttarakhand",
+  "terrain": "trail",
+  "distancesKm": [
+   20,
+   31,
+   41,
+   51
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": null,
+  "sources": [
+   "ultraracecalendar",
+   "manual"
+  ],
+  "id": "dharak-nanda-2027",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "The Buddha Trails",
+  "start": "2027-04-25",
+  "source": "manual",
+  "url": "https://thehellrace.com/the-hell-race/the-buddha-trails/",
+  "organiser": "The Hell Race",
+  "end": null,
+  "city": "Rimbick",
+  "state": "West Bengal",
+  "terrain": "trail",
+  "distancesKm": [
+   12,
+   30,
+   65
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": null,
+  "sources": [
+   "manual"
+  ],
+  "id": "buddha-trails-2027",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "Bison Ultra",
+  "start": "2027-06-06",
+  "source": "manual",
+  "url": "https://bisonultra.com",
+  "organiser": "KaysFIT Academy",
+  "end": null,
+  "city": "Yercaud",
+  "state": "Tamil Nadu",
+  "terrain": "trail",
+  "distancesKm": [
+   18,
+   35,
+   45,
+   60
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": null,
+  "sources": [
+   "manual"
+  ],
+  "id": "bison-ultra-2027",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "Mana Pass Challenge",
+  "start": "2027-06-10",
+  "source": "manual",
+  "url": "https://manapasschallenge.sarmang.com/",
+  "organiser": "Sarmang Society",
+  "end": null,
+  "city": "Mana",
+  "state": "Uttarakhand",
+  "terrain": "trail",
+  "distancesKm": [
+   25,
+   48
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": null,
+  "sources": [
+   "manual"
+  ],
+  "id": "mana-pass-2027",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "The Great Mawla Ghaati Ultra",
+  "start": "2027-06-17",
+  "source": "zenmountain",
+  "url": "https://thejumpinggorilla.com/great-mawala-ghaati-ultra/",
+  "organiser": "The Jumping Gorilla",
+  "end": "2027-06-20",
+  "city": "Sahyadri, near Pune",
+  "state": "Maharashtra",
+  "terrain": "trail",
+  "distancesKm": [
+   10,
+   25,
+   50,
+   75,
+   100,
+   161,
+   322
+  ],
+  "regClose": "2027-06-02",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "ticket_sale_end",
+  "regUrl": "https://www.zenmountain.in/event/the-great-mawla-ghaati-ultra",
+  "priceFromInr": 2000,
+  "regStatus": "open",
+  "perDistanceClose": [],
+  "sourceUrl": null,
+  "sources": [
+   "zenmountain"
+  ],
+  "id": "mawla-ghaati-2027",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "Great Himalayan Running Festival",
+  "start": "2027-06-19",
+  "source": "manual",
+  "url": "https://thehellrace.com/the-hell-race/great-himalayan-running-festival/",
+  "organiser": "The Hell Race",
+  "end": "2027-06-27",
+  "city": "Manali",
+  "state": "Himachal Pradesh",
+  "terrain": "trail",
+  "distancesKm": [
+   80,
+   217,
+   480
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": null,
+  "sources": [
+   "manual"
+  ],
+  "id": "ghrf-2027",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "Jumping Gorilla Mountain Trail National Championship",
+  "start": "2027-09-25",
+  "source": "zenmountain",
+  "url": "https://thejumpinggorilla.com/championship/",
+  "organiser": "The Jumping Gorilla",
+  "end": "2027-09-26",
+  "city": "Sahyadri, near Pune",
+  "state": "Maharashtra",
+  "terrain": "trail",
+  "distancesKm": [
+   50,
+   100
+  ],
+  "regClose": "2027-09-24",
+  "regCloseConfirmed": false,
+  "regCloseBasis": "sale_end_after_race_day_capped",
+  "regUrl": "https://www.zenmountain.in/event/jumping-gorilla-mountain-trail-national-championship",
+  "priceFromInr": 3000,
+  "regStatus": "sold_out",
+  "perDistanceClose": [],
+  "sourceUrl": null,
+  "sources": [
+   "zenmountain"
+  ],
+  "id": "jg-nationals-2027",
+  "thumb": null,
+  "thumbCredit": null
+ },
+ {
+  "name": "Trimbak Ultra",
+  "start": "2027-11-27",
+  "source": "zenmountain",
+  "url": "https://www.racesindia.com/races/trimbak-ultra/2027",
+  "organiser": "The Jumping Gorilla",
+  "end": "2027-11-28",
+  "city": "Trimbakeshwar",
+  "state": "Maharashtra",
+  "terrain": "trail",
+  "distancesKm": [
+   10,
+   25,
+   50,
+   75
+  ],
+  "regClose": "2027-11-26",
+  "regCloseConfirmed": false,
+  "regCloseBasis": "sale_end_after_race_day_capped",
+  "regUrl": "https://www.zenmountain.in/event/trimbak-ultra",
+  "priceFromInr": 2000,
+  "regStatus": "open",
+  "perDistanceClose": [],
+  "sourceUrl": null,
+  "sources": [
+   "zenmountain"
+  ],
+  "id": "trimbak-2027",
+  "thumb": null,
+  "thumbCredit": null
+ }
+]
