@@ -4,13 +4,17 @@ import { createClient } from "npm:@supabase/supabase-js@2.45.4";
 import { SMTPClient } from "https://deno.land/x/denomailer@1.6.0/mod.ts";
 import type { OpenRace } from "./races.ts";
 
-export const SITE_URL = (Deno.env.get("SITE_URL") ?? "https://mynextrun.vercel.app").replace(/\/$/, "");
 export const FN_URL = `${Deno.env.get("SUPABASE_URL")}/functions/v1`;
 const GMAIL_USER = Deno.env.get("GMAIL_USER");
 const FROM = Deno.env.get("MAIL_FROM") ?? (GMAIL_USER ? `mynextrun <${GMAIL_USER}>` : "mynextrun <onboarding@resend.dev>");
 
 export const db = () =>
   createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!, { auth: { persistSession: false } });
+
+// The site's address lives in app_config (key site_url), so renaming the Vercel project or adding a domain
+// is one SQL update, with no redeploy. The SITE_URL secret overrides it.
+const { data: siteRow } = await db().from("app_config").select("value").eq("key", "site_url").maybeSingle();
+export const SITE_URL = (Deno.env.get("SITE_URL") ?? siteRow?.value ?? "https://mynextrun.vercel.app").replace(/\/$/, "");
 
 export const esc = (v: unknown) =>
   String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);

@@ -1,3 +1,5 @@
+import { SITE_URL } from "./mail.ts";
+
 // Races and filters, matching the calendar page's rules exactly (open for entry, terrain, distance, details, search).
 
 export type Race = {
@@ -10,8 +12,7 @@ export type Filter = { terrain?: string; dist?: string[]; more?: string[]; q?: s
 export type OpenRace = Race & { close: string; left: number; estimated: boolean };
 
 // races.json is written by scripts/build_site.py next to the page, so alerts see exactly the races the site lists
-const EVENTS_URL = Deno.env.get("EVENTS_URL") ??
-  `${(Deno.env.get("SITE_URL") ?? "https://mynextrun.vercel.app").replace(/\/$/, "")}/races.json`;
+const EVENTS_URL = Deno.env.get("EVENTS_URL") ?? `${SITE_URL}/races.json`;
 const DAY = 864e5;
 const EST: Record<string, number> = { road: 2, trail: 7 };
 
