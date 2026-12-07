@@ -37,9 +37,14 @@ def main(out: str = "public"):
         ent = det.get(e.id)
         if ent:
             details.apply(e, ent.get("details") or {}, ent.get("from"))
-    for e in merged:  # before the first crawl with scores: what the race name and details already show
+    sig_path = ROOT / "data" / "signals.json"
+    signals = json.loads(sig_path.read_text()) if sig_path.exists() else {}
+    for e in merged:  # before the first crawl with scores: cached signals, else what the race name shows
         if not e.score:
-            e.score = score.score(e, {"pages": {**score.read_pages("", e.name, e.url, today), "from": e.url}}, {}, today)
+            ent = dict(signals.get(score.key(e.name)) or {})
+            if not ent.get("pages"):
+                ent["pages"] = {**score.read_pages("", e.name, e.url, today), "from": e.url}
+            e.score = score.score(e, ent, {}, today)
     records = [e.as_dict() for e in merged]
 
     thumbs = ROOT / "data" / "thumbs"

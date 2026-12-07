@@ -12,6 +12,9 @@ left out and the others are scaled to 100; a race needs at least two groups to g
 Star ratings from other sites are never read or copied. Runner reports are summarised as counts of
 themes in our own words, with links to the originals.
 
+Runner reports also come from blogs and race-report sites found and read by hand ("web" items in the
+cache, same shape as Reddit items: link, date, source, tone, themes).
+
 Cache: data/signals.json, keyed by race name without the year, so a race's history carries over from
 one edition to the next. Finisher counts: data/finishers.json (filled from results pages; see README).
 """
@@ -56,6 +59,7 @@ TIMERS = {
 CHIP = re.compile(r"chip[\s-]*tim(?:ed|ing)|timing\s+chip|rfid\s+(?:bib|tag|chip)|timed\s+by", re.I)
 MEDICAL = re.compile(r"ambulance|medical\s+(?:support|team|aid|cover|staff|station|tent|assistance)|doctors?\s+(?:on|at)|paramedic|first[\s-]aid\s+(?:station|team|post)|physio(?:therapy)?\s+(?:support|station|team)", re.I)
 NEGATION = re.compile(r"\b(no|not|without|isn'?t)\b[\w\s-]{0,15}$", re.I)
+LABEL = re.compile(r"world\s+athletics\s+(platinum|gold|elite|label)", re.I)
 
 # runner reports: tone words and the themes runners talk about
 POS = re.compile(r"\b(well[\s-]organi[sz]ed|well[\s-]marked|great|amazing|awesome|loved|love it|recommend|brilliant|fantastic|superb|excellent|beautiful|scenic|smooth|best race|top[\s-]notch|kudos|enjoyed|perfect)\b", re.I)
@@ -111,6 +115,9 @@ def read_pages(text: str, name: str, url: str, today: str) -> dict:
         out["timing"] = timers[0]
     elif CHIP.search(t):
         out["timing"] = "chip"
+    lab = LABEL.search(t)
+    if lab:
+        out["label"] = "World Athletics " + (lab.group(1).title() + " Label" if lab.group(1).lower() != "label" else "Label") + " road race"
     med = [m for m in MEDICAL.finditer(t) if not NEGATION.search(t[max(0, m.start() - 20):m.start()])]
     if med:
         out["medical"] = sorted({m.group(0).lower() for m in med})[:3]
@@ -247,7 +254,7 @@ def score(ev: Event, ent: dict, finishers: dict, today: str) -> dict | None:
     if eds and eds > 1:
         parts.append(min(1.0, math.log2(eds) / math.log2(10)))  # 2nd edition 0.3, 5th 0.7, 10th+ 1.0
         txt = f"{_ordinal(eds)} edition" + (f", first held in {pages['firstYear']}" if pages.get("firstYear") else "")
-        rec_items.append({"t": txt, "u": pages.get("from"), "d": pages.get("checked")})
+        rec_items.append({"t": txt, "u": pages.get("from"), "d": pages.get("dated") or pages.get("checked")})
     elif eds == 1:
         rec_items.append({"t": "First edition", "u": pages.get("from"), "d": pages.get("checked"), "no": True})
     last = (ent.get("editions") or {}).get(str(year - 1))
@@ -280,7 +287,8 @@ def score(ev: Event, ent: dict, finishers: dict, today: str) -> dict | None:
         groups["finishers"] = {"f": _clean(f), "years": [{"y": y, "n": fin[y]["n"], "u": fin[y].get("u") or fin[y].get("url")} for y in ys]}
 
     cutoff = (date.fromisoformat(today) - timedelta(days=REPORT_MONTHS * 30)).isoformat()
-    items = [i for i in (ent.get("reddit") or {}).get("items", []) if i["d"] >= cutoff and i["d"] >= oldest]
+    items = [i for i in (ent.get("reddit") or {}).get("items", []) + (ent.get("web") or {}).get("items", [])
+             if i["d"] >= cutoff and i["d"] >= oldest]
     if items:
         c = {t: sum(i["tone"] == t for i in items) for t in ("pos", "mix", "neg")}
         f = (c["pos"] + .5 * c["mix"] + 1.5) / (len(items) + 3)  # few reports pull towards the middle
@@ -289,7 +297,9 @@ def score(ev: Event, ent: dict, finishers: dict, today: str) -> dict | None:
             hits = [i["themes"][k] for i in items if k in i["themes"]]
             if len(hits) >= 2 or (hits and len(items) <= 3):
                 good, bad = hits.count("pos"), hits.count("neg")
-                verdict = "praised" if good > bad else "raised as a problem" if bad > good else "mentioned, views mixed"
+                half = len(hits) / 2
+                verdict = ("praised" if good > bad and good >= half else
+                           "raised as a problem" if bad > good and bad >= half else "mentioned, views mixed")
                 themes.append({"t": f"{k}: {verdict}", "n": len(hits)})
         themes.sort(key=lambda x: -x["n"])
         posts = sorted({i["u"].split("/comment/")[0]: i for i in items if i.get("title")}.values(), key=lambda i: i["d"], reverse=True)
@@ -300,6 +310,9 @@ def score(ev: Event, ent: dict, finishers: dict, today: str) -> dict | None:
     if ev.courseCert:
         cred.append({"t": f"{ev.courseCert}-certified course", "u": ev.detailsFrom})
         cf.append(.4)
+    elif pages.get("label"):
+        cred.append({"t": pages["label"], "u": pages.get("credFrom") or pages.get("from"), "d": pages.get("dated") or pages.get("checked")})
+        cf.append(.4)
     elif ev.itraPoints or ev.utmbIndex:
         cred.append({"t": f"ITRA-listed, {ev.itraPoints} ITRA point{'s' if (ev.itraPoints or 0) > 1 else ''}" if ev.itraPoints else "UTMB Index race", "u": ev.detailsFrom})
         cf.append(.4)
@@ -307,7 +320,7 @@ def score(ev: Event, ent: dict, finishers: dict, today: str) -> dict | None:
         cred.append({"t": "Chip timing" + (f" by {pages['timing']}" if pages["timing"] != "chip" else ""), "u": pages.get("from"), "d": pages.get("checked")})
         cf.append(.3)
     if pages.get("medical"):
-        cred.append({"t": "Medical cover stated: " + ", ".join(pages["medical"]), "u": pages.get("from"), "d": pages.get("checked")})
+        cred.append({"t": "Medical cover stated: " + ", ".join(pages["medical"]), "u": pages.get("credFrom") or pages.get("from"), "d": pages.get("checked")})
         cf.append(.3)
     if cred:
         groups["credentials"] = {"f": _clean(sum(cf)), "items": cred}
@@ -358,7 +371,13 @@ def add_scores(events: list[Event], f: Fetcher, data_dir: Path, today: str, redd
                 if html:
                     texts.append(page_text(html))
             if texts:
+                old_pages = ent.get("pages") or {}
                 ent["pages"] = read_pages(" | ".join(texts), ev.name, ev.url, today)
+                for k2 in ("editions", "firstYear", "dated", "label", "medical", "credFrom"):  # keep facts read earlier from other public pages
+                    if k2 in old_pages and k2 not in ent["pages"]:
+                        ent["pages"][k2] = old_pages[k2]
+                if "editions" in old_pages and ent["pages"].get("editions") == old_pages["editions"]:
+                    ent["pages"]["from"] = old_pages.get("from", ent["pages"]["from"])
                 stats["pagesRead"] += 1
 
         for r in listed:

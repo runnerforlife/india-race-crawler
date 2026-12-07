@@ -473,16 +473,16 @@ const groupHtml=(k,label,w,g,e)=>{
     if(ys.length>1){const a=ys[ys.length-2].n,b=ys[ys.length-1].n,c=Math.round((b/a-1)*100);body+=`<ul class="evl"><li>${c>=0?'Up':'Down'} ${Math.abs(c)}% on ${esc(ys[ys.length-2].y)}</li></ul>`}
     body+=`<div class="src">${ys.filter(y=>y.u).map(y=>srcA(y.u,'Results '+y.y)).join('')}</div>`;
   }else if(k==='reports'){
-    body=`<div class="tone" aria-label="${g.pos} positive, ${g.mix} mixed, ${g.neg} negative"><i style="flex:${g.pos}"></i><i style="flex:${g.mix}"></i><i style="flex:${g.neg}"></i></div><div class="tcount"><span>${g.pos} positive</span><span>${g.mix} mixed</span><span>${g.neg} negative</span><span>${g.n} posts and comments in the last 12 months</span></div>`;
+    body=`<div class="tone" aria-label="${g.pos} positive, ${g.mix} mixed, ${g.neg} negative"><i style="flex:${g.pos}"></i><i style="flex:${g.mix}"></i><i style="flex:${g.neg}"></i></div><div class="tcount"><span>${g.pos} positive</span><span>${g.mix} mixed</span><span>${g.neg} negative</span><span>${g.n} report${g.n>1?'s':''}, posts and comments</span></div>`;
     if(g.themes&&g.themes.length)body+=`<ul class="evl">${g.themes.map(t=>`<li>${esc(t.t)} (${esc(t.n)} of ${esc(g.n)})</li>`).join('')}</ul>`;
     body+=`<div class="src">${(g.links||[]).map(l=>srcA(l.u,(l.src||'Reddit')+' · '+monY(l.d))).join('')}</div>`;
     if(g.f==null)body+=`<p class="tcount">Too few reports to score yet.</p>`;
   }else{
     body=`<ul class="evl">${(g.items||[]).map(i=>`<li${i.no?' class="no"':''}>${esc(i.t)}</li>`).join('')}</ul>`;
     const us=[...new Map((g.items||[]).filter(i=>i.u).map(i=>[i.u,i])).values()];
-    body+=`<div class="src">${us.map(i=>srcA(i.u,host(i.u)+(i.d?' · checked '+monY(i.d):''))).join('')}</div>`;
+    body+=`<div class="src">${us.map(i=>srcA(i.u,host(i.u)+(i.d?' · '+monY(i.d):''))).join('')}</div>`;
   }
-  const year=k==='reports'?' in '+(pd(e.score.checked)||today).getFullYear():'';
+  const year=k==='reports'?', last 12 months':'';
   return`<div class="sg"><div class="rh"><h5>${esc(label+year)}</h5>${pts!=null?`<span class="pts">${pts}<small> / ${w}</small></span><div class="meter"><span style="width:${Math.round(g.f*100)}%"></span></div>`:''}</div>${body}</div>`};
 const scoreHtml=e=>{const s=e.score;
   if(!s)return`<div class="nosc"><h4 style="margin:0 0 6px;font:800 24px/1.1 'Barlow Condensed',sans-serif;color:var(--ink)">No race score yet</h4>We haven't found enough public signals for this race yet: past editions, results, runner reports or credentials. The weekly crawl keeps looking.</div>`;
