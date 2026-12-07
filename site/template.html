@@ -25,6 +25,8 @@ a{color:inherit}
 .top{background:var(--board);color:#eef0ea;border-bottom:1px solid #22382f}
 .brand{display:flex;align-items:center;gap:10px;font:800 24px/1 "Barlow Condensed",sans-serif;letter-spacing:-.01em;margin-bottom:28px}
 .brand svg{width:26px;height:26px}
+.whyl{margin-left:auto;font:500 15px/1 Barlow,sans-serif;color:#a9b6ae;text-decoration:none;padding:8px 0}
+.whyl:hover{color:#eef0ea;text-decoration:underline;text-underline-offset:3px}
 .head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 40px;align-items:end}
 h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;letter-spacing:-.01em;line-height:1.05;margin:0}
 h1{font-size:clamp(36px,5vw,56px);font-weight:800;text-wrap:balance;max-width:15ch}
@@ -239,7 +241,7 @@ footer{padding:24px max(5vw,16px) 40px;font-size:14px;color:var(--mut)}
 <body>
 <header class="top band">
   <div class="wrap">
-    <div class="brand"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M3 21L11 6l5 9 3-5 4 11z" fill="#f3f3f4"/><circle cx="20" cy="5" r="2.5" fill="#ff5a1f"/></svg>mynextrun</div>
+    <div class="brand"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M3 21L11 6l5 9 3-5 4 11z" fill="#f3f3f4"/><circle cx="20" cy="5" r="2.5" fill="#ff5a1f"/></svg>mynextrun<a class="whyl" href="why">Why this</a></div>
     <div class="head">
       <div>
         <h1>Find your next race in India, 5K to 100 miles</h1>
@@ -333,7 +335,7 @@ footer{padding:24px max(5vw,16px) 40px;font-size:14px;color:var(--mut)}
 <div class="toast" id="toast" role="status" hidden></div>
 
 <footer>
-  <div class="wrap">mynextrun preview. Race data from Zen Mountain, District, UltraRaceCalendar and organiser sites. Photos belong to the race organisers and link to their pages; drawn scenes stand in where no photo is available.</div>
+  <div class="wrap">mynextrun preview. Race data from Zen Mountain, District, UltraRaceCalendar and organiser sites. Photos belong to the race organisers and link to their pages; drawn scenes stand in where no photo is available. <a href="why">Why this site exists</a>.</div>
 </footer>
 
 <datalist id="states"><option>Andhra Pradesh</option><option>Assam</option><option>Delhi</option><option>Goa</option><option>Gujarat</option><option>Haryana</option><option>Himachal Pradesh</option><option>Jammu and Kashmir</option><option>Karnataka</option><option>Kerala</option><option>Ladakh</option><option>Madhya Pradesh</option><option>Maharashtra</option><option>Rajasthan</option><option>Sikkim</option><option>Tamil Nadu</option><option>Telangana</option><option>Uttar Pradesh</option><option>Uttarakhand</option><option>West Bengal</option></datalist>

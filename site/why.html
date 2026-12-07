@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why this · mynextrun</title>
+<meta name="description" content="You want to run a race and can't find one list of them all. How mynextrun gathers every road and trail race in India, 5K to 100 miles, in one calendar.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="mynextrun">
+<meta property="og:title" content="Why this · mynextrun">
+<meta property="og:description" content="Every road and trail race in India, 5K to 100 miles, in one calendar, with the last date to register on every race.">
+<meta property="og:url" content="https://mynextrun.vercel.app/why">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap">
+<style>
+/* Same palette and type as the calendar: forest board, warm paper, green trail, slate road, orange only for what's urgent */
+:root{color-scheme:light dark;--bg:light-dark(#f6f4ef,#0f1513);--ink:light-dark(#1a1f1c,#ecefe9);--mut:light-dark(#6c6f68,#9aa29b);--line:light-dark(#e2ded4,#27322d);--card:light-dark(#fffdf8,#151d1a);--soft:light-dark(#eeebe3,#1b2521);--acc:#ff5a1f;--trail:light-dark(#2e6a4f,#7fbf9c);--road:light-dark(#3e5582,#9db0d8);--board:#12221c}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Barlow,system-ui,sans-serif}
+a{color:inherit;text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.band{padding:clamp(22px,4vw,48px) max(5vw,16px)}
+.wrap{max-width:760px;margin:0 auto}
+.top{background:var(--board);color:#eef0ea;border-bottom:1px solid #22382f}
+.brand{display:flex;align-items:center;gap:10px;font:800 24px/1 "Barlow Condensed",sans-serif;letter-spacing:-.01em;margin-bottom:28px;text-decoration:none;width:max-content}
+.brand svg{width:26px;height:26px}
+.back{margin:0 0 10px;font-size:15px;color:#a9b6ae}
+.back a{text-decoration:none}.back a:hover{text-decoration:underline}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;letter-spacing:-.01em;line-height:1.05;margin:0}
+h1{font-size:clamp(40px,6vw,60px);font-weight:800}
+.lede{margin:12px 0 0;max-width:52ch;font-size:19px;color:#a9b6ae}
+article h2{font-size:32px;font-weight:800;margin:48px 0 12px}
+article h2:first-child{margin-top:8px}
+article h3{font-size:22px;font-weight:600;margin:0 0 8px}
+article p,article li{max-width:66ch}
+article ul,article ol{padding-left:22px}
+article li{margin-bottom:8px}
+.steps{list-style:none;padding:0;counter-reset:s}
+.steps li{position:relative;padding-left:52px;margin-bottom:18px;counter-increment:s}
+.steps li::before{content:counter(s);position:absolute;left:0;top:-2px;width:36px;height:36px;border-radius:50%;background:var(--board);color:#eef0ea;display:grid;place-items:center;font:800 20px/1 "Barlow Condensed",sans-serif}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}
+.compare>div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.compare>div:last-child{border-color:var(--trail);box-shadow:inset 3px 0 0 var(--trail)}
+.compare ul{margin:0;padding-left:18px;font-size:16px}
+.tags{display:inline-flex;gap:6px;vertical-align:1px}
+.tag{font:600 13px/1 Barlow,sans-serif;padding:4px 9px;border-radius:999px;border:1px solid var(--line);background:var(--card)}
+.tag.t{color:var(--trail)}.tag.r{color:var(--road)}.tag.hot{color:#fff;background:var(--acc);border-color:var(--acc)}
+.aside{background:var(--soft);border-radius:12px;padding:16px 20px;font-size:16px}
+footer{border-top:1px solid var(--line);padding:24px max(5vw,16px) 48px;font-size:15px;color:var(--mut)}
+@media(max-width:640px){.compare{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="top band">
+  <div class="wrap">
+    <a class="brand" href="./"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M3 21L11 6l5 9 3-5 4 11z" fill="#f3f3f4"/><circle cx="20" cy="5" r="2.5" fill="#ff5a1f"/></svg>mynextrun</a>
+    <p class="back"><a href="./">← Find your next race</a></p>
+    <h1>Why this</h1>
+    <p class="lede">You want to pick your next race, and there is no one place that lists them all. That is what this site is for.</p>
+  </div>
+</header>
+
+<main class="band">
+  <article class="wrap">
+    <h2>The idea</h2>
+    <p>Races in India are scattered. A city marathon sells entries on one ticketing site, a Himalayan ultra on its own website, a trail series through an Instagram link. Each platform shows only the races sold through it, so finding what's on in March means checking ten places.</p>
+    <p>And the date that matters most is often the hardest to find: not race day, but <em>the last day you can still register</em>. Miss it and the race is gone, however well you trained.</p>
+    <p>So mynextrun puts every race it can find, road and trail, 5K to 100 miles, on one calendar, with the closing date on every race and a link straight to the organiser's own page.</p>
+
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li><strong>Find every race.</strong> A crawler visits ticketing platforms, race calendars and organisers' own websites every week and pulls out each race: dates, place, distances, terrain and price. The same race listed in three places shows up once.</li>
+      <li><strong>Keep only what you can enter.</strong> Races that are over, have started, are sold out or have closed entries drop off on their own. Everything you see, you can still sign up for.</li>
+      <li><strong>Put the deadline first.</strong> Every race shows its last date to register, and races closing in the next two weeks are marked <span class="tags"><span class="tag hot">Closing soon</span></span>. Where an organiser hasn't published a date, the site estimates one and says so.</li>
+      <li><strong>Show what a runner wants to know.</strong> <span class="tags"><span class="tag t">Trail</span><span class="tag r">Road</span></span> is kept separate from distance, so you can find a trail half or a road 50K. Where the race publishes them, you also get elevation gain, cutoffs, ITRA points and UTMB index, and whether it qualifies you for Comrades or Boston.</li>
+    </ol>
+    <p>Then, if you like, it reminds you: tap <em>Remind me before entries close</em> on a race and you get an email before registration shuts. You can also ask for an email when a new race matching your filters appears. Every email has a one-click unsubscribe.</p>
+
+    <h2>How it differs from other race listings</h2>
+    <div class="compare">
+      <div>
+        <h3>Most race listings</h3>
+        <ul>
+          <li>Show only the races sold or registered through that one platform.</li>
+          <li>Keep past and sold-out races on the page next to open ones.</li>
+          <li>Bury the closing date inside each race's page, if it's there at all.</li>
+          <li>Often lead with the races being promoted.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>mynextrun</h3>
+        <ul>
+          <li>Gathered independently from many platforms and organiser sites. No organiser pays to be listed or to rank higher.</li>
+          <li>Only races you can still enter.</li>
+          <li>The last date to register on every race, and a reminder if you want one.</li>
+          <li>No ads, no sign-up, nothing to sell. Registration happens on the race's own site.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2>About the race score</h2>
+    <p>Some races carry a score out of 100. It's our reading of the race's public record: how many editions it has run on schedule, how many people finish, what runners have posted about it in the last year, and credentials like ITRA or course certification.</p>
+    <p class="aside">It is not a rating by runners, and no organiser supplies it or pays for it. Races without enough public evidence show <em>No score yet</em> rather than a guess. Once runners can rate races here, their ratings will replace it.</p>
+
+    <h2>What it is not good at (yet)</h2>
+    <ul>
+      <li>It's new. The calendar holds under a hundred races today, and more are added every week. Some regions and smaller community runs are thinly covered.</li>
+      <li>Many organisers don't publish a closing date. Those races show an estimate, marked <em>Closing date not published</em>. Check the race's site before you count on it.</li>
+      <li>The crawl runs once a week, so a race can sell out between visits. The link always takes you to the organiser, who has the final word.</li>
+      <li>Elevation, cutoffs and points only appear when the race's own page states them. Nothing is guessed.</li>
+    </ul>
+
+    <h2>Help make it better</h2>
+    <p>Know a race that's missing? Use <a href="./#submit">Know a race we're missing?</a> at the bottom of the main page. Each race sent in is checked against the organiser's site before it goes live. Spotted a wrong date or a dead link? <a href="https://www.linkedin.com/in/avinash-b-r-9b401a14" target="_blank" rel="noopener">Tell me</a>, and I'll fix it.</p>
+
+    <h2>Who made this</h2>
+    <p>Hi, I'm Avinash. I live in Bangalore, and I'm happiest running, reading or riding my motorbike, in that order.</p>
+    <p>Every time I wanted to plan my next race, I ended up with a dozen tabs open: ticketing sites, organisers' pages, WhatsApp forwards, and the closing date was always the hardest thing to find. So I built the calendar I wanted.</p>
+    <p>By day, I help companies grow, and I've spent years in strategy and investing. But I started out writing software, and AI coding tools have pulled me back into building things. This is one of those side projects.</p>
+    <p>No ads, no sign-up, nothing to sell. If something's off, tell me. That's how it gets better.</p>
+    <p><a href="https://www.linkedin.com/in/avinash-b-r-9b401a14" target="_blank" rel="noopener">Say hi on LinkedIn</a></p>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap"><a href="./">← Back to mynextrun</a></div>
+</footer>
+</body>
+</html>
