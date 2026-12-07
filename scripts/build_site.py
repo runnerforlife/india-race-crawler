@@ -67,6 +67,7 @@ def main(out: str = "public"):
         d = date.fromisoformat(crawled_on)
         html = re.sub(r"last crawled [^.]*\.", f"last crawled {d.day} {d.strftime('%b %Y')}.", html, count=1)
     (out_dir / "index.html").write_text(html)
+    shutil.copy2(ROOT / "site" / "why.html", out_dir / "why.html")
     (out_dir / "races.json").write_text(json.dumps(records, ensure_ascii=False))
     print(f"{len(manual)} manual + {len(crawled)} crawled -> {len(records)} races in {out_dir}")
 
