@@ -60,6 +60,8 @@ def merge(group: list[Event]) -> Event:
         for f in ("organiser", "end", "city", "state", "regUrl", "priceFromInr"):
             if getattr(best, f) in (None, "", []) and getattr(other, f) not in (None, "", []):
                 setattr(best, f, getattr(other, f))
+        if not (best.score or {}).get("v") and (other.score or {}).get("v") is not None:
+            best.score = other.score
         if not best.thumb and other.thumb:
             best.thumb, best.thumbCredit = other.thumb, other.thumbCredit
         if not best.regCloseConfirmed and other.regCloseConfirmed:

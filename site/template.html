@@ -104,6 +104,62 @@ fieldset input{min-height:auto;width:18px;height:18px;accent-color:var(--acc)}
 .fol svg,.alert svg{width:15px;height:15px}
 .alert{display:inline-flex;align-items:center;gap:6px}
 .alert[hidden]{display:none}
+/* race score from public signals: ink and greys only, orange stays for deadlines and actions */
+.sc{display:inline-flex;align-items:center;gap:12px;margin-top:12px;padding:7px 14px 7px 7px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:inherit;text-align:left;cursor:pointer;text-decoration:none}
+.sc:hover{border-color:var(--mut)}
+.sc .n{display:grid;place-items:center;width:44px;height:44px;border-radius:9px;background:var(--ink);color:var(--bg);font:800 25px/1 "Barlow Condensed",sans-serif}
+.sc .l{font-weight:600;font-size:15px;line-height:1.2}
+.sc .l small{display:block;font-weight:400;font-size:13px;color:var(--mut)}
+.sc.none{cursor:pointer}
+.sc.none .n{background:var(--soft);color:var(--mut);border:1px dashed var(--line)}
+.segs{display:flex;gap:3px;height:24px}
+.segs i{width:6px;border-radius:2px;background:var(--line);position:relative;overflow:hidden}
+.segs i::after{content:"";position:absolute;left:0;right:0;bottom:0;height:var(--h);background:var(--ink)}
+.segs i.na{background:repeating-linear-gradient(180deg,var(--line) 0 3px,transparent 3px 5px)}
+.segs i.na::after{display:none}
+.dl{min-height:40px;padding:6px 2px;border:0;background:none;color:var(--ink);font:600 14px Barlow,sans-serif;cursor:pointer;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px}
+.dl:hover{color:var(--acc);text-decoration-color:var(--acc)}
+dialog.sheet{max-width:1000px;width:calc(100% - 32px);max-height:calc(100dvh - 32px)}
+.shin{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:36px;padding:28px}
+.shx{position:sticky;top:0;float:right;margin:12px 12px 0 0;z-index:1}
+.facts h3{font-size:clamp(28px,3.4vw,38px);font-weight:800;margin-top:16px}
+.kv{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 18px;margin:16px 0;font-size:15px}
+.kv dt{color:var(--mut)}
+.kv dd{margin:0;font-weight:500}
+.big{display:flex;gap:18px;align-items:center;flex-wrap:wrap;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.big .n{font:800 clamp(56px,7vw,80px)/.85 "Barlow Condensed",sans-serif}
+.big .n small{font-size:.32em;color:var(--mut);font-weight:600;margin-left:4px}
+.big h4{margin:0;font:800 24px/1.1 "Barlow Condensed",sans-serif}
+.big p{margin:4px 0 0;font-size:14px;color:var(--mut);max-width:44ch}
+.sg{padding:16px 0;border-bottom:1px solid var(--line)}
+.rh{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;align-items:baseline}
+.rh h5{margin:0;font-size:17px;font-weight:600}
+.rh .pts{font:800 22px/1 "Barlow Condensed",sans-serif;white-space:nowrap}
+.rh .pts small{font-size:15px;color:var(--mut);font-weight:600}
+.meter{grid-column:1/-1;height:6px;border-radius:3px;background:var(--line);overflow:hidden;margin-top:6px}
+.meter span{display:block;height:100%;background:var(--ink);border-radius:3px}
+.evl{margin:10px 0 0;padding:0;list-style:none;font-size:15px}
+.evl li{display:flex;gap:10px;align-items:baseline;padding:3px 0}
+.evl li::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:var(--ink);transform:translateY(-2px)}
+.evl li.no{color:var(--mut)}
+.evl li.no::before{background:transparent;border:1px solid var(--mut)}
+.src{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.src a{font-size:13px;line-height:1;padding:6px 9px;border-radius:999px;border:1px solid var(--line);text-decoration:none;color:var(--mut);max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.src a:hover{color:var(--ink);border-color:var(--mut)}
+.fin{display:flex;gap:10px;align-items:flex-end;height:110px;margin-top:12px;max-width:340px}
+.fin div{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;font-size:13px;color:var(--mut)}
+.fin b{font:800 17px/1 "Barlow Condensed",sans-serif;color:var(--ink);margin-bottom:4px}
+.fin i{display:block;width:100%;border-radius:4px 4px 0 0;background:var(--line)}
+.fin div:last-child i{background:var(--ink)}
+.fin span{margin-top:6px}
+.tone{display:flex;height:8px;border-radius:4px;overflow:hidden;margin-top:12px;max-width:340px;gap:2px}
+.tone i:nth-child(1){background:var(--ink)}.tone i:nth-child(2){background:var(--mut)}.tone i:nth-child(3){background:var(--line)}
+.tcount{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--mut);margin-top:6px}
+.how{margin-top:14px;font-size:15px}
+.how summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+.how ul{margin:0;padding-left:18px;color:var(--mut)}
+.later{margin-top:14px;padding:14px 16px;border-radius:12px;background:var(--soft);font-size:15px}
+.nosc{padding:16px 0;color:var(--mut)}
 dialog{border:1px solid var(--line);border-radius:16px;padding:0;max-width:440px;width:calc(100% - 32px);background:var(--card);color:var(--ink)}
 dialog::backdrop{background:rgba(13,13,15,.55)}
 dialog form{display:flex;flex-direction:column;gap:12px;border:0;border-radius:0;padding:24px;background:none}
@@ -154,6 +210,7 @@ pre{overflow-x:auto;background:var(--soft);border:1px solid var(--line);border-r
 footer{padding:24px max(5vw,16px) 40px;font-size:14px;color:var(--mut)}
 @media(max-width:980px){.ev{grid-template-columns:140px 52px minmax(0,1fr)}.side{grid-column:3;flex-direction:row;flex-wrap:wrap;align-items:center;gap:12px}}
 @media(max-width:860px){.subgrid{grid-template-columns:minmax(0,1fr)}.months{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media(max-width:860px){.shin{grid-template-columns:minmax(0,1fr);padding:20px}}
 @media(max-width:600px){.head{grid-template-columns:minmax(0,1fr)}.ev{grid-template-columns:48px minmax(0,1fr)}.th{grid-column:1/-1}.side{grid-column:1/-1}.dt b{font-size:34px}.mo{padding-bottom:10px}.ticks{display:none}.views{margin-left:0}form{grid-template-columns:minmax(0,1fr)}.day{min-height:56px;padding:4px}.ce{font-size:0;height:8px;padding:0;margin-top:3px}.month h2,.calhead h2{font-size:26px}}
 @media(prefers-reduced-motion:no-preference){.ev{animation:in .25s ease both}@keyframes in{from{opacity:0;transform:translateY(4px)}}}
 </style>
@@ -226,6 +283,7 @@ footer{padding:24px max(5vw,16px) 40px;font-size:14px;color:var(--mut)}
   </div>
 </section>
 
+<dialog id="race" class="sheet" aria-labelledby="raceT"><button class="nav shx" type="button" id="raceX" aria-label="Close">×</button><div id="raceB"></div></dialog>
 <dialog id="dlg" aria-labelledby="dlgT">
   <form method="dialog" id="dlgF" novalidate>
     <h3 id="dlgT">Get reminders</h3>
@@ -358,6 +416,62 @@ const spec=e=>{const p=[];
   if(!p.length)return'';
   if(e.detailsFrom)p.push(`<a href="${esc(safeUrl(e.detailsFrom))}" target="_blank" rel="noopener">Source ↗</a>`);
   return`<div class="spec" aria-label="Race details">${p.join('')}</div>`};
+/* race score from public signals (crawler/score.py): a number out of 100, never a runner rating */
+const SG=[['record','Track record',30],['finishers','Finishers',25],['reports','What runners said',25],['credentials','Credentials',20]];
+const fmtD=s=>{const d=pd(s);return d?d.getDate()+' '+MON[d.getMonth()]+' '+d.getFullYear():''};
+const monY=s=>{const d=pd(s);return d?MON[d.getMonth()]+' '+d.getFullYear():''};
+const scoreSub=e=>{const g=(e.score||{}).groups||{},p=[];
+  const r=(g.record||{}).items||[];if(r[0])p.push(r[0].t.split(',')[0]);
+  const f=(g.finishers||{}).years||[];if(f.length){const l=f[f.length-1];p.push(Number(l.n).toLocaleString('en-IN')+' finishers in '+l.y)}
+  else if(g.reports)p.push(g.reports.n+' runner report'+(g.reports.n>1?'s':''));
+  return p.slice(0,2).join(' · ')};
+const chip=e=>{const s=e.score;if(!s)return'';
+  if(s.v==null)return`<button class="sc none" type="button" data-race="${esc(e.id)}"><span class="n">–</span><span class="l">No score yet<small>${esc(scoreSub(e)||'Not enough public signals yet')}</small></span></button>`;
+  const segs=SG.map(([k])=>{const g=s.groups[k];return g&&g.f!=null?`<i style="--h:${Math.round(g.f*100)}%"></i>`:'<i class="na"></i>'}).join('');
+  return`<button class="sc" type="button" data-race="${esc(e.id)}" aria-label="Race score ${esc(s.v)} out of 100, from public signals. Open race detail"><span class="n">${esc(s.v)}</span><span class="l">Race score<small>Public signals${scoreSub(e)?' · '+esc(scoreSub(e)):''}</small></span><span class="segs" aria-hidden="true">${segs}</span></button>`};
+const srcA=(u,t)=>u&&safeUrl(u)!=='#'?`<a href="${esc(safeUrl(u))}" target="_blank" rel="noopener">${esc(t)} ↗</a>`:'';
+const host=u=>{try{return new URL(u).hostname.replace(/^www\./,'')}catch(x){return'source'}};
+const groupHtml=(k,label,w,g,e)=>{
+  const pts=g.f!=null?Math.round(g.f*w):null;
+  let body='';
+  if(k==='finishers'){const ys=g.years,mx=Math.max(...ys.map(y=>y.n));
+    body=`<div class="fin" aria-label="Finishers per edition">${ys.map(y=>`<div><b>${esc(Number(y.n).toLocaleString('en-IN'))}</b><i style="height:${Math.max(6,Math.round(y.n/mx*80))}%"></i><span>${esc(y.y)}</span></div>`).join('')}</div>`;
+    if(ys.length>1){const a=ys[ys.length-2].n,b=ys[ys.length-1].n,c=Math.round((b/a-1)*100);body+=`<ul class="evl"><li>${c>=0?'Up':'Down'} ${Math.abs(c)}% on ${esc(ys[ys.length-2].y)}</li></ul>`}
+    body+=`<div class="src">${ys.filter(y=>y.u).map(y=>srcA(y.u,'Results '+y.y)).join('')}</div>`;
+  }else if(k==='reports'){
+    body=`<div class="tone" aria-label="${g.pos} positive, ${g.mix} mixed, ${g.neg} negative"><i style="flex:${g.pos}"></i><i style="flex:${g.mix}"></i><i style="flex:${g.neg}"></i></div><div class="tcount"><span>${g.pos} positive</span><span>${g.mix} mixed</span><span>${g.neg} negative</span><span>${g.n} posts and comments in the last 12 months</span></div>`;
+    if(g.themes&&g.themes.length)body+=`<ul class="evl">${g.themes.map(t=>`<li>${esc(t.t)} (${esc(t.n)} of ${esc(g.n)})</li>`).join('')}</ul>`;
+    body+=`<div class="src">${(g.links||[]).map(l=>srcA(l.u,(l.src||'Reddit')+' · '+monY(l.d))).join('')}</div>`;
+    if(g.f==null)body+=`<p class="tcount">Too few reports to score yet.</p>`;
+  }else{
+    body=`<ul class="evl">${(g.items||[]).map(i=>`<li${i.no?' class="no"':''}>${esc(i.t)}</li>`).join('')}</ul>`;
+    const us=[...new Map((g.items||[]).filter(i=>i.u).map(i=>[i.u,i])).values()];
+    body+=`<div class="src">${us.map(i=>srcA(i.u,host(i.u)+(i.d?' · checked '+monY(i.d):''))).join('')}</div>`;
+  }
+  const year=k==='reports'?' in '+(pd(e.score.checked)||today).getFullYear():'';
+  return`<div class="sg"><div class="rh"><h5>${esc(label+year)}</h5>${pts!=null?`<span class="pts">${pts}<small> / ${w}</small></span><div class="meter"><span style="width:${Math.round(g.f*100)}%"></span></div>`:''}</div>${body}</div>`};
+const scoreHtml=e=>{const s=e.score;
+  if(!s)return`<div class="nosc"><h4 style="margin:0 0 6px;font:800 24px/1.1 'Barlow Condensed',sans-serif;color:var(--ink)">No race score yet</h4>We haven't found enough public signals for this race yet: past editions, results, runner reports or credentials. The weekly crawl keeps looking.</div>`;
+  const used=SG.filter(([k])=>s.groups[k]&&s.groups[k].f!=null).length;
+  return`<div class="big"><div class="n">${s.v!=null?esc(s.v)+'<small>/100</small>':'–'}</div><div><h4>${s.v!=null?'Race score':'No score yet'}</h4><p>From public signals, not runner ratings. ${s.v!=null?`Based on ${used} of 4 signal groups. `:'A race needs evidence in two signal groups to get a score. '}Checked ${esc(fmtD(s.checked))}.</p></div></div>
+${SG.filter(([k])=>s.groups[k]).map(([k,l,w])=>groupHtml(k,l,w,s.groups[k],e)).join('')}
+<details class="how"><summary>How the score is worked out</summary><ul><li>Track record up to 30, finishers up to 25, runner reports up to 25, credentials up to 20.</li><li>Only evidence from the last two editions counts, and runner reports from the last 12 months. Every item links to where it came from.</li><li>A signal group with no evidence is left out and the rest are scaled to 100. A race needs at least two groups to get a score.</li><li>Runner reports are counted and summarised in our own words. Star ratings from other sites are never copied.</li><li>No organiser pays for or supplies any of this. It all comes from our weekly crawl of public pages.</li></ul></details>
+<div class="later"><b>Runners will take over.</b> Once 10 finishers of an edition rate the race, their rating replaces this score.</div>`};
+const detailHtml=e=>`<div class="shin"><div class="facts">${thumb(e)}<h3 id="raceT">${esc(e.name)}</h3>
+<dl class="kv"><dt>Date</dt><dd>${esc(fmtD(e.start))}${e.en>e.s?' to '+esc(fmtD(e.end)):''}</dd><dt>Place</dt><dd>${esc([e.city,e.state].filter(Boolean).join(', ')||'To be announced')}</dd>${e.organiser?`<dt>Organiser</dt><dd>${esc(e.organiser)}</dd>`:''}<dt>Terrain</dt><dd>${e.terrain==='trail'?'Trail':'Road'}</dd><dt>Distances</dt><dd>${esc(e.distancesKm.map(km).join(', ')||'Not published')}</dd><dt>Entries</dt><dd>${e.est?'Open, closing date not published':'Open until '+esc(fmtD(e.regClose))}</dd>${e.priceFromInr?`<dt>Entry from</dt><dd>₹${esc(Math.round(Number(e.priceFromInr)).toLocaleString('en-IN'))}</dd>`:''}</dl>
+${spec(e)}<div class="links" style="margin-top:16px"><a class="go" href="${esc(safeUrl(e.url))}" target="_blank" rel="noopener">Race website ↗</a>${e.regUrl&&e.regUrl!==e.url?`<a class="go alt" href="${esc(safeUrl(e.regUrl))}" target="_blank" rel="noopener">Register ↗</a>`:''}</div></div>
+<div>${scoreHtml(e)}</div></div>`;
+const race=$('#race');
+const openRace=id=>{const e=events.find(x=>x.id===id);if(!e)return;$('#raceB').innerHTML=detailHtml(e);
+  if(!race.open){if(race.showModal)race.showModal();else race.setAttribute('open','')}
+  if(location.hash!=='#race-'+id)history.replaceState(null,'','#race-'+id)};
+const closeRace=()=>{if(race.open)race.close()};
+race.addEventListener('close',()=>{if(location.hash.startsWith('#race-'))history.replaceState(null,'',location.pathname+location.search)});
+$('#raceX').addEventListener('click',closeRace);
+race.addEventListener('click',ev=>{if(ev.target===race)closeRace()});
+$('#list').addEventListener('click',ev=>{const b=ev.target.closest('[data-race]');if(b)openRace(b.dataset.race)});
+const fromHash=()=>{const m=location.hash.match(/^#race-([\w-]+)$/);if(m)openRace(m[1])};
+window.addEventListener('hashchange',fromHash);
 const BELL='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a4.5 4.5 0 0 0-4.5 4.5v3L2 11.5h12L12.5 9V6A4.5 4.5 0 0 0 8 1.5zM6.3 13a1.8 1.8 0 0 0 3.4 0" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linejoin="round"/></svg>';
 const PIN='<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1a4.5 4.5 0 0 0-4.5 4.5C2.5 9 7 13 7 13s4.5-4 4.5-7.5A4.5 4.5 0 0 0 7 1zm0 6.2A1.7 1.7 0 1 1 7 3.8a1.7 1.7 0 0 1 0 3.4z" fill="currentColor"/></svg>';
 const card=e=>`<article class="ev ${e.terrain}">
@@ -368,8 +482,9 @@ ${thumb(e)}
 ${e.organiser?`<div class="org">by ${esc(e.organiser)}</div>`:''}
 <div class="tags" aria-label="Distances">${e.distancesKm.map(d=>`<span class="tg">${esc(km(d))}</span>`).join('')}</div>
 ${spec(e)}
+${chip(e)}
 ${e.priceFromInr?`<div class="price">Entry from ₹${esc(Math.round(Number(e.priceFromInr)).toLocaleString('en-IN'))}</div>`:''}</div>
-<div class="side">${regHtml(e)}<div class="links"><a class="go" href="${esc(safeUrl(e.url))}" target="_blank" rel="noopener">Race website ↗</a>${e.regUrl&&e.regUrl!==e.url?`<a class="go alt" href="${esc(safeUrl(e.regUrl))}" target="_blank" rel="noopener">Register ↗</a>`:''}</div><button class="fol" type="button" data-id="${esc(e.id)}">${BELL}Remind me before entries close</button></div></article>`;
+<div class="side">${regHtml(e)}<div class="links"><a class="go" href="${esc(safeUrl(e.url))}" target="_blank" rel="noopener">Race website ↗</a>${e.regUrl&&e.regUrl!==e.url?`<a class="go alt" href="${esc(safeUrl(e.regUrl))}" target="_blank" rel="noopener">Register ↗</a>`:''}</div><button class="dl" type="button" data-race="${esc(e.id)}">Race detail</button><button class="fol" type="button" data-id="${esc(e.id)}">${BELL}Remind me before entries close</button></div></article>`;
 
 const filterNow=()=>{const f={};if(st.terrain!=='all')f.terrain=st.terrain;if(st.dist.size)f.dist=[...st.dist];if(st.more.size)f.more=[...st.more];if(st.q)f.q=st.q;return Object.keys(f).length?f:null};
 const filterText=f=>[f.terrain&&(f.terrain==='trail'?'Trail':'Road'),f.dist&&f.dist.map(k=>DIST.find(d=>d[0]===k)[1]).join(' or '),f.more&&f.more.map(k=>MORE.find(d=>d[0]===k)[1]).join(', '),f.q&&'“'+f.q+'”'].filter(Boolean).join(' · ');
@@ -480,7 +595,7 @@ $('#dlgF').addEventListener('submit',async ev=>{ev.preventDefault();
  const T={confirmed:'Email confirmed. Your alerts are on.',unsubscribed:'You\'re unsubscribed. No more emails from mynextrun.',unfollowed:'Done. You won\'t get alerts for that any more.',invalid:'That link has expired or was already used.'};
  if(T[a]){toast(T[a]);try{history.replaceState(null,'',location.pathname)}catch(e){}}}
 
-render();
+render();fromHash();
 }
 </script>
 </body>
