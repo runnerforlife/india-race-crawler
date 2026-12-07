@@ -178,6 +178,80 @@ class Thumbs(unittest.TestCase):
             json.loads((Path(d) / "thumbs" / "index.json").read_text())
 
 
+class Details(unittest.TestCase):
+    def test_trail_race_info_page(self):
+        from crawler import details
+        d = details.extract(details.page_text((FIX / "race_info_trail.html").read_text()))
+        self.assertEqual(d["elevationGainM"], 4350)                     # not the 1,200 m start altitude
+        self.assertEqual(d["cutoffs"], [{"km": 21, "hours": 4.5}, {"km": 50, "hours": 12.0}, {"km": 100, "hours": 28.0}])
+        self.assertEqual((d["itraPoints"], d["utmbIndex"]), (4, "100K"))
+        self.assertEqual(d["qualifiers"], ["utmb"])                     # "not a Western States qualifier" is ignored
+        self.assertNotIn("courseCert", d)
+
+    def test_road_race(self):
+        from crawler import details
+        d = details.extract(details.page_text((FIX / "race_info_road.html").read_text()))
+        self.assertEqual(d["qualifiers"], ["boston", "comrades"])
+        self.assertEqual(d["courseCert"], "AIMS")
+        self.assertEqual(d["elevationGainM"], 120)
+        self.assertEqual(d["cutoffs"], [{"km": 21.1, "hours": 3.0}, {"km": 42.2, "hours": 6.0}])
+
+    def test_race_calendar_layout(self):
+        from crawler import details
+        html = ('<h3>55K</h3><dl><dt>Distance</dt><dd>55 km</dd><dt>Elevation gain</dt><dd>3,236 m</dd>'
+                '<dt>Elevation loss</dt><dd>3,300 m</dd><dt>Cutoff time</dt><dd>-</dd></dl><img src="/img/utmb-index.svg" alt="">')
+        d = details.extract(details.page_text(html))
+        self.assertEqual(d, {"elevationGainM": 3236, "utmbIndex": "yes"})
+
+    def test_nothing_stated(self):
+        from crawler import details
+        self.assertEqual(details.extract("Run 5K and 10K at Cubbon Park. Venue at 900 m altitude. Reporting time 5:30 am."), {})
+
+    def test_feet_and_unknown_distance(self):
+        from crawler import details
+        d = details.extract("Total ascent 9,800 ft. Overall cut-off of 36 hours.")
+        self.assertEqual(d["elevationGainM"], 2987)
+        self.assertEqual(d["cutoffs"], [{"km": None, "hours": 36.0}])
+
+    def test_crawl_follows_race_info_link_and_caches(self):
+        import tempfile
+        from crawler import details
+        home = '<a href="/race-info">Race info</a><a href="/gallery">Gallery</a><p>Welcome</p>'
+        f = FakeFetcher({"https://ridge.in/": home, "https://ridge.in/race-info": (FIX / "race_info_trail.html").read_text()})
+        ev = Event(name="Sahyadri Ridge Ultra", start="2027-02-01", source="organiser:ridge.in", url="https://ridge.in/").finish(TODAY)
+        with tempfile.TemporaryDirectory() as d:
+            stats = details.add_details([ev], f, Path(d), TODAY, log=lambda *_: None)
+            self.assertEqual((stats["pagesRead"], ev.itraPoints, ev.detailsFrom), (1, 4, "https://ridge.in/race-info"))
+            ev2 = Event(name="Sahyadri Ridge Ultra", start="2027-02-01", source="organiser:ridge.in", url="https://ridge.in/").finish(TODAY)
+            f.routes = {}
+            self.assertEqual(details.add_details([ev2], f, Path(d), TODAY, log=lambda *_: None)["pagesRead"], 0)
+            self.assertEqual(ev2.elevationGainM, 4350)
+
+    def test_dedupe_keeps_details_and_record_omits_empty(self):
+        a = Event(name="Deccan Ultra", start="2027-01-24", source="zenmountain", url="z", itraPoints=3).finish(TODAY)
+        b = Event(name="Deccan Ultra", start="2027-01-24", source="organiser:x", url="o", elevationGainM=1800,
+                  cutoffs=[{"km": 115, "hours": 22.0}], detailsFrom="o").finish(TODAY)
+        e = dedupe([a, b])[0]
+        self.assertEqual((e.itraPoints, e.elevationGainM, e.cutoffs[0]["hours"]), (3, 1800, 22.0))
+        plain = Event(name="X Run", start="2027-01-24", source="district", url="u").finish(TODAY).as_dict()
+        self.assertNotIn("qualifiers", plain)
+
+
+class Site(unittest.TestCase):
+    def test_build_site(self):
+        import json, tempfile
+        from scripts import build_site
+        with tempfile.TemporaryDirectory() as d:
+            out = Path(d) / "public"
+            build_site.main(str(out))  # absolute path: ROOT / out == out
+            html = (out / "index.html").read_text()
+            races = json.loads((out / "races.json").read_text())
+            self.assertNotIn("/*EVENTS*/", html)
+            self.assertRegex(html, r'id="events-data">\s*\[')
+            self.assertTrue(races and all(r.get("id") for r in races))
+            self.assertEqual(len({r["id"] for r in races}), len(races))
+
+
 class Robots(unittest.TestCase):
     def test_skip_list(self):
         f = Fetcher(delay=0)

@@ -44,6 +44,7 @@ class Fetcher:
         self._robots: dict[str, urllib.robotparser.RobotFileParser | None] = {}
         self.skipped: dict[str, str] = {}
         self.errors: list[dict] = []
+        self._pages: dict[str, str] = {}  # pages read this run, so details and thumbs don't fetch a page twice
 
     @staticmethod
     def host(url: str) -> str:
@@ -98,7 +99,11 @@ class Fetcher:
         return body
 
     def text(self, url: str) -> str:
-        return self._raw(url, accept="text/html,application/xml;q=0.9,*/*;q=0.8").decode("utf-8", "replace")
+        if url not in self._pages:
+            if len(self._pages) > 300:
+                self._pages.pop(next(iter(self._pages)))
+            self._pages[url] = self._raw(url, accept="text/html,application/xml;q=0.9,*/*;q=0.8").decode("utf-8", "replace")
+        return self._pages[url]
 
     def json(self, url: str):
         return json.loads(self._raw(url, accept="application/json"))
@@ -326,6 +331,14 @@ class Event:
     id: str | None = None
     thumb: str | None = None            # thumbs/<id>.webp, made by crawler.thumbs
     thumbCredit: str | None = None      # page the image came from
+    # race details, see crawler.details
+    elevationGainM: int | None = None
+    cutoffs: list = field(default_factory=list)
+    itraPoints: int | None = None
+    utmbIndex: str | None = None
+    qualifiers: list = field(default_factory=list)
+    courseCert: str | None = None
+    detailsFrom: str | None = None
 
     def finish(self, today: str) -> "Event":
         self.name = re.sub(r"\s*[-|–]?\s*\b20\d\d\b\s*$", "", " ".join(self.name.split())).strip() or self.name
@@ -347,6 +360,9 @@ class Event:
 
     def as_dict(self) -> dict:
         d = self.__dict__.copy()
+        for k in ("elevationGainM", "cutoffs", "itraPoints", "utmbIndex", "qualifiers", "courseCert", "detailsFrom"):
+            if d.get(k) in (None, []):
+                d.pop(k)  # keep records small: details only when a page states them
         return d
 
 

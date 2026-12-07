@@ -13,7 +13,7 @@ python -m crawler.run --only zenmountain       # one source
 python scripts/update_page.py ../prototype/index.html   # merge results into the calendar page
 ```
 
-GitHub Actions runs it daily at 06:00 India time (`.github/workflows/crawl.yml`) and commits `data/`.
+GitHub Actions runs it weekly, Mondays at 06:00 India time, (`.github/workflows/crawl.yml`) and commits `data/`.
 
 ## Sources
 
@@ -46,6 +46,17 @@ GitHub Actions runs it daily at 06:00 India time (`.github/workflows/crawl.yml`)
 Add organiser URLs to `seeds.json`. For a new registration platform, add a pattern to `PLATFORM_ROUTES`
 in `crawler/adapters/platforms.py`; pages with schema.org Event data work with no other code.
 
+## Race details
+
+Elevation gain, cut-off times, ITRA points, UTMB Index category, qualifiers (Comrades, Boston, Western States,
+UTMB World Series) and course certification (AIMS, AFI), read from text the race publishes: platform
+descriptions and rules, the race's own site, and up to 3 same-site pages linked as race info, rules, course,
+categories or FAQ. Nothing is inferred: a field appears only when a page states it, and phrases like
+"not a qualifier" or "1,200 m above sea level" are ignored. Record fields (left out when unknown):
+`elevationGainM`, `cutoffs` (`[{"km", "hours"}]`, `km` null when the page doesn't tie it to a distance),
+`itraPoints`, `utmbIndex` (`20K|50K|100K|100M|yes`), `qualifiers`, `courseCert`, `detailsFrom`.
+`data/details.json` caches what was found; each race is read again every 28 days. `--no-details` turns this off.
+
 ## Race thumbnails
 
 Each run reads the event page's `og:image` (or `twitter:image`), crops it to 480x300 WebP (quality 68)
@@ -53,3 +64,22 @@ and saves it as `data/thumbs/<id>.webp`; the record gets `thumb` and `thumbCredi
 Images under 300x160, and images shared by several races (usually a logo), are skipped.
 `data/thumbs/index.json` caches what was found, so later runs only fetch new races. Needs Pillow
 (the workflow installs it); `--no-thumbs` turns this off.
+
+## Site and deadline alerts
+
+The public site is built from this repository on Vercel (free tier). `scripts/build_site.py` merges
+`data/events.json` with `data/manual.json` (hand-added races and the Zen Mountain browser scrape), bakes them
+into `site/template.html` and writes `public/index.html`, `public/races.json` and `public/thumbs/`.
+Every push, including the Monday crawl commit, redeploys the site.
+
+Alerts run on Supabase (free tier, project `mynextrun`), code in `supabase/`:
+
+- `follow` (POST): a runner follows a race, or the current filters. New addresses get one confirmation email first.
+- `manage` (GET): confirm, unfollow and unsubscribe links from emails, plus one-click unsubscribe.
+- `send-alerts`: called daily at 08:00 India time by `pg_cron`. Followed race: an email a week before its
+  published closing date and the day before. Followed filters: races that newly match, and matching races
+  closing within a week. `sent_alerts` makes sure each alert goes out once.
+
+Mail goes through a Gmail app password (`GMAIL_USER`, `GMAIL_APP_PASSWORD` function secrets; 500 a day) until
+the site has its own domain; set `RESEND_API_KEY` and `MAIL_FROM` then and Resend is used instead.
+`SITE_URL` sets the site address used in links and for `races.json`.

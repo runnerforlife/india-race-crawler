@@ -4,6 +4,7 @@ from __future__ import annotations
 import re
 from datetime import date
 
+from .. import details
 from ..common import (STATES, Event, Fetcher, distances, find_state, is_running, jsonld_events, next_data,
                       strip_html, title_case, to_ist_date)
 
@@ -54,6 +55,8 @@ def zenmountain_event(f: Fetcher, slug_: str, today: str) -> Event:
         ev.regClose = max(p["saleEnd"] for p in per if p["saleEnd"]) if any(p["saleEnd"] for p in per) else None
     if tickets and all(t.get("availableQty") == 0 for t in tickets):
         ev.regStatus = "sold_out"
+    text = " | ".join([d["title"], strip_html(d.get("description")), strip_html(d.get("rules"))] + [t["name"] for t in tickets])
+    details.apply(ev, details.extract(text), page)
     return ev.finish(today)
 
 
@@ -141,6 +144,7 @@ def from_jsonld(html: str, page_url: str, source: str, today: str, require_runni
             ev.regStatus = "sold_out"
         if str(e.get("eventStatus", "")).endswith(("Cancelled", "Postponed")):
             continue
+        details.apply(ev, details.extract(f"{name} | {offer_names} | {desc}"), page_url)
         out.append(ev.finish(today))
     return out
 
@@ -217,6 +221,7 @@ def konfhub_page(f: Fetcher, url: str, today: str) -> list[Event]:
                regUrl=url, organiser=found.get("organiser_name") or found.get("organizer_name"),
                city=title_case(found.get("city")), state=found.get("state") or find_state(place),
                distancesKm=distances(f"{name} {desc}"))
+    details.apply(ev, details.extract(details.page_text(html)), url)
     return [ev.finish(today)]
 
 
