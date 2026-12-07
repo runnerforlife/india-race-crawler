@@ -13,7 +13,7 @@ python -m crawler.run --only zenmountain       # one source
 python scripts/update_page.py ../prototype/index.html   # merge results into the calendar page
 ```
 
-GitHub Actions runs it daily at 06:00 India time (`.github/workflows/crawl.yml`) and commits `data/`.
+GitHub Actions runs it weekly, Mondays at 06:00 India time, (`.github/workflows/crawl.yml`) and commits `data/`.
 
 ## Sources
 
@@ -45,6 +45,17 @@ GitHub Actions runs it daily at 06:00 India time (`.github/workflows/crawl.yml`)
 
 Add organiser URLs to `seeds.json`. For a new registration platform, add a pattern to `PLATFORM_ROUTES`
 in `crawler/adapters/platforms.py`; pages with schema.org Event data work with no other code.
+
+## Race details
+
+Elevation gain, cut-off times, ITRA points, UTMB Index category, qualifiers (Comrades, Boston, Western States,
+UTMB World Series) and course certification (AIMS, AFI), read from text the race publishes: platform
+descriptions and rules, the race's own site, and up to 3 same-site pages linked as race info, rules, course,
+categories or FAQ. Nothing is inferred: a field appears only when a page states it, and phrases like
+"not a qualifier" or "1,200 m above sea level" are ignored. Record fields (left out when unknown):
+`elevationGainM`, `cutoffs` (`[{"km", "hours"}]`, `km` null when the page doesn't tie it to a distance),
+`itraPoints`, `utmbIndex` (`20K|50K|100K|100M|yes`), `qualifiers`, `courseCert`, `detailsFrom`.
+`data/details.json` caches what was found; each race is read again every 28 days. `--no-details` turns this off.
 
 ## Race thumbnails
 

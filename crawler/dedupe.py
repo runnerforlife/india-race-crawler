@@ -4,6 +4,7 @@ from __future__ import annotations
 import re
 from datetime import date
 
+from . import details
 from .common import Event
 
 STOP = {"the", "of", "and", "a", "run", "race", "marathon", "ultra", "trail", "edition", "season", "india", "by", "2026", "2027", "2028"}
@@ -65,6 +66,8 @@ def merge(group: list[Event]) -> Event:
             best.regClose, best.regCloseConfirmed, best.regCloseBasis = other.regClose, True, other.regCloseBasis
             best.perDistanceClose = other.perDistanceClose or best.perDistanceClose
             best.regStatus = other.regStatus
+        details.apply(best, {k: getattr(other, k) for k in details.DETAIL_FIELDS if getattr(other, k) not in (None, [], "")},
+                      other.detailsFrom)
         if len(other.distancesKm) > len(best.distancesKm):
             best.distancesKm = other.distancesKm
         # an organiser's own site is the best main link

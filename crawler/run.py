@@ -19,6 +19,7 @@ from pathlib import Path
 
 from .adapters import discovery, platforms
 from .common import Fetcher
+from .details import add_details
 from .dedupe import dedupe
 from .thumbs import add_thumbs
 
@@ -32,6 +33,7 @@ def main(argv=None):
     ap.add_argument("--district-limit", type=int, default=400)
     ap.add_argument("--out", default=str(ROOT / "data"))
     ap.add_argument("--no-thumbs", action="store_true", help="skip race thumbnails")
+    ap.add_argument("--no-details", action="store_true", help="skip reading race sites for elevation, cut-offs, ITRA/UTMB, qualifiers")
     args = ap.parse_args(argv)
 
     today = date.today().isoformat()
@@ -67,6 +69,7 @@ def main(argv=None):
     merged = dedupe(upcoming)
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
+    race_details = {} if args.no_details else add_details(merged, f, out, today, prune=not only)
     thumbs = {} if args.no_thumbs else add_thumbs(merged, f, out, prune=not only)
     (out / "events.json").write_text(json.dumps([e.as_dict() for e in merged], indent=1, ensure_ascii=False))
     (out / "candidates.json").write_text(json.dumps(candidates, indent=1, ensure_ascii=False))
@@ -77,7 +80,7 @@ def main(argv=None):
         "onMoreThanOneSource": sum(len(e.sources) > 1 for e in merged),
         "perSource": per_source, "secondsPerSource": timings,
         "skipped": f.skipped, "errors": f.errors[:200], "errorCount": len(f.errors),
-        "reviewCandidates": len(candidates), "thumbs": thumbs,
+        "reviewCandidates": len(candidates), "thumbs": thumbs, "details": race_details,
     }
     (out / "report.json").write_text(json.dumps(report, indent=1, ensure_ascii=False))
     print(json.dumps({k: v for k, v in report.items() if k not in ("errors", "skipped")}, indent=1))
