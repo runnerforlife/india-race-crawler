@@ -160,6 +160,24 @@ dialog.sheet{max-width:1000px;width:calc(100% - 32px);max-height:calc(100dvh - 3
 .how ul{margin:0;padding-left:18px;color:var(--mut)}
 .later{margin-top:14px;padding:14px 16px;border-radius:12px;background:var(--soft);font-size:15px}
 .nosc{padding:16px 0;color:var(--mut)}
+.wq{min-height:40px;padding:6px 2px;margin-left:10px;border:0;background:none;color:var(--mut);font:500 14px Barlow,sans-serif;cursor:pointer;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px;vertical-align:middle}
+.wq:hover{color:var(--ink)}
+.bands{display:grid;gap:0;margin:8px 0 4px;padding:0;list-style:none;font-size:15px}
+.bands li{display:grid;grid-template-columns:72px minmax(0,1fr);gap:4px 14px;padding:9px 0;border-bottom:1px solid var(--line)}
+.bands b{font:800 19px/1.2 "Barlow Condensed",sans-serif}
+.bands span{color:var(--mut)}
+.bands strong{color:var(--ink);font-weight:600}
+dialog.info{max-width:520px}
+dialog.info .ib{padding:24px;display:flex;flex-direction:column;gap:10px}
+dialog.info h3{font-size:28px;font-weight:800}
+.faq .wrap{max-width:860px}
+.faq h2{font-size:clamp(30px,4vw,44px);font-weight:800;margin-bottom:8px}
+.faq>.wrap>p{color:var(--mut);margin:0 0 16px;max-width:64ch}
+.faq details{border-top:1px solid var(--line);padding:4px 0}
+.faq details:last-of-type{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;min-height:52px;display:flex;align-items:center;font-weight:600;font-size:17px}
+.faq details p,.faq details ul{margin:0 0 14px;color:var(--mut);max-width:70ch}
+.faq details li{margin:4px 0}
 dialog{border:1px solid var(--line);border-radius:16px;padding:0;max-width:440px;width:calc(100% - 32px);background:var(--card);color:var(--ink)}
 dialog::backdrop{background:rgba(13,13,15,.55)}
 dialog form{display:flex;flex-direction:column;gap:12px;border:0;border-radius:0;padding:24px;background:none}
@@ -245,12 +263,24 @@ footer{padding:24px max(5vw,16px) 40px;font-size:14px;color:var(--mut)}
 
 <main class="band">
   <div class="wrap">
-    <p class="note">Preview with real races from public listings, last crawled 6 Dec 2026. Only races you can still enter are listed: races that have started or whose entries have closed drop off automatically. Where an organiser hasn't published a closing date we estimate one. Elevation, cut-offs, ITRA points and qualifiers appear only where the race's own pages state them. Always confirm on the race's website.</p>
+    <p class="note">Preview with real races from public listings, last crawled 6 Dec 2026. Only races you can still enter are listed: races that have started or whose entries have closed drop off automatically. Where an organiser hasn't published a closing date we estimate one. Elevation, cut-offs, ITRA points and qualifiers appear only where the race's own pages state them. Race scores come from public signals checked by our weekly crawl; races show "No score yet" until there is enough evidence (<a href="#faq">what the score means</a>). Always confirm on the race's website.</p>
     <div id="cal"></div>
     <div id="list"></div>
   </div>
 </main>
 
+<section class="faq band" id="faq">
+  <div class="wrap">
+    <h2>About the race score</h2>
+    <p>The race score is our reading of a race's public record, out of 100. It is not a rating by runners, and no organiser pays for it or supplies it.</p>
+    <details open><summary>What does a score like 78 mean?</summary><ul class="bands"><li><b>80–100</b><span><strong>Well established.</strong> Many editions, held on schedule, steady or growing fields, good runner reports, proper timing and medical cover.</span></li><li><b>60–79</b><span><strong>Solid.</strong> A good record with one or two gaps, such as a young race, a dip in finishers or some complaints.</span></li><li><b>40–59</b><span><strong>Mixed.</strong> Weak spots stand out: a recent date change, shrinking fields, mixed reports or missing basics.</span></li><li><b>0–39</b><span><strong>Weak.</strong> Clear warning signs in the public record. Read the details before you enter.</span></li></ul><p>The score says how good the evidence about a race looks, not how hard, fast or scenic the course is. A tough mountain ultra and a flat city 10K can both score 90.</p></details>
+    <details><summary>What goes into it?</summary><ul><li><strong>Track record, up to 30:</strong> how many editions the race has run, and whether last year's edition happened on its announced date.</li><li><strong>Finishers, up to 25:</strong> finisher numbers from public results pages, and whether they are growing.</li><li><strong>What runners said, up to 25:</strong> public posts and comments from the last 12 months that name the race, counted as positive, mixed or negative and grouped by theme, with links to the originals.</li><li><strong>Credentials, up to 20:</strong> a certified course (AIMS or AFI) or ITRA or UTMB listing, chip timing, and medical cover stated by the race.</li></ul></details>
+    <details><summary>How recent is it?</summary><p>We check every week. Only evidence from the last two editions counts, and runner reports from the last 12 months. Every item in a race's detail shows its date and links to where it came from.</p></details>
+    <details><summary>Why do some races have no score?</summary><p>A race needs evidence in at least two of the four groups. New races and races with little published about them show "No score yet" until there is enough. Missing evidence never lowers a score: that group is left out and the rest are scaled to 100.</p></details>
+    <details><summary>Is it a runner rating?</summary><p>No. Once 10 finishers of an edition rate the race on mynextrun, their rating replaces this score. Star ratings from other sites are never copied.</p></details>
+    <details><summary>Something looks wrong</summary><p>Use the form below to send a correction with a link to the source. We check it against the race's own pages.</p></details>
+  </div>
+</section>
 <section class="sub band" id="submit">
   <div class="wrap subgrid">
     <div>
@@ -284,6 +314,7 @@ footer{padding:24px max(5vw,16px) 40px;font-size:14px;color:var(--mut)}
 </section>
 
 <dialog id="race" class="sheet" aria-labelledby="raceT"><button class="nav shx" type="button" id="raceX" aria-label="Close">×</button><div id="raceB"></div></dialog>
+<dialog id="info" class="info" aria-labelledby="infoT"><div class="ib"><h3 id="infoT">What the race score means</h3><p style="margin:0;color:var(--mut)">A score out of 100 from a race's public record: past editions, finisher numbers, what runners posted in the last 12 months, and credentials. It is not a runner rating.</p><ul class="bands"><li><b>80–100</b><span><strong>Well established.</strong> Many editions, held on schedule, steady or growing fields, good runner reports, proper timing and medical cover.</span></li><li><b>60–79</b><span><strong>Solid.</strong> A good record with one or two gaps, such as a young race, a dip in finishers or some complaints.</span></li><li><b>40–59</b><span><strong>Mixed.</strong> Weak spots stand out: a recent date change, shrinking fields, mixed reports or missing basics.</span></li><li><b>0–39</b><span><strong>Weak.</strong> Clear warning signs in the public record. Read the details before you enter.</span></li></ul><div class="row" style="display:flex;gap:10px;flex-wrap:wrap"><a class="go alt" href="#faq" id="infoFaq">Read the FAQ</a><button class="btn alt" type="button" id="infoX">Close</button></div></div></dialog>
 <dialog id="dlg" aria-labelledby="dlgT">
   <form method="dialog" id="dlgF" novalidate>
     <h3 id="dlgT">Get reminders</h3>
@@ -425,10 +456,11 @@ const scoreSub=e=>{const g=(e.score||{}).groups||{},p=[];
   const f=(g.finishers||{}).years||[];if(f.length){const l=f[f.length-1];p.push(Number(l.n).toLocaleString('en-IN')+' finishers in '+l.y)}
   else if(g.reports)p.push(g.reports.n+' runner report'+(g.reports.n>1?'s':''));
   return p.slice(0,2).join(' · ')};
-const chip=e=>{const s=e.score;if(!s)return'';
+const band=v=>v>=80?'Well established':v>=60?'Solid':v>=40?'Mixed':'Weak';
+const chip=e=>{const s=e.score;if(!s)return`<button class="sc none" type="button" data-race="${esc(e.id)}"><span class="n">–</span><span class="l">No score yet<small>Checking public signals</small></span></button>`;
   if(s.v==null)return`<button class="sc none" type="button" data-race="${esc(e.id)}"><span class="n">–</span><span class="l">No score yet<small>${esc(scoreSub(e)||'Not enough public signals yet')}</small></span></button>`;
   const segs=SG.map(([k])=>{const g=s.groups[k];return g&&g.f!=null?`<i style="--h:${Math.round(g.f*100)}%"></i>`:'<i class="na"></i>'}).join('');
-  return`<button class="sc" type="button" data-race="${esc(e.id)}" aria-label="Race score ${esc(s.v)} out of 100, from public signals. Open race detail"><span class="n">${esc(s.v)}</span><span class="l">Race score<small>Public signals${scoreSub(e)?' · '+esc(scoreSub(e)):''}</small></span><span class="segs" aria-hidden="true">${segs}</span></button>`};
+  return`<button class="sc" type="button" data-race="${esc(e.id)}" aria-label="Race score ${esc(s.v)} out of 100, from public signals. Open race detail"><span class="n">${esc(s.v)}</span><span class="l">Race score · ${esc(band(s.v))}<small>Public signals${scoreSub(e)?' · '+esc(scoreSub(e)):''}</small></span><span class="segs" aria-hidden="true">${segs}</span></button>`};
 const srcA=(u,t)=>u&&safeUrl(u)!=='#'?`<a href="${esc(safeUrl(u))}" target="_blank" rel="noopener">${esc(t)} ↗</a>`:'';
 const host=u=>{try{return new URL(u).hostname.replace(/^www\./,'')}catch(x){return'source'}};
 const groupHtml=(k,label,w,g,e)=>{
@@ -453,7 +485,7 @@ const groupHtml=(k,label,w,g,e)=>{
 const scoreHtml=e=>{const s=e.score;
   if(!s)return`<div class="nosc"><h4 style="margin:0 0 6px;font:800 24px/1.1 'Barlow Condensed',sans-serif;color:var(--ink)">No race score yet</h4>We haven't found enough public signals for this race yet: past editions, results, runner reports or credentials. The weekly crawl keeps looking.</div>`;
   const used=SG.filter(([k])=>s.groups[k]&&s.groups[k].f!=null).length;
-  return`<div class="big"><div class="n">${s.v!=null?esc(s.v)+'<small>/100</small>':'–'}</div><div><h4>${s.v!=null?'Race score':'No score yet'}</h4><p>From public signals, not runner ratings. ${s.v!=null?`Based on ${used} of 4 signal groups. `:'A race needs evidence in two signal groups to get a score. '}Checked ${esc(fmtD(s.checked))}.</p></div></div>
+  return`<div class="big"><div class="n">${s.v!=null?esc(s.v)+'<small>/100</small>':'–'}</div><div><h4>${s.v!=null?'Race score · '+esc(band(s.v)):'No score yet'}<button class="wq" type="button" data-info>What's this?</button></h4><p>From public signals, not runner ratings. ${s.v!=null?`Based on ${used} of 4 signal groups. `:'A race needs evidence in two signal groups to get a score. '}Checked ${esc(fmtD(s.checked))}.</p></div></div>
 ${SG.filter(([k])=>s.groups[k]).map(([k,l,w])=>groupHtml(k,l,w,s.groups[k],e)).join('')}
 <details class="how"><summary>How the score is worked out</summary><ul><li>Track record up to 30, finishers up to 25, runner reports up to 25, credentials up to 20.</li><li>Only evidence from the last two editions counts, and runner reports from the last 12 months. Every item links to where it came from.</li><li>A signal group with no evidence is left out and the rest are scaled to 100. A race needs at least two groups to get a score.</li><li>Runner reports are counted and summarised in our own words. Star ratings from other sites are never copied.</li><li>No organiser pays for or supplies any of this. It all comes from our weekly crawl of public pages.</li></ul></details>
 <div class="later"><b>Runners will take over.</b> Once 10 finishers of an edition rate the race, their rating replaces this score.</div>`};
@@ -470,6 +502,12 @@ race.addEventListener('close',()=>{if(location.hash.startsWith('#race-'))history
 $('#raceX').addEventListener('click',closeRace);
 race.addEventListener('click',ev=>{if(ev.target===race)closeRace()});
 $('#list').addEventListener('click',ev=>{const b=ev.target.closest('[data-race]');if(b)openRace(b.dataset.race)});
+const info=$('#info');
+const openInfo=()=>{if(info.showModal)info.showModal();else info.setAttribute('open','')};
+document.addEventListener('click',ev=>{if(ev.target.closest('[data-info]')){ev.stopPropagation();openInfo()}},true);
+$('#infoX').addEventListener('click',()=>info.close());
+info.addEventListener('click',ev=>{if(ev.target===info)info.close()});
+$('#infoFaq').addEventListener('click',()=>{info.close();closeRace()});
 const fromHash=()=>{const m=location.hash.match(/^#race-([\w-]+)$/);if(m)openRace(m[1])};
 window.addEventListener('hashchange',fromHash);
 const BELL='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a4.5 4.5 0 0 0-4.5 4.5v3L2 11.5h12L12.5 9V6A4.5 4.5 0 0 0 8 1.5zM6.3 13a1.8 1.8 0 0 0 3.4 0" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linejoin="round"/></svg>';
@@ -482,7 +520,7 @@ ${thumb(e)}
 ${e.organiser?`<div class="org">by ${esc(e.organiser)}</div>`:''}
 <div class="tags" aria-label="Distances">${e.distancesKm.map(d=>`<span class="tg">${esc(km(d))}</span>`).join('')}</div>
 ${spec(e)}
-${chip(e)}
+${chip(e)}${1?'<button class="wq" type="button" data-info>What\'s this?</button>':''}
 ${e.priceFromInr?`<div class="price">Entry from ₹${esc(Math.round(Number(e.priceFromInr)).toLocaleString('en-IN'))}</div>`:''}</div>
 <div class="side">${regHtml(e)}<div class="links"><a class="go" href="${esc(safeUrl(e.url))}" target="_blank" rel="noopener">Race website ↗</a>${e.regUrl&&e.regUrl!==e.url?`<a class="go alt" href="${esc(safeUrl(e.regUrl))}" target="_blank" rel="noopener">Register ↗</a>`:''}</div><button class="dl" type="button" data-race="${esc(e.id)}">Race detail</button><button class="fol" type="button" data-id="${esc(e.id)}">${BELL}Remind me before entries close</button></div></article>`;
 

@@ -16,6 +16,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 from crawler.dedupe import dedupe  # noqa: E402
+from crawler import score  # noqa: E402
 from scripts.update_page import to_event  # noqa: E402
 
 
@@ -30,6 +31,9 @@ def main(out: str = "public"):
     crawled = json.loads((ROOT / "data" / "events.json").read_text())
     events = [to_event(d, "manual") for d in manual] + [to_event(d, "crawler") for d in crawled]
     merged = dedupe([e.finish(today) for e in events if e.start >= today])
+    for e in merged:  # before the first crawl with scores: what the race name and details already show
+        if not e.score:
+            e.score = score.score(e, {"pages": {**score.read_pages("", e.name, e.url, today), "from": e.url}}, {}, today)
     records = [e.as_dict() for e in merged]
 
     thumbs = ROOT / "data" / "thumbs"
