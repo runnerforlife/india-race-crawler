@@ -339,6 +339,7 @@ class Event:
     qualifiers: list = field(default_factory=list)
     courseCert: str | None = None
     detailsFrom: str | None = None
+    score: dict | None = None           # race score from public signals, see crawler.score
 
     def finish(self, today: str) -> "Event":
         self.name = re.sub(r"\s*[-|–]?\s*\b20\d\d\b\s*$", "", " ".join(self.name.split())).strip() or self.name
@@ -360,7 +361,7 @@ class Event:
 
     def as_dict(self) -> dict:
         d = self.__dict__.copy()
-        for k in ("elevationGainM", "cutoffs", "itraPoints", "utmbIndex", "qualifiers", "courseCert", "detailsFrom"):
+        for k in ("elevationGainM", "cutoffs", "itraPoints", "utmbIndex", "qualifiers", "courseCert", "detailsFrom", "score"):
             if d.get(k) in (None, []):
                 d.pop(k)  # keep records small: details only when a page states them
         return d
