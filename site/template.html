@@ -69,6 +69,7 @@ h1{font-size:clamp(36px,5vw,56px);font-weight:800;text-wrap:balance;max-width:15
 .dt span{font-size:15px;font-weight:600;color:var(--mut)}
 .ter{display:inline-flex;align-items:center;gap:6px;font:600 13px/1 Barlow,sans-serif;color:var(--mut);margin-bottom:6px}
 .ter svg{width:14px;height:14px}
+.ter .climb{display:inline-flex;align-items:center;gap:5px;margin-left:8px;padding-left:10px;border-left:1px solid var(--line);color:var(--ink);font-weight:600}
 .ev h3{font-size:24px;font-weight:800}
 .loc{display:flex;align-items:center;gap:5px;font-size:16px;font-weight:500;margin-top:4px}
 .loc svg{width:14px;height:14px;flex:none;color:var(--mut)}
@@ -263,7 +264,7 @@ footer{padding:24px max(5vw,16px) 40px;font-size:14px;color:var(--mut)}
 
 <main class="band">
   <div class="wrap">
-    <p class="note">Preview with real races from public listings, last crawled 6 Dec 2026. Only races you can still enter are listed: races that have started or whose entries have closed drop off automatically. Where an organiser hasn't published a closing date we estimate one. Elevation, cut-offs, ITRA points and qualifiers appear only where the race's own pages state them. Race scores come from public signals checked by our weekly crawl; races show "No score yet" until there is enough evidence (<a href="#faq">what the score means</a>). Always confirm on the race's website.</p>
+    <p class="note">Preview with real races from public listings, last crawled 6 Dec 2026. Only races you can still enter are listed: races that have started or whose entries have closed drop off automatically. Where an organiser hasn't published a closing date we estimate one. Elevation, cut-offs, ITRA points and qualifiers appear only where the race's own pages state them. Race scores come from public signals checked by our weekly crawl and appear once a race has enough evidence (<a href="#faq">what the score means</a>). Always confirm on the race's website.</p>
     <div id="cal"></div>
     <div id="list"></div>
   </div>
@@ -436,8 +437,8 @@ const ICON={trail:'<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M1 12L5.
 const hrs=h=>{const H=Math.floor(h),M=Math.round((h-H)*60);return H+'h'+(M?String(M).padStart(2,'0'):'')};
 const QUAL={comrades:'Comrades qualifier',boston:'Boston qualifier',western_states:'Western States qualifier',utmb:'UTMB World Series'};
 const SI={up:'<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M1 12l4-6 3 3 5-7" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linejoin="round"/></svg>',clock:'<svg viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.6" stroke="currentColor" stroke-width="1.4" fill="none"/><path d="M7 4v3.3l2.2 1.4" stroke="currentColor" stroke-width="1.4" fill="none"/></svg>'};
-const spec=e=>{const p=[];
-  if(e.elevationGainM>0)p.push(`<span>${SI.up}<b>${esc(Math.round(e.elevationGainM).toLocaleString('en-IN'))} m</b> climb</span>`);
+const spec=(e,all)=>{const p=[];
+  if(e.elevationGainM>0&&(all||e.terrain!=='trail'))p.push(`<span>${SI.up}<b>${esc(Math.round(e.elevationGainM).toLocaleString('en-IN'))} m</b> climb</span>`);
   const cs=(e.cutoffs||[]).filter(c=>c&&c.hours>0);
   if(cs.length)p.push(`<span>${SI.clock}Cut-off ${cs.slice(0,4).map(c=>`${c.km?esc(km(c.km))+' ':''}<b>${esc(hrs(c.hours))}</b>`).join(', ')}</span>`);
   if(e.itraPoints>0)p.push(`<span><b>${esc(e.itraPoints)}</b> ITRA point${e.itraPoints>1?'s':''}</span>`);
@@ -457,8 +458,7 @@ const scoreSub=e=>{const g=(e.score||{}).groups||{},p=[];
   else if(g.reports)p.push(g.reports.n+' runner report'+(g.reports.n>1?'s':''));
   return p.slice(0,2).join(' · ')};
 const band=v=>v>=80?'Well established':v>=60?'Solid':v>=40?'Mixed':'Weak';
-const chip=e=>{const s=e.score;if(!s)return`<button class="sc none" type="button" data-race="${esc(e.id)}"><span class="n">–</span><span class="l">No score yet<small>Checking public signals</small></span></button>`;
-  if(s.v==null)return`<button class="sc none" type="button" data-race="${esc(e.id)}"><span class="n">–</span><span class="l">No score yet<small>${esc(scoreSub(e)||'Not enough public signals yet')}</small></span></button>`;
+const chip=e=>{const s=e.score;if(!s||s.v==null)return'';
   const segs=SG.map(([k])=>{const g=s.groups[k];return g&&g.f!=null?`<i style="--h:${Math.round(g.f*100)}%"></i>`:'<i class="na"></i>'}).join('');
   return`<button class="sc" type="button" data-race="${esc(e.id)}" aria-label="Race score ${esc(s.v)} out of 100, from public signals. Open race detail"><span class="n">${esc(s.v)}</span><span class="l">Race score · ${esc(band(s.v))}<small>Public signals${scoreSub(e)?' · '+esc(scoreSub(e)):''}</small></span><span class="segs" aria-hidden="true">${segs}</span></button>`};
 const srcA=(u,t)=>u&&safeUrl(u)!=='#'?`<a href="${esc(safeUrl(u))}" target="_blank" rel="noopener">${esc(t)} ↗</a>`:'';
@@ -491,7 +491,7 @@ ${SG.filter(([k])=>s.groups[k]).map(([k,l,w])=>groupHtml(k,l,w,s.groups[k],e)).j
 <div class="later"><b>Runners will take over.</b> Once 10 finishers of an edition rate the race, their rating replaces this score.</div>`};
 const detailHtml=e=>`<div class="shin"><div class="facts">${thumb(e)}<h3 id="raceT">${esc(e.name)}</h3>
 <dl class="kv"><dt>Date</dt><dd>${esc(fmtD(e.start))}${e.en>e.s?' to '+esc(fmtD(e.end)):''}</dd><dt>Place</dt><dd>${esc([e.city,e.state].filter(Boolean).join(', ')||'To be announced')}</dd>${e.organiser?`<dt>Organiser</dt><dd>${esc(e.organiser)}</dd>`:''}<dt>Terrain</dt><dd>${e.terrain==='trail'?'Trail':'Road'}</dd><dt>Distances</dt><dd>${esc(e.distancesKm.map(km).join(', ')||'Not published')}</dd><dt>Entries</dt><dd>${e.est?'Open, closing date not published':'Open until '+esc(fmtD(e.regClose))}</dd>${e.priceFromInr?`<dt>Entry from</dt><dd>₹${esc(Math.round(Number(e.priceFromInr)).toLocaleString('en-IN'))}</dd>`:''}</dl>
-${spec(e)}<div class="links" style="margin-top:16px"><a class="go" href="${esc(safeUrl(e.url))}" target="_blank" rel="noopener">Race website ↗</a>${e.regUrl&&e.regUrl!==e.url?`<a class="go alt" href="${esc(safeUrl(e.regUrl))}" target="_blank" rel="noopener">Register ↗</a>`:''}</div></div>
+${spec(e,true)}<div class="links" style="margin-top:16px"><a class="go" href="${esc(safeUrl(e.url))}" target="_blank" rel="noopener">Race website ↗</a>${e.regUrl&&e.regUrl!==e.url?`<a class="go alt" href="${esc(safeUrl(e.regUrl))}" target="_blank" rel="noopener">Register ↗</a>`:''}</div></div>
 <div>${scoreHtml(e)}</div></div>`;
 const race=$('#race');
 const openRace=id=>{const e=events.find(x=>x.id===id);if(!e)return;$('#raceB').innerHTML=detailHtml(e);
@@ -515,12 +515,12 @@ const PIN='<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1a4.5 4.5 0 0
 const card=e=>`<article class="ev ${e.terrain}">
 ${thumb(e)}
 <div class="dt"><b>${e.s.getDate()}</b><span>${esc(dateTxt(e))}</span></div>
-<div><div class="ter">${ICON[e.terrain]}${e.terrain==='trail'?'Trail race':'Road race'}</div><h3>${esc(e.name)}</h3>
+<div><div class="ter">${ICON[e.terrain]}${e.terrain==='trail'?'Trail race':'Road race'}${e.terrain==='trail'&&e.elevationGainM>0?`<span class="climb">${SI.up}${esc(Math.round(e.elevationGainM).toLocaleString('en-IN'))} m climb</span>`:''}</div><h3>${esc(e.name)}</h3>
 <div class="loc">${PIN}${esc([e.city,e.state].filter(Boolean).join(', ')||'Location to be announced')}</div>
 ${e.organiser?`<div class="org">by ${esc(e.organiser)}</div>`:''}
 <div class="tags" aria-label="Distances">${e.distancesKm.map(d=>`<span class="tg">${esc(km(d))}</span>`).join('')}</div>
 ${spec(e)}
-${chip(e)}${1?'<button class="wq" type="button" data-info>What\'s this?</button>':''}
+${chip(e)}${e.score&&e.score.v!=null?'<button class="wq" type="button" data-info>What\'s this?</button>':''}
 ${e.priceFromInr?`<div class="price">Entry from ₹${esc(Math.round(Number(e.priceFromInr)).toLocaleString('en-IN'))}</div>`:''}</div>
 <div class="side">${regHtml(e)}<div class="links"><a class="go" href="${esc(safeUrl(e.url))}" target="_blank" rel="noopener">Race website ↗</a>${e.regUrl&&e.regUrl!==e.url?`<a class="go alt" href="${esc(safeUrl(e.regUrl))}" target="_blank" rel="noopener">Register ↗</a>`:''}</div><button class="dl" type="button" data-race="${esc(e.id)}">Race detail</button><button class="fol" type="button" data-id="${esc(e.id)}">${BELL}Remind me before entries close</button></div></article>`;
 

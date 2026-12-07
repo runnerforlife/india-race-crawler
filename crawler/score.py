@@ -51,6 +51,7 @@ TIMERS = {
     "ChronoTrack": r"chronotrack",
     "Race Result": r"race\s*result\b",
     "Index Timing": r"index\s+timing",
+    "MyRace": r"myrace\s*(?:india|timing)|myraceindia",
 }
 CHIP = re.compile(r"chip[\s-]*tim(?:ed|ing)|timing\s+chip|rfid\s+(?:bib|tag|chip)|timed\s+by", re.I)
 MEDICAL = re.compile(r"ambulance|medical\s+(?:support|team|aid|cover|staff|station|tent|assistance)|doctors?\s+(?:on|at)|paramedic|first[\s-]aid\s+(?:station|team|post)|physio(?:therapy)?\s+(?:support|station|team)", re.I)
