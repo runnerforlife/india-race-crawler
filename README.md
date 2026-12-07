@@ -57,6 +57,34 @@ categories or FAQ. Nothing is inferred: a field appears only when a page states 
 `itraPoints`, `utmbIndex` (`20K|50K|100K|100M|yes`), `qualifiers`, `courseCert`, `detailsFrom`.
 `data/details.json` caches what was found; each race is read again every 28 days. `--no-details` turns this off.
 
+## Race score
+
+`crawler/score.py` gives each race an interim score out of 100 from public signals, shown on the card and in
+the race detail as "Race score, from public signals, not runner ratings". Once 10 finishers of an edition rate a
+race, their rating will replace it.
+
+| Group | Worth | From |
+| --- | --- | --- |
+| Track record | 30 | editions stated on the race's pages ("6th edition", "since 2019", "S5"); last year's edition date as announced vs as held, from our own weekly crawl history; results published |
+| Finishers | 25 | finisher counts per edition from public results pages, size and trend |
+| What runners said | 25 | Reddit posts and comments from the last 12 months that name the race, counted by tone and theme, linked, never quoted at length |
+| Credentials | 20 | AIMS/AFI course certificate or ITRA/UTMB listing, chip timing partner, medical cover stated |
+
+Evidence older than two editions is dropped. A group with no evidence is left out and the rest are scaled to 100;
+a race needs two groups to get a score. Star ratings from other sites are never read or copied.
+
+- Cache: `data/signals.json`, keyed by race name without year or season, so history carries over between editions.
+  Race pages are re-read every 28 days; Reddit every run.
+- Results: the Sportstimingsolutions results list is matched to races by name, giving the "results published"
+  link. Finisher counts load in the page by script, so for now they come from `data/finishers.json`:
+  `{"<race key>": {"2026": {"n": 731, "u": "<results page>"}}}` (race key = `crawler.score.key(name)`).
+- Reddit: uses Reddit's Data API with an app-only token (Reddit blocks plain crawling). Create a "script" app at
+  reddit.com/prefs/apps, then on the crawl machine save `~/.mynextrun/reddit.json`:
+  `{"client_id": "...", "client_secret": "...", "user_agent": "script:mynextrun-crawler:0.1 (by /u/<you>)"}`.
+  Without it the crawl skips Reddit and says so in `data/report.json` (`scores.redditConfigured`).
+- Strava clubs are not used: club posts need a login, and Strava's API terms forbid showing other athletes' data.
+- `--no-scores` turns the step off.
+
 ## Race thumbnails
 
 Each run reads the event page's `og:image` (or `twitter:image`), crops it to 480x300 WebP (quality 68)

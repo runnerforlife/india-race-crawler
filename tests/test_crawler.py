@@ -1,4 +1,5 @@
 """Offline tests: parsers and merging, using pages saved from the live sites on 6 Dec 2026."""
+import json
 import unittest
 from pathlib import Path
 
@@ -261,3 +262,64 @@ class Robots(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Score(unittest.TestCase):
+    def test_pages(self):
+        from crawler import score
+        p = score.read_pages("Welcome to the 6th edition, held since 2021. Chip timing by Sports Timing Solutions. "
+                             "Ambulance at start and finish; medical support at every aid station.", "Ridge Run S6", "u", TODAY)
+        self.assertEqual((p["editions"], p["firstYear"], p["timing"]), (6, 2021, "Sportstimingsolutions"))
+        self.assertIn("ambulance", p["medical"])
+        self.assertNotIn("medical", score.read_pages("There is no medical support on course.", "X", "u", TODAY))
+
+    def test_key_drops_year_and_season(self):
+        from crawler import score
+        self.assertEqual(score.key("Dosti Thane Half Marathon S5 2026"), score.key("Dosti Thane Half Marathon S6"))
+
+    def test_sts_listing(self):
+        import base64, json
+        from crawler import score
+        tok = base64.b64encode(json.dumps({"e_name": "Ridge Run 2026", "e_id": 9}).encode()).decode().rstrip("=")
+        html = f'<a href="https://sportstimingsolutions.in/results?q={tok}">Ridge Run 2026</a><a href="/about">x</a>'
+        self.assertEqual(score.sts_events(html)[0]["year"], 2026)
+
+    def test_score_needs_two_groups_and_scales(self):
+        from crawler import score
+        ev = Event(name="Ridge Run", start="2027-02-14", source="organiser:x", url="https://ridge.in/", itraPoints=2).finish(TODAY)
+        ent = {"pages": {"checked": TODAY, "from": "https://ridge.in/", "editions": 6, "timing": "MySamay", "medical": ["ambulance"]},
+               "editions": {"2026": {"announced": "2026-02-15", "last": "2026-02-15", "lastSeen": "2026-02-10"}}}
+        s = score.score(ev, ent, {"2025": {"n": 588}, "2026": {"n": 731, "u": "r"}}, TODAY)
+        self.assertEqual(set(s["groups"]), {"record", "finishers", "credentials"})
+        self.assertTrue(60 <= s["v"] <= 100, s["v"])
+        self.assertEqual(s["groups"]["credentials"]["f"], 1.0)
+        only = score.score(Event(name="New Run", start="2027-02-14", source="d", url="u").finish(TODAY),
+                           {"pages": {"checked": TODAY, "editions": 1}}, {}, TODAY)
+        self.assertIsNone(only["v"])
+
+    def test_reports_summarised_without_copying(self):
+        from crawler import score
+        items = [score._item(str(i), t, f"https://www.reddit.com/r/running/comments/{i}/x/", 1767225600 + i, "running", "Ridge Run report")
+                 for i, t in enumerate(["Great race, course marking was excellent.", "Loved it. Well marked trail.",
+                                        "Aid stations ran out of water after 30K. Disappointing.", "Scenic course, smooth organisation."])]
+        ev = Event(name="Ridge Run", start="2027-02-14", source="d", url="u", courseCert="AIMS").finish(TODAY)
+        s = score.score(ev, {"reddit": {"items": items}}, {}, TODAY)
+        r = s["groups"]["reports"]
+        self.assertEqual((r["n"], r["pos"], r["neg"]), (4, 3, 1))
+        self.assertIn("Course marking: praised", [t["t"] for t in r["themes"]])
+        self.assertNotIn("text", json.dumps(r))
+
+    def test_add_scores_caches_and_skips_reddit_without_keys(self):
+        import json as _j, tempfile
+        from crawler import score
+        f = FakeFetcher({"https://ridge.in/": "<p>The 4th edition. Timed by MySamay. Ambulance on course.</p>",
+                         score.STS_LIST: ""})
+        ev = Event(name="Ridge Run", start="2027-02-14", source="organiser:x", url="https://ridge.in/").finish(TODAY)
+        with tempfile.TemporaryDirectory() as d:
+            r = score.Reddit()
+            r.id = r.secret = None
+            st = score.add_scores([ev], f, Path(d), TODAY, reddit=r, log=lambda *_: None)
+            self.assertEqual((st["pagesRead"], st["scored"]), (1, 1))
+            self.assertEqual(ev.score["v"] is not None, True)
+            cache = _j.loads((Path(d) / "signals.json").read_text())
+            self.assertIn("ridge", "".join(cache))
