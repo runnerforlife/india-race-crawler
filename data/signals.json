@@ -1,0 +1,175 @@
+{
+ "aujaipurmarathon": {
+  "pages": {
+   "checked": "2026-12-07",
+   "credFrom": "https://www.au.bank.in/pdfs/press-release/2026/Press%20Release%20AU%20Jaipur%20Marathon%202026%20Over%201%20lakh%20runners%20take%20off%20with%20the%20flag-off%20by%20Chief%20Minister%20Bhajanlal%20Sharma.pdf",
+   "dated": "2026-02-01",
+   "editions": 18,
+   "from": "https://www.townscript.com/e/au-jaipur-marathon-2026-17th-edition-440010",
+   "medical": [
+    "medical teams",
+    "ambulances"
+   ]
+  }
+ },
+ "cognizantnewdelhimarathon": {
+  "pages": {
+   "checked": "2026-12-07",
+   "dated": "2026-02-20",
+   "editions": 12,
+   "from": "https://www.indiasportshub.com/articles/over-30000-runners-set-to-take-part-in-11th-cognizant-new-delhi-marathon-on-february-22"
+  },
+  "web": {
+   "checked": "2026-12-07",
+   "items": [
+    {
+     "d": "2026-02-22",
+     "id": "w-cndm-gof",
+     "src": "Geeks on Feet",
+     "themes": {
+      "Course and scenery": "mix",
+      "Organisation": "pos"
+     },
+     "title": "CNDM 2026 race report",
+     "tone": "pos",
+     "u": "https://geeksonfeetv3.pages.dev/race-reports/racereport-cognizant-newdelhi-marathon-26/"
+    },
+    {
+     "d": "2026-02-22",
+     "id": "w-cndm-satish",
+     "src": "Geeks on Feet",
+     "themes": {
+      "Course and scenery": "pos",
+      "Medical and safety": "mix",
+      "Organisation": "neg"
+     },
+     "title": "CNDM 2026 race report",
+     "tone": "mix",
+     "u": "https://geeksonfeetv3.pages.dev/race-reports/racereport-cognizant-newdelhi-marathon-26-satish/"
+    },
+    {
+     "d": "2026-02-22",
+     "id": "w-cndm-harish",
+     "src": "Geeks on Feet",
+     "themes": {
+      "Course and scenery": "mix"
+     },
+     "title": "CNDM 2026 race report",
+     "tone": "pos",
+     "u": "https://geeksonfeetv3.pages.dev/race-reports/racereport-cognizant-newdelhi-marathon-26-harish/"
+    },
+    {
+     "d": "2026-02-22",
+     "id": "w-cndm-kartik",
+     "src": "Geeks on Feet",
+     "themes": {
+      "Course and scenery": "pos"
+     },
+     "title": "CNDM 2026 race report",
+     "tone": "mix",
+     "u": "https://geeksonfeetv3.pages.dev/race-reports/racereport-cognizant-newdelhi-marathon-26-kartik/"
+    }
+   ]
+  }
+ },
+ "tatamumbaimarathon": {
+  "pages": {
+   "checked": "2026-12-07",
+   "dated": "2026-01-08",
+   "editions": 22,
+   "firstYear": 2004,
+   "from": "https://tatamumbaimarathon.procam.in/news-media/latest-news/over-69-000-runners-confirm-participation-for-the-tata-mumbai-marathon-2026",
+   "label": "World Athletics Gold Label road race"
+  },
+  "web": {
+   "checked": "2026-12-07",
+   "items": [
+    {
+     "d": "2026-01-18",
+     "id": "w-tmm-karthik",
+     "src": "Geeks on Feet",
+     "themes": {
+      "Aid stations": "neg",
+      "Course and scenery": "mix",
+      "Medical and safety": "neg",
+      "Organisation": "pos",
+      "Timing and results": "pos"
+     },
+     "title": "TMM 2026 race report",
+     "tone": "mix",
+     "u": "https://geeksonfeetv3.pages.dev/race-reports/tmm-26-racereport-karthik/"
+    },
+    {
+     "d": "2026-01-22",
+     "id": "w-tmm-healthtech",
+     "src": "Runner's blog",
+     "themes": {
+      "Course and scenery": "mix",
+      "Timing and results": "mix"
+     },
+     "title": "My Tata Mumbai Marathon 2026 journey",
+     "tone": "pos",
+     "u": "https://healthtech-fitness.blogspot.com/2026/01/how-preparation-patience-and-precision.html"
+    },
+    {
+     "d": "2026-01-19",
+     "id": "w-tmm-karina",
+     "src": "Runner's blog",
+     "themes": {
+      "Course and scenery": "pos"
+     },
+     "title": "My dream run at TMM 2026",
+     "tone": "pos",
+     "u": "https://karinarpandya.blogspot.com/2026/01/running-with-purpose-my-dream-run-at.html"
+    },
+    {
+     "d": "2026-01-30",
+     "id": "w-tmm-musings",
+     "src": "Outrigger",
+     "themes": {
+      "Aid stations": "mix",
+      "Course and scenery": "mix",
+      "Organisation": "pos"
+     },
+     "title": "TMM 2026: runners' musings",
+     "tone": "mix",
+     "u": "https://shyamgopan.com/2026/01/30/tmm-2026-musings/"
+    }
+   ]
+  }
+ },
+ "tatasteelworld25kkolkata": {
+  "pages": {
+   "checked": "2026-12-07",
+   "credFrom": "https://voiceofkolkata.com/meticulous-arrangements-for-23000-participants-as-they-gear-up-for-the-10th-edition-of-tata-steel-world-25k-kolkata/",
+   "dated": "2025-12-21",
+   "editions": 11,
+   "from": "https://www.tatasteel.com/newsroom/press-releases/india/2025/gulveer-seema-rewrite-records-while-joshua-lives-up-to-his-hype-in-the-10th-edition-of-tata-steel-world-25k-kolkata/",
+   "label": "World Athletics Gold Label road race",
+   "medical": [
+    "14 ambulances",
+    "8 medical stations on route",
+    "about 200 medical staff"
+   ]
+  },
+  "web": {
+   "checked": "2026-12-07",
+   "items": [
+    {
+     "d": "2025-12-26",
+     "id": "w-tsk-ananda",
+     "src": "Runner's blog",
+     "themes": {
+      "Aid stations": "pos",
+      "Course and scenery": "pos",
+      "Organisation": "pos",
+      "Transport and parking": "mix"
+     },
+     "title": "Tata Steel Kolkata Ananda Run 2025",
+     "tone": "pos",
+     "u": "https://shuvankar.com/tata-steel-kolkata-ananda-run-2025/"
+    }
+   ]
+  }
+ }
+}

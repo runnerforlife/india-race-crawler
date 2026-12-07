@@ -10,10 +10,10 @@
 /* VOICE premium sports brand: calm, confident, lots of air, nothing shouting but the one thing that matters
    IDEA a race-day start board: black board, white condensed type, one signal-orange light for what's urgent
    PICTURE the season strip (monochrome month cells with race ticks), then each race's poster or a quiet drawn scene
-   COLOUR ink #0d0d0f board, white page, greys for everything else, signal orange #ff5a1f only for closing soon and actions
+   COLOUR deep forest board #12221c, warm paper #f6f4ef, forest green for trail, slate indigo for road, signal orange #ff5a1f only for closing soon
    TYPE Barlow Condensed 800 for dates, titles, brand + Barlow for text
    LAYOUT black board with brand, headline, tally and months; sticky filter bar; month sections of quiet cards */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0d0f);--ink:light-dark(#0d0d0f,#f3f3f4);--mut:light-dark(#6b6c72,#9a9ba3);--line:light-dark(#e7e7ea,#25262b);--card:light-dark(#ffffff,#141418);--soft:light-dark(#f4f4f5,#1b1b20);--acc:#ff5a1f;--ok:light-dark(#0d0d0f,#f3f3f4)}
+:root{color-scheme:light dark;--bg:light-dark(#f6f4ef,#0f1513);--ink:light-dark(#1a1f1c,#ecefe9);--mut:light-dark(#6c6f68,#9aa29b);--line:light-dark(#e2ded4,#27322d);--card:light-dark(#fffdf8,#151d1a);--soft:light-dark(#eeebe3,#1b2521);--acc:#ff5a1f;--ok:light-dark(#1a1f1c,#ecefe9);--trail:light-dark(#2e6a4f,#7fbf9c);--road:light-dark(#3e5582,#9db0d8);--trailbg:light-dark(#e4efe8,#1b2f26);--roadbg:light-dark(#e6eaf3,#1d2536);--board:#12221c}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -22,28 +22,28 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-
 a{color:inherit}
 .band{padding:clamp(22px,4vw,48px) max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
-.top{background:#0d0d0f;color:#f3f3f4;border-bottom:1px solid #25262b}
+.top{background:var(--board);color:#eef0ea;border-bottom:1px solid #22382f}
 .brand{display:flex;align-items:center;gap:10px;font:800 24px/1 "Barlow Condensed",sans-serif;letter-spacing:-.01em;margin-bottom:28px}
 .brand svg{width:26px;height:26px}
 .head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 40px;align-items:end}
 h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;letter-spacing:-.01em;line-height:1.05;margin:0}
 h1{font-size:clamp(36px,5vw,56px);font-weight:800;text-wrap:balance;max-width:15ch}
-.lede{margin:12px 0 0;max-width:56ch;font-size:17px;color:#a9aab1}
+.lede{margin:12px 0 0;max-width:56ch;font-size:17px;color:#a9b6ae}
 .tally{display:flex;gap:32px;flex-wrap:wrap}
 .tally div{font:800 clamp(32px,4vw,44px)/1 "Barlow Condensed",sans-serif}
 .tally div.hot{color:var(--acc)}
-.tally small{display:block;font:500 14px/1.3 Barlow,sans-serif;color:#a9aab1;margin-top:6px}
+.tally small{display:block;font:500 14px/1.3 Barlow,sans-serif;color:#a9b6ae;margin-top:6px}
 .months{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;margin-top:32px}
-.mo{position:relative;padding:10px 8px 36px;border-radius:6px;border:1px solid #25262b;background:#151518;cursor:pointer;color:#f3f3f4;text-align:left;font:inherit;overflow:hidden}
-.mo:hover{border-color:#5a5b62}
+.mo{position:relative;padding:10px 8px 36px;border-radius:6px;border:1px solid #284238;background:#183028;cursor:pointer;color:#f3f3f4;text-align:left;font:inherit;overflow:hidden}
+.mo:hover{border-color:#5f8a76}
 .mo:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
-.mo .ml{font:600 14px/1 "Barlow Condensed",sans-serif;color:#a9aab1}
+.mo .ml{font:600 14px/1 "Barlow Condensed",sans-serif;color:#a9b6ae}
 .mo .mc{font:800 26px/1 "Barlow Condensed",sans-serif;margin-top:6px}
 .ticks{position:absolute;left:8px;right:8px;bottom:8px;height:20px}
-.tk{position:absolute;bottom:0;width:3px;border-radius:2px 2px 0 0;background:#f3f3f4}
-.tk.road{background:#6b6c72}
+.tk{position:absolute;bottom:0;width:3px;border-radius:2px 2px 0 0;background:#8fd0ad}
+.tk.road{background:#9db0d8}
 .tk.hot{background:var(--acc)}
-.key{display:flex;gap:20px;flex-wrap:wrap;margin-top:12px;font-size:14px;color:#a9aab1}
+.key{display:flex;gap:20px;flex-wrap:wrap;margin-top:12px;font-size:14px;color:#a9b6ae}
 .key i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
 .bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:12px max(5vw,16px)}
 .bar .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
@@ -69,6 +69,9 @@ h1{font-size:clamp(36px,5vw,56px);font-weight:800;text-wrap:balance;max-width:15
 .dt span{font-size:15px;font-weight:600;color:var(--mut)}
 .ter{display:inline-flex;align-items:center;gap:6px;font:600 13px/1 Barlow,sans-serif;color:var(--mut);margin-bottom:6px}
 .ter svg{width:14px;height:14px}
+.ev.trail .ter{color:var(--trail)}.ev.road .ter{color:var(--road)}
+.ev.trail .tg{background:var(--trailbg);border-color:transparent}.ev.road .tg{background:var(--roadbg);border-color:transparent}
+.ter .climb{display:inline-flex;align-items:center;gap:5px;margin-left:8px;padding-left:10px;border-left:1px solid var(--line);color:var(--ink);font-weight:600}
 .ev h3{font-size:24px;font-weight:800}
 .loc{display:flex;align-items:center;gap:5px;font-size:16px;font-weight:500;margin-top:4px}
 .loc svg{width:14px;height:14px;flex:none;color:var(--mut)}
@@ -104,6 +107,80 @@ fieldset input{min-height:auto;width:18px;height:18px;accent-color:var(--acc)}
 .fol svg,.alert svg{width:15px;height:15px}
 .alert{display:inline-flex;align-items:center;gap:6px}
 .alert[hidden]{display:none}
+/* race score from public signals: ink and greys only, orange stays for deadlines and actions */
+.sc{display:inline-flex;align-items:center;gap:12px;margin-top:12px;padding:7px 14px 7px 7px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:inherit;text-align:left;cursor:pointer;text-decoration:none}
+.sc:hover{border-color:var(--mut)}
+.sc .n{display:grid;place-items:center;width:44px;height:44px;border-radius:9px;background:var(--ink);color:var(--bg);font:800 25px/1 "Barlow Condensed",sans-serif}
+.sc .l{font-weight:600;font-size:15px;line-height:1.2}
+.sc .l small{display:block;font-weight:400;font-size:13px;color:var(--mut)}
+.sc.none{cursor:pointer}
+.sc.none .n{background:var(--soft);color:var(--mut);border:1px dashed var(--line)}
+.segs{display:flex;gap:3px;height:24px}
+.segs i{width:6px;border-radius:2px;background:var(--line);position:relative;overflow:hidden}
+.segs i::after{content:"";position:absolute;left:0;right:0;bottom:0;height:var(--h);background:var(--ink)}
+.segs i.na{background:repeating-linear-gradient(180deg,var(--line) 0 3px,transparent 3px 5px)}
+.segs i.na::after{display:none}
+.dl{min-height:40px;padding:6px 2px;border:0;background:none;color:var(--ink);font:600 14px Barlow,sans-serif;cursor:pointer;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px}
+.dl:hover{color:var(--acc);text-decoration-color:var(--acc)}
+dialog.sheet{max-width:1000px;width:calc(100% - 32px);max-height:calc(100dvh - 32px)}
+.shin{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:36px;padding:28px}
+.shx{position:sticky;top:0;float:right;margin:12px 12px 0 0;z-index:1}
+.facts h3{font-size:clamp(28px,3.4vw,38px);font-weight:800;margin-top:16px}
+.kv{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 18px;margin:16px 0;font-size:15px}
+.kv dt{color:var(--mut)}
+.kv dd{margin:0;font-weight:500}
+.big{display:flex;gap:18px;align-items:center;flex-wrap:wrap;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.big .n{font:800 clamp(56px,7vw,80px)/.85 "Barlow Condensed",sans-serif}
+.big .n small{font-size:.32em;color:var(--mut);font-weight:600;margin-left:4px}
+.big h4{margin:0;font:800 24px/1.1 "Barlow Condensed",sans-serif}
+.big p{margin:4px 0 0;font-size:14px;color:var(--mut);max-width:44ch}
+.sg{padding:16px 0;border-bottom:1px solid var(--line)}
+.rh{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;align-items:baseline}
+.rh h5{margin:0;font-size:17px;font-weight:600}
+.rh .pts{font:800 22px/1 "Barlow Condensed",sans-serif;white-space:nowrap}
+.rh .pts small{font-size:15px;color:var(--mut);font-weight:600}
+.meter{grid-column:1/-1;height:6px;border-radius:3px;background:var(--line);overflow:hidden;margin-top:6px}
+.meter span{display:block;height:100%;background:var(--ink);border-radius:3px}
+.evl{margin:10px 0 0;padding:0;list-style:none;font-size:15px}
+.evl li{display:flex;gap:10px;align-items:baseline;padding:3px 0}
+.evl li::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:var(--ink);transform:translateY(-2px)}
+.evl li.no{color:var(--mut)}
+.evl li.no::before{background:transparent;border:1px solid var(--mut)}
+.src{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.src a{font-size:13px;line-height:1;padding:6px 9px;border-radius:999px;border:1px solid var(--line);text-decoration:none;color:var(--mut);max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.src a:hover{color:var(--ink);border-color:var(--mut)}
+.fin{display:flex;gap:10px;align-items:flex-end;height:110px;margin-top:12px;max-width:340px}
+.fin div{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;font-size:13px;color:var(--mut)}
+.fin b{font:800 17px/1 "Barlow Condensed",sans-serif;color:var(--ink);margin-bottom:4px}
+.fin i{display:block;width:100%;border-radius:4px 4px 0 0;background:var(--line)}
+.fin div:last-child i{background:var(--ink)}
+.fin span{margin-top:6px}
+.tone{display:flex;height:8px;border-radius:4px;overflow:hidden;margin-top:12px;max-width:340px;gap:2px}
+.tone i:nth-child(1){background:var(--ink)}.tone i:nth-child(2){background:var(--mut)}.tone i:nth-child(3){background:var(--line)}
+.tcount{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--mut);margin-top:6px}
+.how{margin-top:14px;font-size:15px}
+.how summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+.how ul{margin:0;padding-left:18px;color:var(--mut)}
+.later{margin-top:14px;padding:14px 16px;border-radius:12px;background:var(--soft);font-size:15px}
+.nosc{padding:16px 0;color:var(--mut)}
+.wq{min-height:40px;padding:6px 2px;margin-left:10px;border:0;background:none;color:var(--mut);font:500 14px Barlow,sans-serif;cursor:pointer;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px;vertical-align:middle}
+.wq:hover{color:var(--ink)}
+.bands{display:grid;gap:0;margin:8px 0 4px;padding:0;list-style:none;font-size:15px}
+.bands li{display:grid;grid-template-columns:72px minmax(0,1fr);gap:4px 14px;padding:9px 0;border-bottom:1px solid var(--line)}
+.bands b{font:800 19px/1.2 "Barlow Condensed",sans-serif}
+.bands span{color:var(--mut)}
+.bands strong{color:var(--ink);font-weight:600}
+dialog.info{max-width:520px}
+dialog.info .ib{padding:24px;display:flex;flex-direction:column;gap:10px}
+dialog.info h3{font-size:28px;font-weight:800}
+.faq .wrap{max-width:860px}
+.faq h2{font-size:clamp(30px,4vw,44px);font-weight:800;margin-bottom:8px}
+.faq>.wrap>p{color:var(--mut);margin:0 0 16px;max-width:64ch}
+.faq details{border-top:1px solid var(--line);padding:4px 0}
+.faq details:last-of-type{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;min-height:52px;display:flex;align-items:center;font-weight:600;font-size:17px}
+.faq details p,.faq details ul{margin:0 0 14px;color:var(--mut);max-width:70ch}
+.faq details li{margin:4px 0}
 dialog{border:1px solid var(--line);border-radius:16px;padding:0;max-width:440px;width:calc(100% - 32px);background:var(--card);color:var(--ink)}
 dialog::backdrop{background:rgba(13,13,15,.55)}
 dialog form{display:flex;flex-direction:column;gap:12px;border:0;border-radius:0;padding:24px;background:none}
@@ -114,7 +191,7 @@ dialog .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:4px}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .msg{font-size:15px;margin:0}
 .msg.bad{color:var(--acc)}
-.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:20;background:#0d0d0f;color:#f3f3f4;padding:14px 20px;border-radius:12px;font-weight:500;max-width:calc(100% - 32px);box-shadow:0 8px 30px rgba(0,0,0,.25)}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:20;background:var(--board);color:#f3f3f4;padding:14px 20px;border-radius:12px;font-weight:500;max-width:calc(100% - 32px);box-shadow:0 8px 30px rgba(0,0,0,.25)}
 .toast[hidden]{display:none}
 .empty{padding:40px 0;color:var(--mut);font-size:17px}
 .cal{margin-bottom:28px}
@@ -128,15 +205,15 @@ dialog .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:4px}
 .day.out,.day.past{background:var(--soft);color:var(--mut)}
 .day.today{box-shadow:inset 0 0 0 2px var(--ink)}
 .dn{font:800 18px "Barlow Condensed",sans-serif}
-.ce{display:block;margin-top:4px;font-size:13px;line-height:1.25;padding:3px 6px;border-radius:4px;text-decoration:none;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;background:var(--ink);color:var(--bg)}
-.ce.road{background:var(--soft);color:var(--ink);border:1px solid var(--line)}
+.ce{display:block;margin-top:4px;font-size:13px;line-height:1.25;padding:3px 6px;border-radius:4px;text-decoration:none;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;background:var(--trailbg);color:var(--trail);font-weight:600}
+.ce.road{background:var(--roadbg);color:var(--road)}
 .ce.hot{box-shadow:inset 3px 0 0 var(--acc)}
-.sub{background:#0d0d0f;color:#f3f3f4}
+.sub{background:var(--board);color:#eef0ea}
 .subgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:40px}
 .sub h2{font-size:clamp(30px,4vw,44px);font-weight:800}
 .sub p{max-width:60ch;color:#c9cad0}
 .sub .hint{color:#9a9ba3}
-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;background:var(--card);color:var(--ink);border-radius:14px;padding:22px;border:1px solid #25262b}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;background:var(--card);color:var(--ink);border-radius:14px;padding:22px;border:1px solid #22382f}
 .f{display:flex;flex-direction:column;gap:5px}
 .f.w{grid-column:1/-1}
 label{font-weight:600;font-size:15px}
@@ -154,6 +231,7 @@ pre{overflow-x:auto;background:var(--soft);border:1px solid var(--line);border-r
 footer{padding:24px max(5vw,16px) 40px;font-size:14px;color:var(--mut)}
 @media(max-width:980px){.ev{grid-template-columns:140px 52px minmax(0,1fr)}.side{grid-column:3;flex-direction:row;flex-wrap:wrap;align-items:center;gap:12px}}
 @media(max-width:860px){.subgrid{grid-template-columns:minmax(0,1fr)}.months{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media(max-width:860px){.shin{grid-template-columns:minmax(0,1fr);padding:20px}}
 @media(max-width:600px){.head{grid-template-columns:minmax(0,1fr)}.ev{grid-template-columns:48px minmax(0,1fr)}.th{grid-column:1/-1}.side{grid-column:1/-1}.dt b{font-size:34px}.mo{padding-bottom:10px}.ticks{display:none}.views{margin-left:0}form{grid-template-columns:minmax(0,1fr)}.day{min-height:56px;padding:4px}.ce{font-size:0;height:8px;padding:0;margin-top:3px}.month h2,.calhead h2{font-size:26px}}
 @media(prefers-reduced-motion:no-preference){.ev{animation:in .25s ease both}@keyframes in{from{opacity:0;transform:translateY(4px)}}}
 </style>
@@ -170,7 +248,7 @@ footer{padding:24px max(5vw,16px) 40px;font-size:14px;color:var(--mut)}
       <div class="tally" id="tally"></div>
     </div>
     <div class="months" id="months"></div>
-    <div class="key"><span><i style="background:#f3f3f4"></i>Trail</span><span><i style="background:#6b6c72"></i>Road</span><span><i style="background:#ff5a1f"></i>Closing in 2 weeks</span><span>Tap a month to jump to it</span></div>
+    <div class="key"><span><i style="background:#8fd0ad"></i>Trail</span><span><i style="background:#9db0d8"></i>Road</span><span><i style="background:#ff5a1f"></i>Closing in 2 weeks</span><span>Tap a month to jump to it</span></div>
   </div>
 </header>
 
@@ -188,12 +266,24 @@ footer{padding:24px max(5vw,16px) 40px;font-size:14px;color:var(--mut)}
 
 <main class="band">
   <div class="wrap">
-    <p class="note">Preview with real races from public listings, last crawled 6 Dec 2026. Only races you can still enter are listed: races that have started or whose entries have closed drop off automatically. Where an organiser hasn't published a closing date we estimate one. Elevation, cut-offs, ITRA points and qualifiers appear only where the race's own pages state them. Always confirm on the race's website.</p>
+    <p class="note">Preview with real races from public listings, last crawled 6 Dec 2026. Only races you can still enter are listed: races that have started or whose entries have closed drop off automatically. Where an organiser hasn't published a closing date we estimate one. Elevation, cut-offs, ITRA points and qualifiers appear only where the race's own pages state them. Race scores come from public signals checked by our weekly crawl and appear once a race has enough evidence (<a href="#faq">what the score means</a>). Always confirm on the race's website.</p>
     <div id="cal"></div>
     <div id="list"></div>
   </div>
 </main>
 
+<section class="faq band" id="faq">
+  <div class="wrap">
+    <h2>About the race score</h2>
+    <p>The race score is our reading of a race's public record, out of 100. It is not a rating by runners, and no organiser pays for it or supplies it.</p>
+    <details open><summary>What does a score like 78 mean?</summary><ul class="bands"><li><b>80–100</b><span><strong>Well established.</strong> Many editions, held on schedule, steady or growing fields, good runner reports, proper timing and medical cover.</span></li><li><b>60–79</b><span><strong>Solid.</strong> A good record with one or two gaps, such as a young race, a dip in finishers or some complaints.</span></li><li><b>40–59</b><span><strong>Mixed.</strong> Weak spots stand out: a recent date change, shrinking fields, mixed reports or missing basics.</span></li><li><b>0–39</b><span><strong>Weak.</strong> Clear warning signs in the public record. Read the details before you enter.</span></li></ul><p>The score says how good the evidence about a race looks, not how hard, fast or scenic the course is. A tough mountain ultra and a flat city 10K can both score 90.</p></details>
+    <details><summary>What goes into it?</summary><ul><li><strong>Track record, up to 30:</strong> how many editions the race has run, and whether last year's edition happened on its announced date.</li><li><strong>Finishers, up to 25:</strong> finisher numbers from public results pages, and whether they are growing.</li><li><strong>What runners said, up to 25:</strong> public posts and comments from the last 12 months that name the race, counted as positive, mixed or negative and grouped by theme, with links to the originals.</li><li><strong>Credentials, up to 20:</strong> a certified course (AIMS or AFI) or ITRA or UTMB listing, chip timing, and medical cover stated by the race.</li></ul></details>
+    <details><summary>How recent is it?</summary><p>We check every week. Only evidence from the last two editions counts, and runner reports from the last 12 months. Every item in a race's detail shows its date and links to where it came from.</p></details>
+    <details><summary>Why do some races have no score?</summary><p>A race needs evidence in at least two of the four groups. New races and races with little published about them show "No score yet" until there is enough. Missing evidence never lowers a score: that group is left out and the rest are scaled to 100.</p></details>
+    <details><summary>Is it a runner rating?</summary><p>No. Once 10 finishers of an edition rate the race on mynextrun, their rating replaces this score. Star ratings from other sites are never copied.</p></details>
+    <details><summary>Something looks wrong</summary><p>Use the form below to send a correction with a link to the source. We check it against the race's own pages.</p></details>
+  </div>
+</section>
 <section class="sub band" id="submit">
   <div class="wrap subgrid">
     <div>
@@ -226,6 +316,8 @@ footer{padding:24px max(5vw,16px) 40px;font-size:14px;color:var(--mut)}
   </div>
 </section>
 
+<dialog id="race" class="sheet" aria-labelledby="raceT"><button class="nav shx" type="button" id="raceX" aria-label="Close">×</button><div id="raceB"></div></dialog>
+<dialog id="info" class="info" aria-labelledby="infoT"><div class="ib"><h3 id="infoT">What the race score means</h3><p style="margin:0;color:var(--mut)">A score out of 100 from a race's public record: past editions, finisher numbers, what runners posted in the last 12 months, and credentials. It is not a runner rating.</p><ul class="bands"><li><b>80–100</b><span><strong>Well established.</strong> Many editions, held on schedule, steady or growing fields, good runner reports, proper timing and medical cover.</span></li><li><b>60–79</b><span><strong>Solid.</strong> A good record with one or two gaps, such as a young race, a dip in finishers or some complaints.</span></li><li><b>40–59</b><span><strong>Mixed.</strong> Weak spots stand out: a recent date change, shrinking fields, mixed reports or missing basics.</span></li><li><b>0–39</b><span><strong>Weak.</strong> Clear warning signs in the public record. Read the details before you enter.</span></li></ul><div class="row" style="display:flex;gap:10px;flex-wrap:wrap"><a class="go alt" href="#faq" id="infoFaq">Read the FAQ</a><button class="btn alt" type="button" id="infoX">Close</button></div></div></dialog>
 <dialog id="dlg" aria-labelledby="dlgT">
   <form method="dialog" id="dlgF" novalidate>
     <h3 id="dlgT">Get reminders</h3>
@@ -324,20 +416,20 @@ const dateTxt=e=>e.en>e.s?'to '+fmt(e.en):['Sun','Mon','Tue','Wed','Thu','Fri','
 
 /* drawn poster for races without a photo: a seeded mountain or city scene in a colour of its own */
 const hash=s=>{let h=7;for(const c of String(s))h=(h*31+c.charCodeAt(0))>>>0;return h};
-const PAL=[['#e9e9ec','#b9bac0','#6b6c72'],['#dcdcdf','#9fa0a7','#3a3b41'],['#ececee','#c4c5ca','#55565c']];
+const PAL={trail:[['#e6eee8','#9dbfab','#3f6f57'],['#dfe9e2','#86ad97','#2e5a45'],['#ebf1ec','#a9c7b5','#4a7a61']],road:[['#e8ebf2','#a8b4cc','#4c5f87'],['#e1e6ef','#93a2c0','#3a4c74'],['#eceff5','#b4bfd4','#56688f']]};
 const scene=e=>{
   let r=hash(e.id||e.name);const rnd=()=>(r=r*16807%2147483647)/2147483647;
-  const [a,b,c]=PAL[r%PAL.length];
+  const P=PAL[e.terrain==='trail'?'trail':'road'];const [a,b,c]=P[r%P.length];
   const max=Math.max(0,...e.distancesKm);
   let g=`<rect width="160" height="100" fill="${a}"/><circle cx="${30+rnd()*100}" cy="${18+rnd()*14}" r="${6+rnd()*4}" fill="#ff5a1f"/>`;
   if(e.terrain==='trail'){
     const ridge=(base,amp,col)=>{let d=`M0 100L0 ${base}`;for(let x=0;x<=160;x+=20)d+=`L${x} ${base-rnd()*amp}`;return`<path d="${d}L160 100Z" fill="${col}"/>`};
-    g+=ridge(62,34,b)+ridge(78,22,c)+`<path d="M0 100Q60 74 90 86T160 80V100Z" fill="#0d0d0f"/><path d="M10 98Q60 82 92 90T150 86" stroke="#fff" stroke-width="2" stroke-dasharray="4 4" fill="none"/>`;
+    g+=ridge(62,34,b)+ridge(78,22,c)+`<path d="M0 100Q60 74 90 86T160 80V100Z" fill="#1a2b24"/><path d="M10 98Q60 82 92 90T150 86" stroke="#fff" stroke-width="2" stroke-dasharray="4 4" fill="none"/>`;
   }else{
     let x=0,bld='';while(x<160){const w=10+rnd()*16,h=18+rnd()*36;bld+=`<rect x="${x.toFixed(1)}" y="${(74-h).toFixed(1)}" width="${w.toFixed(1)}" height="${h.toFixed(1)}" fill="${rnd()>.5?b:c}"/>`;x+=w+2}
-    g+=bld+`<path d="M0 74H160V100H0Z" fill="#0d0d0f"/><path d="M0 87H160" stroke="#fff" stroke-width="2.5" stroke-dasharray="10 8"/>`;
+    g+=bld+`<path d="M0 74H160V100H0Z" fill="#232b3a"/><path d="M0 87H160" stroke="#fff" stroke-width="2.5" stroke-dasharray="10 8"/>`;
   }
-  if(max)g+=`<rect x="6" y="6" width="${12+km(max).length*8}" height="20" rx="10" fill="#0d0d0f"/><text x="${12+km(max).length*4}" y="20.5" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-weight="800" font-size="14" fill="#fff">${esc(km(max))}</text>`;
+  if(max)g+=`<rect x="6" y="6" width="${12+km(max).length*8}" height="20" rx="10" fill="#1a1f1c"/><text x="${12+km(max).length*4}" y="20.5" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-weight="800" font-size="14" fill="#fff">${esc(km(max))}</text>`;
   return`<svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${g}</svg>`;
 };
 const thumb=e=>{const p=safePath(e.thumb);
@@ -347,8 +439,8 @@ const ICON={trail:'<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M1 12L5.
 const hrs=h=>{const H=Math.floor(h),M=Math.round((h-H)*60);return H+'h'+(M?String(M).padStart(2,'0'):'')};
 const QUAL={comrades:'Comrades qualifier',boston:'Boston qualifier',western_states:'Western States qualifier',utmb:'UTMB World Series'};
 const SI={up:'<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M1 12l4-6 3 3 5-7" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linejoin="round"/></svg>',clock:'<svg viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.6" stroke="currentColor" stroke-width="1.4" fill="none"/><path d="M7 4v3.3l2.2 1.4" stroke="currentColor" stroke-width="1.4" fill="none"/></svg>'};
-const spec=e=>{const p=[];
-  if(e.elevationGainM>0)p.push(`<span>${SI.up}<b>${esc(Math.round(e.elevationGainM).toLocaleString('en-IN'))} m</b> climb</span>`);
+const spec=(e,all)=>{const p=[];
+  if(e.elevationGainM>0&&(all||e.terrain!=='trail'))p.push(`<span>${SI.up}<b>${esc(Math.round(e.elevationGainM).toLocaleString('en-IN'))} m</b> climb</span>`);
   const cs=(e.cutoffs||[]).filter(c=>c&&c.hours>0);
   if(cs.length)p.push(`<span>${SI.clock}Cut-off ${cs.slice(0,4).map(c=>`${c.km?esc(km(c.km))+' ':''}<b>${esc(hrs(c.hours))}</b>`).join(', ')}</span>`);
   if(e.itraPoints>0)p.push(`<span><b>${esc(e.itraPoints)}</b> ITRA point${e.itraPoints>1?'s':''}</span>`);
@@ -358,18 +450,81 @@ const spec=e=>{const p=[];
   if(!p.length)return'';
   if(e.detailsFrom)p.push(`<a href="${esc(safeUrl(e.detailsFrom))}" target="_blank" rel="noopener">Source ↗</a>`);
   return`<div class="spec" aria-label="Race details">${p.join('')}</div>`};
+/* race score from public signals (crawler/score.py): a number out of 100, never a runner rating */
+const SG=[['record','Track record',30],['finishers','Finishers',25],['reports','What runners said',25],['credentials','Credentials',20]];
+const fmtD=s=>{const d=pd(s);return d?d.getDate()+' '+MON[d.getMonth()]+' '+d.getFullYear():''};
+const monY=s=>{const d=pd(s);return d?MON[d.getMonth()]+' '+d.getFullYear():''};
+const scoreSub=e=>{const g=(e.score||{}).groups||{},p=[];
+  const r=(g.record||{}).items||[];if(r[0])p.push(r[0].t.split(',')[0]);
+  const f=(g.finishers||{}).years||[];if(f.length){const l=f[f.length-1];p.push(Number(l.n).toLocaleString('en-IN')+' finishers in '+l.y)}
+  else if(g.reports)p.push(g.reports.n+' runner report'+(g.reports.n>1?'s':''));
+  return p.slice(0,2).join(' · ')};
+const band=v=>v>=80?'Well established':v>=60?'Solid':v>=40?'Mixed':'Weak';
+const chip=e=>{const s=e.score;if(!s||s.v==null)return'';
+  const segs=SG.map(([k])=>{const g=s.groups[k];return g&&g.f!=null?`<i style="--h:${Math.round(g.f*100)}%"></i>`:'<i class="na"></i>'}).join('');
+  return`<button class="sc" type="button" data-race="${esc(e.id)}" aria-label="Race score ${esc(s.v)} out of 100, from public signals. Open race detail"><span class="n">${esc(s.v)}</span><span class="l">Race score · ${esc(band(s.v))}<small>Public signals${scoreSub(e)?' · '+esc(scoreSub(e)):''}</small></span><span class="segs" aria-hidden="true">${segs}</span></button>`};
+const srcA=(u,t)=>u&&safeUrl(u)!=='#'?`<a href="${esc(safeUrl(u))}" target="_blank" rel="noopener">${esc(t)} ↗</a>`:'';
+const host=u=>{try{return new URL(u).hostname.replace(/^www\./,'')}catch(x){return'source'}};
+const groupHtml=(k,label,w,g,e)=>{
+  const pts=g.f!=null?Math.round(g.f*w):null;
+  let body='';
+  if(k==='finishers'){const ys=g.years,mx=Math.max(...ys.map(y=>y.n));
+    body=`<div class="fin" aria-label="Finishers per edition">${ys.map(y=>`<div><b>${esc(Number(y.n).toLocaleString('en-IN'))}</b><i style="height:${Math.max(6,Math.round(y.n/mx*80))}%"></i><span>${esc(y.y)}</span></div>`).join('')}</div>`;
+    if(ys.length>1){const a=ys[ys.length-2].n,b=ys[ys.length-1].n,c=Math.round((b/a-1)*100);body+=`<ul class="evl"><li>${c>=0?'Up':'Down'} ${Math.abs(c)}% on ${esc(ys[ys.length-2].y)}</li></ul>`}
+    body+=`<div class="src">${ys.filter(y=>y.u).map(y=>srcA(y.u,'Results '+y.y)).join('')}</div>`;
+  }else if(k==='reports'){
+    body=`<div class="tone" aria-label="${g.pos} positive, ${g.mix} mixed, ${g.neg} negative"><i style="flex:${g.pos}"></i><i style="flex:${g.mix}"></i><i style="flex:${g.neg}"></i></div><div class="tcount"><span>${g.pos} positive</span><span>${g.mix} mixed</span><span>${g.neg} negative</span><span>${g.n} report${g.n>1?'s':''}, posts and comments</span></div>`;
+    if(g.themes&&g.themes.length)body+=`<ul class="evl">${g.themes.map(t=>`<li>${esc(t.t)} (${esc(t.n)} of ${esc(g.n)})</li>`).join('')}</ul>`;
+    body+=`<div class="src">${(g.links||[]).map(l=>srcA(l.u,(l.src||'Reddit')+' · '+monY(l.d))).join('')}</div>`;
+    if(g.f==null)body+=`<p class="tcount">Too few reports to score yet.</p>`;
+  }else{
+    body=`<ul class="evl">${(g.items||[]).map(i=>`<li${i.no?' class="no"':''}>${esc(i.t)}</li>`).join('')}</ul>`;
+    const us=[...new Map((g.items||[]).filter(i=>i.u).map(i=>[i.u,i])).values()];
+    body+=`<div class="src">${us.map(i=>srcA(i.u,host(i.u)+(i.d?' · '+monY(i.d):''))).join('')}</div>`;
+  }
+  const year=k==='reports'?', last 12 months':'';
+  return`<div class="sg"><div class="rh"><h5>${esc(label+year)}</h5>${pts!=null?`<span class="pts">${pts}<small> / ${w}</small></span><div class="meter"><span style="width:${Math.round(g.f*100)}%"></span></div>`:''}</div>${body}</div>`};
+const scoreHtml=e=>{const s=e.score;
+  if(!s)return`<div class="nosc"><h4 style="margin:0 0 6px;font:800 24px/1.1 'Barlow Condensed',sans-serif;color:var(--ink)">No race score yet</h4>We haven't found enough public signals for this race yet: past editions, results, runner reports or credentials. The weekly crawl keeps looking.</div>`;
+  const used=SG.filter(([k])=>s.groups[k]&&s.groups[k].f!=null).length;
+  return`<div class="big"><div class="n">${s.v!=null?esc(s.v)+'<small>/100</small>':'–'}</div><div><h4>${s.v!=null?'Race score · '+esc(band(s.v)):'No score yet'}<button class="wq" type="button" data-info>What's this?</button></h4><p>From public signals, not runner ratings. ${s.v!=null?`Based on ${used} of 4 signal groups. `:'A race needs evidence in two signal groups to get a score. '}Checked ${esc(fmtD(s.checked))}.</p></div></div>
+${SG.filter(([k])=>s.groups[k]).map(([k,l,w])=>groupHtml(k,l,w,s.groups[k],e)).join('')}
+<details class="how"><summary>How the score is worked out</summary><ul><li>Track record up to 30, finishers up to 25, runner reports up to 25, credentials up to 20.</li><li>Only evidence from the last two editions counts, and runner reports from the last 12 months. Every item links to where it came from.</li><li>A signal group with no evidence is left out and the rest are scaled to 100. A race needs at least two groups to get a score.</li><li>Runner reports are counted and summarised in our own words. Star ratings from other sites are never copied.</li><li>No organiser pays for or supplies any of this. It all comes from our weekly crawl of public pages.</li></ul></details>
+<div class="later"><b>Runners will take over.</b> Once 10 finishers of an edition rate the race, their rating replaces this score.</div>`};
+const detailHtml=e=>`<div class="shin"><div class="facts">${thumb(e)}<h3 id="raceT">${esc(e.name)}</h3>
+<dl class="kv"><dt>Date</dt><dd>${esc(fmtD(e.start))}${e.en>e.s?' to '+esc(fmtD(e.end)):''}</dd><dt>Place</dt><dd>${esc([e.city,e.state].filter(Boolean).join(', ')||'To be announced')}</dd>${e.organiser?`<dt>Organiser</dt><dd>${esc(e.organiser)}</dd>`:''}<dt>Terrain</dt><dd>${e.terrain==='trail'?'Trail':'Road'}</dd><dt>Distances</dt><dd>${esc(e.distancesKm.map(km).join(', ')||'Not published')}</dd><dt>Entries</dt><dd>${e.est?'Open, closing date not published':'Open until '+esc(fmtD(e.regClose))}</dd>${e.priceFromInr?`<dt>Entry from</dt><dd>₹${esc(Math.round(Number(e.priceFromInr)).toLocaleString('en-IN'))}</dd>`:''}</dl>
+${spec(e,true)}<div class="links" style="margin-top:16px"><a class="go" href="${esc(safeUrl(e.url))}" target="_blank" rel="noopener">Race website ↗</a>${e.regUrl&&e.regUrl!==e.url?`<a class="go alt" href="${esc(safeUrl(e.regUrl))}" target="_blank" rel="noopener">Register ↗</a>`:''}</div></div>
+<div>${scoreHtml(e)}</div></div>`;
+const race=$('#race');
+const openRace=id=>{const e=events.find(x=>x.id===id);if(!e)return;$('#raceB').innerHTML=detailHtml(e);
+  if(!race.open){if(race.showModal)race.showModal();else race.setAttribute('open','')}
+  if(location.hash!=='#race-'+id)history.replaceState(null,'','#race-'+id)};
+const closeRace=()=>{if(race.open)race.close()};
+race.addEventListener('close',()=>{if(location.hash.startsWith('#race-'))history.replaceState(null,'',location.pathname+location.search)});
+$('#raceX').addEventListener('click',closeRace);
+race.addEventListener('click',ev=>{if(ev.target===race)closeRace()});
+$('#list').addEventListener('click',ev=>{const b=ev.target.closest('[data-race]');if(b)openRace(b.dataset.race)});
+const info=$('#info');
+const openInfo=()=>{if(info.showModal)info.showModal();else info.setAttribute('open','')};
+document.addEventListener('click',ev=>{if(ev.target.closest('[data-info]')){ev.stopPropagation();openInfo()}},true);
+$('#infoX').addEventListener('click',()=>info.close());
+info.addEventListener('click',ev=>{if(ev.target===info)info.close()});
+$('#infoFaq').addEventListener('click',()=>{info.close();closeRace()});
+const fromHash=()=>{const m=location.hash.match(/^#race-([\w-]+)$/);if(m)openRace(m[1])};
+window.addEventListener('hashchange',fromHash);
 const BELL='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a4.5 4.5 0 0 0-4.5 4.5v3L2 11.5h12L12.5 9V6A4.5 4.5 0 0 0 8 1.5zM6.3 13a1.8 1.8 0 0 0 3.4 0" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linejoin="round"/></svg>';
 const PIN='<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1a4.5 4.5 0 0 0-4.5 4.5C2.5 9 7 13 7 13s4.5-4 4.5-7.5A4.5 4.5 0 0 0 7 1zm0 6.2A1.7 1.7 0 1 1 7 3.8a1.7 1.7 0 0 1 0 3.4z" fill="currentColor"/></svg>';
 const card=e=>`<article class="ev ${e.terrain}">
 ${thumb(e)}
 <div class="dt"><b>${e.s.getDate()}</b><span>${esc(dateTxt(e))}</span></div>
-<div><div class="ter">${ICON[e.terrain]}${e.terrain==='trail'?'Trail race':'Road race'}</div><h3>${esc(e.name)}</h3>
+<div><div class="ter">${ICON[e.terrain]}${e.terrain==='trail'?'Trail race':'Road race'}${e.terrain==='trail'&&e.elevationGainM>0?`<span class="climb">${SI.up}${esc(Math.round(e.elevationGainM).toLocaleString('en-IN'))} m climb</span>`:''}</div><h3>${esc(e.name)}</h3>
 <div class="loc">${PIN}${esc([e.city,e.state].filter(Boolean).join(', ')||'Location to be announced')}</div>
 ${e.organiser?`<div class="org">by ${esc(e.organiser)}</div>`:''}
 <div class="tags" aria-label="Distances">${e.distancesKm.map(d=>`<span class="tg">${esc(km(d))}</span>`).join('')}</div>
 ${spec(e)}
+${chip(e)}${e.score&&e.score.v!=null?'<button class="wq" type="button" data-info>What\'s this?</button>':''}
 ${e.priceFromInr?`<div class="price">Entry from ₹${esc(Math.round(Number(e.priceFromInr)).toLocaleString('en-IN'))}</div>`:''}</div>
-<div class="side">${regHtml(e)}<div class="links"><a class="go" href="${esc(safeUrl(e.url))}" target="_blank" rel="noopener">Race website ↗</a>${e.regUrl&&e.regUrl!==e.url?`<a class="go alt" href="${esc(safeUrl(e.regUrl))}" target="_blank" rel="noopener">Register ↗</a>`:''}</div><button class="fol" type="button" data-id="${esc(e.id)}">${BELL}Remind me before entries close</button></div></article>`;
+<div class="side">${regHtml(e)}<div class="links"><a class="go" href="${esc(safeUrl(e.url))}" target="_blank" rel="noopener">Race website ↗</a>${e.regUrl&&e.regUrl!==e.url?`<a class="go alt" href="${esc(safeUrl(e.regUrl))}" target="_blank" rel="noopener">Register ↗</a>`:''}</div><button class="dl" type="button" data-race="${esc(e.id)}">Race detail</button><button class="fol" type="button" data-id="${esc(e.id)}">${BELL}Remind me before entries close</button></div></article>`;
 
 const filterNow=()=>{const f={};if(st.terrain!=='all')f.terrain=st.terrain;if(st.dist.size)f.dist=[...st.dist];if(st.more.size)f.more=[...st.more];if(st.q)f.q=st.q;return Object.keys(f).length?f:null};
 const filterText=f=>[f.terrain&&(f.terrain==='trail'?'Trail':'Road'),f.dist&&f.dist.map(k=>DIST.find(d=>d[0]===k)[1]).join(' or '),f.more&&f.more.map(k=>MORE.find(d=>d[0]===k)[1]).join(', '),f.q&&'“'+f.q+'”'].filter(Boolean).join(' · ');
@@ -480,7 +635,7 @@ $('#dlgF').addEventListener('submit',async ev=>{ev.preventDefault();
  const T={confirmed:'Email confirmed. Your alerts are on.',unsubscribed:'You\'re unsubscribed. No more emails from mynextrun.',unfollowed:'Done. You won\'t get alerts for that any more.',invalid:'That link has expired or was already used.'};
  if(T[a]){toast(T[a]);try{history.replaceState(null,'',location.pathname)}catch(e){}}}
 
-render();
+render();fromHash();
 }
 </script>
 </body>
