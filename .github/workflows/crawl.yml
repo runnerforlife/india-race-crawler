@@ -30,23 +30,23 @@ jobs:
       - if: ${{ !vars.CRAWL_RUNNER }}
         uses: actions/setup-python@v5
         with:
- Push with the job token explicitly: on the self-hosted Mac, git otherwise asks for a password.python-version: "3.12"
+          python-version: "3.12"
       - name: Python and Pillow (for race thumbnails)
         run: |
- Push with the job token explicitly: on the self-hosted Mac, git otherwise asks for a password.python3 --version
- Push with the job token explicitly: on the self-hosted Mac, git otherwise asks for a password.python3 -m venv "$RUNNER_TEMP/venv"
- Push with the job token explicitly: on the self-hosted Mac, git otherwise asks for a password."$RUNNER_TEMP/venv/bin/pip" install -q --disable-pip-version-check pillow
+          python3 --version
+          python3 -m venv "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/pip" install -q --disable-pip-version-check pillow
       - name: Tests
         run: '"$RUNNER_TEMP/venv/bin/python" -m unittest discover -s tests -t . -v'
       - name: Crawl
         run: '"$RUNNER_TEMP/venv/bin/python" -m crawler.run --only "${{ github.event.inputs.only }}"'
       - name: Commit results
         run: |
- Push with the job token explicitly: on the self-hosted Mac, git otherwise asks for a password.git config user.name "race-crawler"
- Push with the job token explicitly: on the self-hosted Mac, git otherwise asks for a password.git config user.email "race-crawler@users.noreply.github.com"
- Push with the job token explicitly: on the self-hosted Mac, git otherwise asks for a password.git add data/
- Push with the job token explicitly: on the self-hosted Mac, git otherwise asks for a password.git diff --cached --quiet || git commit -m "Crawl $(date -u +%Y-%m-%d)"
- Push with the job token explicitly: on the self-hosted Mac, git otherwise asks for a password.# Push with the job token explicitly: on the self-hosted Mac, git otherwise asks for a password.
- Push with the job token explicitly: on the self-hosted Mac, git otherwise asks for a password.git push "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" "HEAD:${{ github.ref_name }}"
+          git config user.name "race-crawler"
+          git config user.email "race-crawler@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "Crawl $(date -u +%Y-%m-%d)"
+          # Push with the job token explicitly: on the self-hosted Mac, git otherwise asks for a password.
+          git push "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" HEAD:main
         env:
- Push with the job token explicitly: on the self-hosted Mac, git otherwise asks for a password.GH_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ github.token }}
