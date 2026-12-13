@@ -206,7 +206,6 @@ dialog .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:4px}
 .sub .hint{color:#9a9ba3}
 form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;background:var(--card);color:var(--ink);border-radius:14px;padding:22px;border:1px solid #22382f}
 .f{display:flex;flex-direction:column;gap:5px}
-.f.w{grid-column:1/-1}
 label{font-weight:600;font-size:15px}
 label i{color:var(--acc);font-style:normal}
 input,select,textarea{font:16px Barlow,sans-serif;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
@@ -214,10 +213,31 @@ textarea{min-height:88px;resize:vertical}
 .hint{font-size:13px;color:var(--mut)}
 .btn{min-height:46px;padding:10px 22px;border:0;border-radius:999px;background:var(--acc);color:#fff;font:600 16px Barlow,sans-serif;cursor:pointer}
 .btn.alt{background:var(--ink);color:var(--bg)}
-.out{grid-column:1/-1;display:none}
+.out{grid-column:1/-1;display:none;outline:none}
 .out.on{display:block}
-.out p{margin:0 0 8px;font-weight:600}
-pre{overflow-x:auto;background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:12px;font-size:13px;margin:0 0 10px}
+.out p{margin:0 0 14px;color:var(--mut);max-width:52ch}
+.out p.ok{margin:0 0 6px;color:var(--ink);font:800 28px/1.1 "Barlow Condensed",sans-serif}
+form.sent>:not(.out){display:none}
+.w{grid-column:1/-1}
+.opt{font-weight:400;font-size:13px;color:var(--mut);margin-left:4px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.more{display:flex;align-items:center;gap:10px;min-height:44px;padding:10px 0;border:0;border-top:1px solid var(--line);background:none;color:var(--ink);font:600 15px Barlow,sans-serif;cursor:pointer;text-align:left}
+.more:hover{color:var(--acc)}
+.pm{position:relative;width:20px;height:20px;flex:none;border:1px solid var(--line);border-radius:50%}
+.pm::before,.pm::after{content:"";position:absolute;left:5px;right:5px;top:9px;height:1.5px;background:currentColor;transition:transform .2s}
+.pm::after{transform:rotate(90deg)}
+.more[aria-expanded="true"] .pm::after{transform:rotate(0)}
+.orgbox{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.orgbox[hidden],.f[hidden]{display:none}
+fieldset.f{flex-direction:row;align-items:center}
+.sub form .err{color:var(--acc)}
+.sub form .out p{color:var(--mut)}
+.sub form .out p.ok{color:var(--ink)}
+.sub form .dup{margin:-4px 0 0;font-size:14px;color:var(--mut);padding:10px 12px;border-radius:10px;background:var(--soft)}
+.dup b{color:var(--ink);font-weight:600}
+.acts{flex-direction:row;gap:10px;flex-wrap:wrap;align-items:center}
+.btn:disabled{opacity:.6;cursor:wait}
+@media(max-width:560px){form,.orgbox{grid-template-columns:minmax(0,1fr)}}
 .err{color:var(--acc);font-size:14px;grid-column:1/-1;margin:0}
 footer{padding:24px max(5vw,16px) 40px;font-size:14px;color:var(--mut)}
 /* ---- view options preview ---- */
@@ -334,30 +354,36 @@ footer{padding:24px max(5vw,16px) 40px;font-size:14px;color:var(--mut)}
   <div class="wrap subgrid">
     <div>
       <h2>Know a race we're missing?</h2>
-      <p>Organisers and runners can send a race for review. Each entry is checked against the organiser's site before it goes live.</p>
-      <p class="hint">Preview: submissions aren't sent anywhere yet. Fill the form to see the record it would create, and copy it if you want to send it now.</p>
+      <p>Tell us its name and website. That's all we need: we look up the rest on the organiser's own pages and check it before it goes live.</p>
+      <p class="hint">Organising a race? Add the full details and we can list it sooner.</p>
     </div>
     <form id="form" novalidate>
-      <div class="f w"><label for="s-name">Race name <i>*</i></label><input id="s-name" name="name" required placeholder="e.g. Sahyadri Sunrise Trail 2027"></div>
-      <div class="f"><label for="s-org">Organiser <i>*</i></label><input id="s-org" name="organiser" required></div>
-      <div class="f"><label for="s-terrain">Terrain <i>*</i></label><select id="s-terrain" name="terrain"><option value="road">Road</option><option value="trail">Trail</option></select></div>
-      <div class="f"><label for="s-start">Race date <i>*</i></label><input id="s-start" name="start" type="date" required></div>
-      <div class="f"><label for="s-end">Last day (multi-day)</label><input id="s-end" name="end" type="date"></div>
-      <div class="f"><label for="s-city">City or venue <i>*</i></label><input id="s-city" name="city" required></div>
-      <div class="f"><label for="s-state">State <i>*</i></label><input id="s-state" name="state" required list="states"></div>
-      <div class="f w"><label for="s-dist">Distances in km <i>*</i></label><input id="s-dist" name="distances" required placeholder="5, 10, 21.1, 42.2" inputmode="decimal"><span class="hint">Separate with commas. 100 miles is 161.</span></div>
-      <div class="f"><label for="s-close">Registration closes</label><input id="s-close" name="regClose" type="date"></div>
-      <div class="f"><label for="s-mail">Your email <i>*</i></label><input id="s-mail" name="contact" type="email" required></div>
-      <div class="f w"><label for="s-url">Event website <i>*</i></label><input id="s-url" name="url" type="url" required placeholder="https://"></div>
-      <div class="f"><label for="s-elev">Elevation gain in metres</label><input id="s-elev" name="elevationGainM" inputmode="numeric" placeholder="e.g. 2400"><span class="hint">Longest distance. Leave blank for flat road races.</span></div>
-      <div class="f"><label for="s-itra">ITRA points</label><select id="s-itra" name="itraPoints"><option value="">None or not sure</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div>
-      <div class="f w"><label for="s-cut">Cut-off times</label><input id="s-cut" name="cutoffs" placeholder="50K 12h, 100K 28h"><span class="hint">Distance then hours, separated with commas.</span></div>
-      <fieldset class="f w"><legend>Race status</legend><label><input type="checkbox" name="q" value="comrades">Comrades qualifier</label><label><input type="checkbox" name="q" value="boston">Boston qualifier</label><label><input type="checkbox" name="utmb" value="yes">UTMB Index race</label><label><input type="checkbox" name="cert" value="AIMS">AIMS-certified course</label></fieldset>
-      <div class="f w"><label for="s-img">Race photo or poster link</label><input id="s-img" name="image" type="url" placeholder="https://"><span class="hint">Only send a photo you have the right to share.</span></div>
-      <div class="f w"><label for="s-notes">Anything else</label><textarea id="s-notes" name="notes" placeholder="Price, early-bird dates, anything runners should know"></textarea></div>
+      <div class="f w"><label for="s-name">Race name <i>*</i></label><input id="s-name" name="name" required autocomplete="off" placeholder="e.g. Sahyadri Sunrise Trail"></div>
+      <div class="f w"><label for="s-url">Race website <i>*</i></label><input id="s-url" name="url" type="url" required placeholder="https://" inputmode="url"><span class="hint">The race's own page, or where it takes entries.</span></div>
+      <p class="dup w" id="dup" hidden></p>
+      <div class="f w tiponly"><label for="s-tip">Anything else <span class="opt">optional</span></label><input id="s-tip" name="tip" placeholder="e.g. 50K trail in the Nilgiris, usually in March"></div>
+      <div class="f w"><label for="s-mail">Your email <span class="opt" id="mailOpt">optional</span><i id="mailReq" hidden>*</i></label><input id="s-mail" name="contact" type="email" autocomplete="email"><span class="hint" id="mailHint">Only if you'd like a note when it's listed.</span></div>
+      <div class="hp" aria-hidden="true"><label for="s-web">Leave this empty</label><input id="s-web" name="website" tabindex="-1" autocomplete="off"></div>
+      <button type="button" class="more w" id="orgBtn" aria-expanded="false" aria-controls="orgBox"><span class="pm" aria-hidden="true"></span>I'm the organiser: add full details</button>
+      <div class="orgbox w" id="orgBox" hidden>
+        <div class="f"><label for="s-org">Organiser <i>*</i></label><input id="s-org" name="organiser" data-org-req></div>
+        <div class="f"><label for="s-terrain">Terrain <i>*</i></label><select id="s-terrain" name="terrain"><option value="road">Road</option><option value="trail">Trail</option></select></div>
+        <div class="f"><label for="s-start">Race date <i>*</i></label><input id="s-start" name="start" type="date" data-org-req></div>
+        <div class="f"><label for="s-end">Last day (multi-day)</label><input id="s-end" name="end" type="date"></div>
+        <div class="f"><label for="s-city">City or venue <i>*</i></label><input id="s-city" name="city" data-org-req></div>
+        <div class="f"><label for="s-state">State <i>*</i></label><input id="s-state" name="state" data-org-req list="states"></div>
+        <div class="f w"><label for="s-dist">Distances in km <i>*</i></label><input id="s-dist" name="distances" data-org-req placeholder="5, 10, 21.1, 42.2" inputmode="decimal"><span class="hint">Separate with commas. 100 miles is 161.</span></div>
+        <div class="f"><label for="s-close">Registration closes</label><input id="s-close" name="regClose" type="date"></div>
+        <div class="f"><label for="s-elev">Elevation gain in metres</label><input id="s-elev" name="elevationGainM" inputmode="numeric" placeholder="e.g. 2400"><span class="hint">Longest distance. Blank for flat road races.</span></div>
+        <div class="f"><label for="s-itra">ITRA points</label><select id="s-itra" name="itraPoints"><option value="">None or not sure</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div>
+        <div class="f"><label for="s-cut">Cut-off times</label><input id="s-cut" name="cutoffs" placeholder="50K 12h, 100K 28h"><span class="hint">Distance then hours, with commas.</span></div>
+        <fieldset class="f w"><legend>Race status</legend><label><input type="checkbox" name="q" value="comrades">Comrades qualifier</label><label><input type="checkbox" name="q" value="boston">Boston qualifier</label><label><input type="checkbox" name="utmb" value="yes">UTMB Index race</label><label><input type="checkbox" name="cert" value="AIMS">AIMS-certified course</label></fieldset>
+        <div class="f w"><label for="s-img">Race photo or poster link</label><input id="s-img" name="image" type="url" placeholder="https://"><span class="hint">Only a photo you have the right to share.</span></div>
+        <div class="f w"><label for="s-notes">Anything else</label><textarea id="s-notes" name="notes" placeholder="Price, early-bird dates, anything runners should know"></textarea></div>
+      </div>
       <p class="err" id="err" role="alert"></p>
-      <div class="f w" style="flex-direction:row;gap:10px;flex-wrap:wrap"><button class="btn" type="submit">Submit for review</button><button class="btn alt" type="reset">Clear</button></div>
-      <div class="out" id="out"><p>Ready for review. This is the record it would create:</p><pre id="json"></pre><button class="btn alt" type="button" id="copy">Copy record</button></div>
+      <div class="f w acts"><button class="btn" type="submit" id="sendBtn">Send to mynextrun</button></div>
+      <div class="out" id="out" role="status" tabindex="-1"><p class="ok">Thanks, we've got it.</p><p id="outT">We'll check it against the race's own pages and add it to the calendar if it's open for entry.</p><button class="btn alt" type="button" id="again">Tell us about another race</button></div>
     </form>
   </div>
 </section>
@@ -778,32 +804,54 @@ $('#list').addEventListener('keydown',ev=>{const b=ev.target.closest('[data-race
 $('#ftog').addEventListener('click',()=>{const o=$('.bar').classList.toggle('open');$('#ftog').setAttribute('aria-expanded',o);setBarH()});
 $('#q').addEventListener('input',e=>{st.q=e.target.value.trim();render()});
 
-/* submission form */
-const form=$('#form');
-form.addEventListener('submit',ev=>{
+/* submission form: a runner's quick tip (name + website), or an organiser's full details */
+const form=$('#form'),orgBox=$('#orgBox'),orgBtn=$('#orgBtn');
+const isOrg=()=>orgBtn.getAttribute('aria-expanded')==='true';
+const setOrg=on=>{orgBtn.setAttribute('aria-expanded',on);orgBox.hidden=!on;form.querySelector('.tiponly').hidden=on;
+  $('#mailOpt').hidden=on;$('#mailReq').hidden=!on;$('#mailHint').textContent=on?'So we can check details with you. Never shown on the site.':'Only if you\'d like a note when it\'s listed.';
+  form.querySelectorAll('[data-org-req]').forEach(i=>i.required=on);$('#s-mail').required=on};
+orgBtn.addEventListener('click',()=>{setOrg(!isOrg());if(isOrg())$('#s-org').focus()});
+const normName=s=>String(s||'').toLowerCase().replace(/\b20\d\d\b/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+const normUrl=s=>String(s||'').toLowerCase().replace(/^https?:\/\/(www\.)?/,'').replace(/[?#].*$/,'').replace(/\/+$/,'');
+const checkDup=()=>{const n=normName($('#s-name').value),u=normUrl($('#s-url').value),el=$('#dup');
+  const hit=(n.length>4||u.length>6)&&events.find(e=>(n.length>4&&normName(e.name)===n)||(u.length>6&&normUrl(e.url)===u));
+  el.hidden=!hit;if(hit)el.innerHTML=`We already list <b>${esc(hit.name)}</b> on ${esc(fmt(hit.s||pd(hit.start)))}. Send it anyway if something there is wrong or missing.`};
+form.addEventListener('input',()=>{$('#err').textContent=''});
+$('#s-name').addEventListener('change',checkDup);$('#s-url').addEventListener('change',checkDup);
+form.addEventListener('submit',async ev=>{
   ev.preventDefault();
-  const f=Object.fromEntries(new FormData(form));
-  const dists=(f.distances||'').split(',').map(s=>parseFloat(s)).filter(n=>n>0);
+  const f=Object.fromEntries(new FormData(form)),org=isOrg(),errs=[];
+  if(f.url&&!/^https?:\/\//i.test(f.url.trim())&&/^[\w-]+(\.[\w-]+)+/.test(f.url.trim())){f.url='https://'+f.url.trim();$('#s-url').value=f.url}
   const miss=[...form.querySelectorAll('[required]')].filter(i=>!i.value.trim()).map(i=>form.querySelector(`label[for=${i.id}]`).firstChild.textContent.trim());
-  const errs=[];
   if(miss.length)errs.push('Please fill: '+miss.join(', ')+'.');
-  if(f.distances&&!dists.length)errs.push('Distances should be numbers in km.');
-  if(f.url&&!/^https?:\/\//i.test(f.url))errs.push('Event website should start with https://');
-  if(f.image&&!/^https?:\/\//i.test(f.image))errs.push('Photo link should start with https://');
-  if(f.end&&f.start&&f.end<f.start)errs.push('Last day is before the race date.');
-  const elev=f.elevationGainM?parseInt(String(f.elevationGainM).replace(/[^0-9]/g,''),10):null;
-  if(f.elevationGainM&&!(elev>0&&elev<15000))errs.push('Elevation gain should be a number of metres.');
-  const cuts=(f.cutoffs||'').split(',').map(s=>s.trim()).filter(Boolean).map(s=>{const m=s.match(/^(?:(\d+(?:\.\d+)?)\s*k?m?\s+)?(\d+(?:\.\d+)?)\s*h(?:rs?|ours?)?\s*(\d{1,2})?$/i);return m?{km:m[1]?+m[1]:null,hours:+m[2]+(m[3]?+m[3]/60:0)}:null});
-  if(cuts.includes(null))errs.push('Write cut-offs like "50K 12h, 100K 28h".');
+  if(f.url&&!/^https?:\/\/\S+\.\S+/i.test(f.url))errs.push('Race website should be a full link, like https://example.com');
+  if(f.contact&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.contact.trim()))errs.push('That email address doesn\'t look right.');
+  let details=null;
+  if(org){
+    const dists=(f.distances||'').split(',').map(s=>parseFloat(s)).filter(n=>n>0);
+    if(f.distances&&!dists.length)errs.push('Distances should be numbers in km.');
+    if(f.image&&!/^https?:\/\//i.test(f.image))errs.push('Photo link should start with https://');
+    if(f.end&&f.start&&f.end<f.start)errs.push('Last day is before the race date.');
+    const elev=f.elevationGainM?parseInt(String(f.elevationGainM).replace(/[^0-9]/g,''),10):null;
+    if(f.elevationGainM&&!(elev>0&&elev<15000))errs.push('Elevation gain should be a number of metres.');
+    const cuts=(f.cutoffs||'').split(',').map(s=>s.trim()).filter(Boolean).map(s=>{const m=s.match(/^(?:(\d+(?:\.\d+)?)\s*k?m?\s+)?(\d+(?:\.\d+)?)\s*h(?:rs?|ours?)?\s*(\d{1,2})?$/i);return m?{km:m[1]?+m[1]:null,hours:+m[2]+(m[3]?+m[3]/60:0)}:null});
+    if(cuts.includes(null))errs.push('Write cut-offs like "50K 12h, 100K 28h".');
+    details={organiser:f.organiser.trim(),terrain:f.terrain,start:f.start,end:f.end||null,city:f.city.trim(),state:f.state.trim(),distancesKm:dists,regClose:f.regClose||null,elevationGainM:elev,cutoffs:cuts,itraPoints:f.itraPoints?+f.itraPoints:null,utmbIndex:f.utmb?'yes':null,qualifiers:new FormData(form).getAll('q'),courseCert:f.cert||null,imageUrl:(f.image||'').trim()||null};
+  }
   $('#err').textContent=errs.join(' ');
-  if(errs.length){$('#out').classList.remove('on');return}
-  const slug=f.name.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-  const rec={id:slug,name:f.name.trim(),organiser:f.organiser.trim(),start:f.start,end:f.end||null,city:f.city.trim(),state:f.state.trim(),terrain:f.terrain,distancesKm:dists,regClose:f.regClose||null,regCloseConfirmed:!!f.regClose,elevationGainM:elev,cutoffs:cuts,itraPoints:f.itraPoints?+f.itraPoints:null,utmbIndex:f.utmb?'yes':null,qualifiers:new FormData(form).getAll('q'),courseCert:f.cert||null,url:f.url.trim(),imageUrl:(f.image||'').trim()||null,status:'pending_review',submittedBy:f.contact.trim(),notes:f.notes.trim()};
-  $('#json').textContent=JSON.stringify(rec,null,2);
-  $('#out').classList.add('on');
+  if(errs.length)return;
+  const body={kind:org?'organiser':'tip',name:f.name.trim(),url:f.url.trim(),contact:(f.contact||'').trim(),note:((org?f.notes:f.tip)||'').trim(),website:f.website,details};
+  const btn=$('#sendBtn');btn.disabled=true;btn.textContent='Sending…';
+  try{
+    const r=await fetch(ALERTS_API+'/submit',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
+    const j=await r.json().catch(()=>({}));
+    if(!r.ok)throw new Error(j.error||'Couldn\'t send that. Please try again.');
+    $('#outT').textContent=org?'We\'ll check the details against your race pages and email you if anything needs a look.':body.contact?'We\'ll check it against the race\'s own pages and drop you a note once it\'s listed.':'We\'ll check it against the race\'s own pages and add it to the calendar if it\'s open for entry.';
+    form.classList.add('sent');$('#out').classList.add('on');$('#out').focus();
+  }catch(e){$('#err').textContent=e.message==='Failed to fetch'?'Couldn\'t reach mynextrun. Check your connection and try again.':e.message}
+  finally{btn.disabled=false;btn.textContent='Send to mynextrun'}
 });
-form.addEventListener('reset',()=>{$('#out').classList.remove('on');$('#err').textContent=''});
-$('#copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('#json').textContent);$('#copy').textContent='Copied'}catch(e){$('#copy').textContent='Select the text above to copy'}});
+$('#again').addEventListener('click',()=>{const m=$('#s-mail').value;form.reset();$('#s-mail').value=m;setOrg(false);$('#dup').hidden=true;$('#err').textContent='';form.classList.remove('sent');$('#out').classList.remove('on');$('#s-name').focus()});
 
 /* deadline alerts: follow a race or the current filters; emails come from the alerts service once confirmed */
 const ALERTS_API='https://ctyiqzlnlyshhavglgvr.supabase.co/functions/v1';
