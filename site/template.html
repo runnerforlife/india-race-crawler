@@ -196,20 +196,9 @@ dialog .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:4px}
 .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:20;background:var(--board);color:#f3f3f4;padding:14px 20px;border-radius:12px;font-weight:500;max-width:calc(100% - 32px);box-shadow:0 8px 30px rgba(0,0,0,.25)}
 .toast[hidden]{display:none}
 .empty{padding:40px 0;color:var(--mut);font-size:17px}
-.cal{margin-bottom:28px}
-.calhead{display:flex;align-items:center;gap:12px;margin-bottom:10px}
-.calhead h2{font-size:30px;font-weight:800;flex:1}
 .nav{min-width:44px;min-height:44px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 20px Barlow,sans-serif;cursor:pointer}
 .nav:disabled{opacity:.3;cursor:default}
-.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border-top:2px solid var(--ink);border-left:1px solid var(--line)}
-.dow{font:600 14px "Barlow Condensed",sans-serif;color:var(--mut);padding:6px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
-.day{min-height:104px;padding:6px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
-.day.out,.day.past{background:var(--soft);color:var(--mut)}
-.day.today{box-shadow:inset 0 0 0 2px var(--ink)}
 .dn{font:800 18px "Barlow Condensed",sans-serif}
-.ce{display:block;margin-top:4px;font-size:13px;line-height:1.25;padding:3px 6px;border-radius:4px;text-decoration:none;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;background:var(--trailbg);color:var(--trail);font-weight:600}
-.ce.road{background:var(--roadbg);color:var(--road)}
-.ce.hot{box-shadow:inset 3px 0 0 var(--acc)}
 .sub{background:var(--board);color:#eef0ea}
 .subgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:40px}
 .sub h2{font-size:clamp(30px,4vw,44px);font-weight:800}
@@ -253,7 +242,7 @@ footer{padding:24px max(5vw,16px) 40px;font-size:14px;color:var(--mut)}
 .wk{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
 .wk .wl{font-family:"Barlow Condensed",sans-serif;line-height:1.05}.wk .wl b{display:block;font-size:22px;font-weight:800}.wk .wl span{font:500 13px Barlow,sans-serif;color:var(--mut)}
 .strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;scrollbar-width:thin}
-.mini{flex:0 0 208px;scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;cursor:pointer;text-align:left;font:inherit;color:inherit;padding:0}
+.mini{flex:0 0 220px;scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;cursor:pointer;display:flex;flex-direction:column}
 .mini:hover{border-color:var(--mut)}
 .mini .th{border:0;border-radius:0}
 .mini .b{padding:9px 11px 11px}
@@ -261,21 +250,12 @@ footer{padding:24px max(5vw,16px) 40px;font-size:14px;color:var(--mut)}
 .mini .m{font-size:13px;color:var(--mut);margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .mini .k{display:flex;justify-content:space-between;gap:6px;margin-top:7px;font-size:12px;font-weight:600}
 .mini.trail .k .t{color:var(--trail)}.mini.road .k .t{color:var(--road)}
-.mini.hot .k .c{color:var(--acc)}.mini .k .c{color:var(--mut)}
-.cg{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;padding-top:16px}
-.gc{position:relative;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;cursor:pointer;display:flex;flex-direction:column}
-.gc:hover{border-color:var(--mut)}
-.gc .th{border:0;border-radius:0}
-.gc .pill{position:absolute;right:10px;top:10px;background:rgba(18,34,28,.88);color:#eef0ea;border-radius:8px;padding:5px 8px;font-family:"Barlow Condensed",sans-serif;line-height:1;text-align:center}
-.gc .pill b{display:block;font-size:22px;font-weight:800}.gc .pill span{font-size:11px;text-transform:uppercase;letter-spacing:.05em}
-.gc .b{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
-.gc h3{font-size:20px;font-weight:800}
-.gc .m{font-size:14px;color:var(--mut)}
-.gc .tags{margin:0}.gc .tg{font-size:12px;padding:5px 8px}
-.gc.trail .tg{background:var(--trailbg);border-color:transparent}.gc.road .tg{background:var(--roadbg);border-color:transparent}
-.gc .cl{margin-top:auto;padding-top:8px;border-top:1px solid var(--line);font-size:13px;color:var(--mut);display:flex;justify-content:space-between}
-.gc.hot .cl b{color:var(--acc)}.gc .cl b{color:var(--ink);font-weight:600}
-.gc.trail .ty{color:var(--trail)}.gc.road .ty{color:var(--road)}.ty{font:600 12px Barlow,sans-serif;text-transform:uppercase;letter-spacing:.05em}
+.mini .ft{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:auto;padding:8px 11px 10px;border-top:1px solid var(--line);font-size:12px;line-height:1.25;color:var(--mut)}
+.mini .ft b{display:block;font-weight:600;color:var(--ink);font-size:13px}.mini.hot .ft b{color:var(--acc)}
+.mini .ft a{flex:none;font-weight:600;color:var(--ink);text-decoration:none;padding:8px 0}.mini .ft a:hover{text-decoration:underline}
+.wl .sn{display:flex;gap:6px;margin-top:10px}.wl .sn button{min-width:40px;min-height:40px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 18px Barlow,sans-serif;cursor:pointer}.wl .sn[hidden]{display:none}
+#ftog{display:none}
+.det-fol{margin-top:12px}
 .yr{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:22px}
 .yr .yh{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px}.yr .yh h2{font-size:26px;font-weight:800}.yr .yh span{font-size:14px;color:var(--mut)}
 .yrow{display:grid;grid-template-columns:64px repeat(31,minmax(0,1fr)) 40px;gap:3px;align-items:center;margin-bottom:3px}
@@ -293,6 +273,7 @@ footer{padding:24px max(5vw,16px) 40px;font-size:14px;color:var(--mut)}
 .yrow .ml.sel{text-decoration:underline;text-underline-offset:4px}
 .dhd{display:grid;grid-template-columns:64px repeat(31,minmax(0,1fr)) 40px;gap:3px;font-size:11px;color:var(--mut);text-align:center;margin-bottom:4px}
 .ykey{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--mut);margin-top:10px}.ykey i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+@media(max-width:600px){#ftog{display:inline-flex;align-items:center;gap:6px}.bar:not(.open) .grp:not(.views),.bar:not(.open) #alertBtn{display:none}.bar .wrap{gap:8px 10px}.search{flex-basis:100%}.mini{flex-basis:200px}.wl .sn{display:none}.wk .wl{display:flex;align-items:baseline;gap:10px}}
 @media(max-width:760px){.ag{grid-template-columns:44px minmax(0,1fr) 20px;row-gap:6px}.ag .th,.ag .tags{display:none}.ag .cl{grid-column:2}.ag .ar{grid-row:1;grid-column:3}.wk{grid-template-columns:minmax(0,1fr)}.yrow,.dhd{grid-template-columns:40px repeat(31,minmax(0,1fr)) 24px;gap:1px}.hc{height:20px}}
 @media(max-width:980px){.ev{grid-template-columns:140px 52px minmax(0,1fr)}.side{grid-column:3;flex-direction:row;flex-wrap:wrap;align-items:center;gap:12px}}
 @media(max-width:860px){.subgrid{grid-template-columns:minmax(0,1fr)}.months{grid-template-columns:repeat(6,minmax(0,1fr))}}
@@ -325,6 +306,7 @@ footer{padding:24px max(5vw,16px) 40px;font-size:14px;color:var(--mut)}
     <div class="grp" id="more" hidden><span>Race</span></div>
     <div class="grp" id="reg"><span>Registration</span></div>
     <button class="chip alert" type="button" id="alertBtn" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a4.5 4.5 0 0 0-4.5 4.5v3L2 11.5h12L12.5 9V6A4.5 4.5 0 0 0 8 1.5zM6.3 13a1.8 1.8 0 0 0 3.4 0" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linejoin="round"/></svg>Email me new races like these</button>
+    <button class="chip" type="button" id="ftog" aria-expanded="false">Filters</button>
     <div class="grp views" id="views"></div>
   </div>
 </div>
@@ -332,7 +314,6 @@ footer{padding:24px max(5vw,16px) 40px;font-size:14px;color:var(--mut)}
 <main class="band">
   <div class="wrap">
     <p class="note">Preview with real races from public listings, last crawled 6 Dec 2026. Only races you can still enter are listed: races that have started or whose entries have closed drop off automatically. Where an organiser hasn't published a closing date we estimate one. Elevation, cut-offs, ITRA points and qualifiers appear only where the race's own pages state them. Race scores come from public signals checked by our weekly crawl and appear once a race has enough evidence (<a href="#faq">what the score means</a>). Always confirm on the race's website.</p>
-    <div id="cal"></div>
     <div id="list"></div>
   </div>
 </main>
@@ -450,8 +431,8 @@ const events=[...seen.values()].map(e=>{
 const DIST=[['10','Up to 10K',d=>d<=10],['21','Half',d=>d>10&&d<=25],['42','Marathon',d=>d>25&&d<=45],['50','Ultra 50K+',d=>d>45&&d<100],['100','100K+',d=>d>=100&&d<160],['161','100 mi+',d=>d>=160]];
 /* race details from the crawler: only shown and filterable where a race's pages state them */
 const MORE=[['climb','1,000 m+ climb',e=>e.elevationGainM>=1000],['itra','ITRA points',e=>e.itraPoints>0],['utmb','UTMB Index',e=>!!e.utmbIndex],['comrades','Comrades qualifier',e=>(e.qualifiers||[]).includes('comrades')],['boston','Boston qualifier',e=>(e.qualifiers||[]).includes('boston')]];
-const st={q:'',terrain:'all',dist:new Set(),more:new Set(),reg:'all',view:'list',calM:new Date(today.getFullYear(),today.getMonth(),1)};
-st.view='agenda';try{const v=new URLSearchParams(location.search).get('view');if(v)st.view=v}catch(e){}
+const st={q:'',terrain:'all',dist:new Set(),more:new Set(),reg:'all',view:'weekends',ysel:null};
+try{const v=localStorage.getItem('mnr-view');st.view=v==='cal'||v==='year'?'year':'weekends'}catch(e){}
 
 const chips=(id,items,isOn,on)=>{const g=$(id);g.querySelectorAll('button').forEach(b=>b.remove());items.forEach(([k,l])=>{const b=document.createElement('button');b.className='chip';b.type='button';b.dataset.k=k;b.textContent=l;b.setAttribute('aria-pressed',isOn(k));b.onclick=()=>{on(k);render()};g.appendChild(b)})};
 const drawChips=()=>{
@@ -462,7 +443,7 @@ const drawChips=()=>{
   chips('#more',avail.map(([k,l])=>[k,l]),k=>st.more.has(k),k=>st.more.has(k)?st.more.delete(k):st.more.add(k));
   avail.forEach(([k,,n])=>{const b=$('#more').querySelector(`[data-k="${k}"]`);b.insertAdjacentHTML('beforeend',`<small>${n}</small>`);b.setAttribute('aria-label',`${b.firstChild.textContent}, ${n} race${n>1?'s':''}`)});
   chips('#reg',[['all','All open'],['hot','Closing in 2 weeks']],k=>st.reg===k,k=>st.reg=k);
-  chips('#views',[['agenda','A · Agenda'],['weekends','B · Weekends'],['grid','C · Grid'],['year','D · Year'],['list','Now: List'],['cal','Now: Month']],k=>st.view===k,k=>{st.view=k;try{localStorage.setItem('mnr-view',k)}catch(e){}});
+  chips('#views',[['weekends','Weekends'],['year','Year']],k=>st.view===k,k=>{st.view=k;try{localStorage.setItem('mnr-view',k)}catch(e){}});
 };
 
 const match=e=>{
@@ -705,7 +686,7 @@ ${SG.filter(([k])=>s.groups[k]).map(([k,l,w])=>groupHtml(k,l,w,s.groups[k],e)).j
 <div class="later"><b>Runners will take over.</b> Once 10 finishers of an edition rate the race, their rating replaces this score.</div>`};
 const detailHtml=e=>`<div class="shin"><div class="facts">${thumb(e)}<h3 id="raceT">${esc(e.name)}</h3>
 <dl class="kv"><dt>Date</dt><dd>${esc(fmtD(e.start))}${e.en>e.s?' to '+esc(fmtD(e.end)):''}</dd><dt>Place</dt><dd>${esc([e.city,e.state].filter(Boolean).join(', ')||'To be announced')}</dd>${e.organiser?`<dt>Organiser</dt><dd>${esc(e.organiser)}</dd>`:''}<dt>Terrain</dt><dd>${e.terrain==='trail'?'Trail':'Road'}</dd><dt>Distances</dt><dd>${esc(e.distancesKm.map(km).join(', ')||'Not published')}</dd><dt>Entries</dt><dd>${e.est?'Open, closing date not published':'Open until '+esc(fmtD(e.regClose))}</dd>${e.priceFromInr?`<dt>Entry from</dt><dd>₹${esc(Math.round(Number(e.priceFromInr)).toLocaleString('en-IN'))}</dd>`:''}</dl>
-${spec(e,true)}<div class="links" style="margin-top:16px"><a class="go" href="${esc(safeUrl(e.url))}" target="_blank" rel="noopener">Race website ↗</a>${e.regUrl&&e.regUrl!==e.url?`<a class="go alt" href="${esc(safeUrl(e.regUrl))}" target="_blank" rel="noopener">Register ↗</a>`:''}</div></div>
+${spec(e,true)}<div class="links" style="margin-top:16px"><a class="go" href="${esc(safeUrl(e.url))}" target="_blank" rel="noopener">Race website ↗</a>${e.regUrl&&e.regUrl!==e.url?`<a class="go alt" href="${esc(safeUrl(e.regUrl))}" target="_blank" rel="noopener">Register ↗</a>`:''}</div><button class="fol det-fol" type="button" data-id="${esc(e.id)}">${BELL}Remind me before entries close</button></div>
 <div>${scoreHtml(e)}</div></div>`;
 const race=$('#race');
 const openRace=id=>{const e=events.find(x=>x.id===id);if(!e)return;$('#raceB').innerHTML=detailHtml(e);
@@ -715,7 +696,7 @@ const closeRace=()=>{if(race.open)race.close()};
 race.addEventListener('close',()=>{if(location.hash.startsWith('#race-'))history.replaceState(null,'',location.pathname+location.search)});
 $('#raceX').addEventListener('click',closeRace);
 race.addEventListener('click',ev=>{if(ev.target===race)closeRace()});
-$('#list').addEventListener('click',ev=>{const y=ev.target.closest('[data-ysel]');if(y){ev.preventDefault();st.ysel=y.dataset.ysel||null;render();return}const b=ev.target.closest('[data-race]');if(b)openRace(b.dataset.race)});
+$('#list').addEventListener('click',ev=>{if(ev.target.closest('a[target]'))return;const n=ev.target.closest('[data-sn]');if(n){const sw=n.closest('.wk').querySelector('.strip');sw.scrollBy({left:+n.dataset.sn*sw.clientWidth*.8,behavior:'smooth'});return}const y=ev.target.closest('[data-ysel]');if(y){ev.preventDefault();st.ysel=y.dataset.ysel||null;render();return}const b=ev.target.closest('[data-race]');if(b)openRace(b.dataset.race)});
 const info=$('#info');
 const openInfo=()=>{if(info.showModal)info.showModal();else info.setAttribute('open','')};
 document.addEventListener('click',ev=>{if(ev.target.closest('[data-info]')){ev.stopPropagation();openInfo()}},true);
@@ -726,17 +707,6 @@ const fromHash=()=>{const m=location.hash.match(/^#race-([\w-]+)$/);if(m)openRac
 window.addEventListener('hashchange',fromHash);
 const BELL='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a4.5 4.5 0 0 0-4.5 4.5v3L2 11.5h12L12.5 9V6A4.5 4.5 0 0 0 8 1.5zM6.3 13a1.8 1.8 0 0 0 3.4 0" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linejoin="round"/></svg>';
 const PIN='<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1a4.5 4.5 0 0 0-4.5 4.5C2.5 9 7 13 7 13s4.5-4 4.5-7.5A4.5 4.5 0 0 0 7 1zm0 6.2A1.7 1.7 0 1 1 7 3.8a1.7 1.7 0 0 1 0 3.4z" fill="currentColor"/></svg>';
-const card=e=>`<article class="ev ${e.terrain}">
-${thumb(e)}
-<div class="dt"><b>${e.s.getDate()}</b><span>${esc(dateTxt(e))}</span></div>
-<div><div class="ter">${ICON[e.terrain]}${e.terrain==='trail'?'Trail race':'Road race'}${e.terrain==='trail'&&e.elevationGainM>0?`<span class="climb">${SI.up}${esc(Math.round(e.elevationGainM).toLocaleString('en-IN'))} m climb</span>`:''}</div><h3>${esc(e.name)}</h3>
-<div class="loc">${PIN}${esc([e.city,e.state].filter(Boolean).join(', ')||'Location to be announced')}</div>
-${e.organiser?`<div class="org">by ${esc(e.organiser)}</div>`:''}
-<div class="tags" aria-label="Distances">${e.distancesKm.map(d=>`<span class="tg">${esc(km(d))}</span>`).join('')}</div>
-${spec(e)}
-${chip(e)}${e.score&&e.score.v!=null?'<button class="wq" type="button" data-info>What\'s this?</button>':''}
-${e.priceFromInr?`<div class="price">Entry from ₹${esc(Math.round(Number(e.priceFromInr)).toLocaleString('en-IN'))}</div>`:''}</div>
-<div class="side">${regHtml(e)}<div class="links"><a class="go" href="${esc(safeUrl(e.url))}" target="_blank" rel="noopener">Race website ↗</a>${e.regUrl&&e.regUrl!==e.url?`<a class="go alt" href="${esc(safeUrl(e.regUrl))}" target="_blank" rel="noopener">Register ↗</a>`:''}</div><button class="dl" type="button" data-race="${esc(e.id)}">Race detail</button><button class="fol" type="button" data-id="${esc(e.id)}">${BELL}Remind me before entries close</button></div></article>`;
 
 const filterNow=()=>{const f={};if(st.terrain!=='all')f.terrain=st.terrain;if(st.dist.size)f.dist=[...st.dist];if(st.more.size)f.more=[...st.more];if(st.q)f.q=st.q;return Object.keys(f).length?f:null};
 const filterText=f=>[f.terrain&&(f.terrain==='trail'?'Trail':'Road'),f.dist&&f.dist.map(k=>DIST.find(d=>d[0]===k)[1]).join(' or '),f.more&&f.more.map(k=>MORE.find(d=>d[0]===k)[1]).join(', '),f.q&&'“'+f.q+'”'].filter(Boolean).join(' · ');
@@ -747,18 +717,10 @@ const render=()=>{
   const groups=new Map();
   list.forEach(e=>{const k=e.s.getFullYear()*12+e.s.getMonth();if(!groups.has(k))groups.set(k,[]);groups.get(k).push(e)});
   setBarH();
-  if(VIEWS[st.view]){$('#cal').innerHTML='';$('#list').innerHTML=VIEWS[st.view](list)||'<p class="empty">No races match these filters.</p>';return}
-  if(st.view==='cal'){
-    $('#cal').innerHTML=calHtml(list);
-    const k=st.calM.getFullYear()*12+st.calM.getMonth();
-    const es=groups.get(k)||[];
-    $('#list').innerHTML=es.length?es.map(card).join(''):'<p class="empty">No races match in this month.</p>';
-    $('#prev').onclick=()=>{st.calM=new Date(st.calM.getFullYear(),st.calM.getMonth()-1,1);render()};
-    $('#next').onclick=()=>{st.calM=new Date(st.calM.getFullYear(),st.calM.getMonth()+1,1);render()};
-  }else{
-    $('#cal').innerHTML='';
-    $('#list').innerHTML=[...groups].map(([k,es])=>`<section class="month" id="m${k}"><h2>${MONL[k%12]} ${Math.floor(k/12)}<small>${es.length} race${es.length>1?'s':''}</small></h2>${es.map(card).join('')}</section>`).join('')||'<p class="empty">No races match these filters. Try clearing a distance or terrain.</p>';
-  }
+  const fn=st.view==='year'?yearHtml:weekendsHtml;
+  $('#list').innerHTML=fn(list)||'<p class="empty">No races match these filters. Try clearing a distance or terrain.</p>';
+  document.querySelectorAll('.strip').forEach(sw=>{const n=sw.parentNode.querySelector('.sn');if(n)n.hidden=sw.scrollWidth<=sw.clientWidth+4});
+  const fc=[st.terrain!=='all',st.reg!=='all'].filter(Boolean).length+st.dist.size+st.more.size;$('#ftog').textContent=fc?'Filters · '+fc:'Filters';
 };
 
 /* ---- view options preview: A agenda, B weekends, C grid, D year ---- */
@@ -770,8 +732,7 @@ const tagsH=(e,n)=>{const d=e.distancesKm,s=d.slice(0,n).map(x=>`<span class="tg
 const agRow=e=>`<div class="ag ${e.terrain}${e.st==='hot'?' hot':''}" data-race="${esc(e.id)}" role="button" tabindex="0"><div class="d"><b>${e.s.getDate()}</b><span>${DOW[e.s.getDay()]}${e.en>e.s?'+':''}</span></div>${thumb(e)}<div><h3>${esc(e.name)}</h3><div class="m"><span class="t">${ICON[e.terrain]} ${e.terrain==='trail'?'Trail':'Road'}</span>· ${esc(loc(e))}${e.elevationGainM>0?' · '+esc(Math.round(e.elevationGainM).toLocaleString('en-IN'))+' m climb':''}</div></div>${tagsH(e,4)}<div class="cl"><b>${esc(closeTxt(e))}</b>${esc(e.st==='hot'?(e.est?'Estimate':fmt(e.close)):closeSub(e))}</div><span class="ar">›</span></div>`;
 const byMonth=list=>{const g=new Map();list.forEach(e=>{const k=e.s.getFullYear()*12+e.s.getMonth();if(!g.has(k))g.set(k,[]);g.get(k).push(e)});return g};
 const mh=(k,n)=>`<h2 class="vh" id="m${k}">${MONL[k%12]} ${Math.floor(k/12)}<small>${n} race${n>1?'s':''}</small></h2>`;
-const agendaHtml=list=>[...byMonth(list)].map(([k,es])=>`<section class="vsec">${mh(k,es.length)}${es.map(agRow).join('')}</section>`).join('');
-const mini=e=>`<button class="mini ${e.terrain}${e.st==='hot'?' hot':''}" type="button" data-race="${esc(e.id)}">${thumb(e)}<div class="b"><h3>${esc(e.name)}</h3><div class="m">${DOW[e.s.getDay()]} ${e.s.getDate()} · ${esc(loc(e))}</div><div class="k"><span class="t">${esc(e.distancesKm.map(km).slice(0,3).join(' · ')||(e.terrain==='trail'?'Trail':'Road'))}</span><span class="c">${e.st==='hot'?esc(e.left?e.left+'d to enter':'Last day to enter'):''}</span></div></div></button>`;
+const mini=e=>`<article class="mini ${e.terrain}${e.st==='hot'?' hot':''}" data-race="${esc(e.id)}" tabindex="0" role="button" aria-label="${esc(e.name)}, race detail">${thumb(e)}<div class="b"><h3>${esc(e.name)}</h3><div class="m">${DOW[e.s.getDay()]} ${e.s.getDate()}${e.en>e.s?(e.en.getMonth()===e.s.getMonth()?'–'+e.en.getDate():' '+MON[e.s.getMonth()]+' – '+e.en.getDate())+' '+MON[e.en.getMonth()]:' '+MON[e.s.getMonth()]} · ${esc(loc(e))}</div><div class="k"><span class="t">${esc(e.distancesKm.map(km).slice(0,4).join(' · ')||(e.terrain==='trail'?'Trail':'Road'))}</span></div></div><div class="ft"><span><b>${esc(e.st==='hot'?(e.left?'Closes in '+e.left+' day'+(e.left>1?'s':''):'Last day to enter'):e.est?'Entries open':'Entries close '+fmt(e.close))}</b>${esc(e.est?'Close date not published':e.st==='hot'?fmt(e.close):'')}</span><a href="${esc(safeUrl(e.url))}" target="_blank" rel="noopener">Website ↗</a></div></article>`;
 const weekendsHtml=list=>{
   const wk=new Map();
   list.forEach(e=>{const m=new Date(e.s);m.setDate(m.getDate()-((m.getDay()+6)%7));const k=+m;if(!wk.has(k))wk.set(k,[]);wk.get(k).push(e)});
@@ -779,10 +740,8 @@ const weekendsHtml=list=>{
   [...wk].forEach(([k,es])=>{const sat=new Date(k+5*DAY),sun=new Date(k+6*DAY);const mk=sat.getFullYear()*12+sat.getMonth();
     if(mk!==lastM){if(lastM>=0)out+='</section>';const n=list.filter(e=>{const m=new Date(e.s);m.setDate(m.getDate()-((m.getDay()+6)%7)+5);return m.getFullYear()*12+m.getMonth()===mk}).length;out+=`<section class="vsec">${mh(mk,n)}`;lastM=mk}
     const wd=es.filter(e=>e.s.getDay()%6!==0).length;
-    out+=`<div class="wk"><div class="wl"><b>${sat.getDate()}–${sun.getDate()} ${MON[sun.getMonth()]}</b><span>${es.length} race${es.length>1?'s':''}${wd?' · '+wd+' midweek':''}</span></div><div class="strip">${es.map(mini).join('')}</div></div>`});
+    out+=`<div class="wk"><div class="wl"><b>${sat.getDate()}–${sun.getDate()} ${MON[sun.getMonth()]}</b><span>${es.length} race${es.length>1?'s':''}${wd?' · '+wd+' midweek':''}</span><div class="sn" hidden><button type="button" data-sn="-1" aria-label="Earlier races this weekend">‹</button><button type="button" data-sn="1" aria-label="More races this weekend">›</button></div></div><div class="strip">${es.map(mini).join('')}</div></div>`});
   return out+(out?'</section>':'')};
-const gcard=e=>`<article class="gc ${e.terrain}${e.st==='hot'?' hot':''}" data-race="${esc(e.id)}">${thumb(e)}<div class="pill"><b>${e.s.getDate()}</b><span>${MON[e.s.getMonth()]}</span></div><div class="b"><span class="ty">${e.terrain==='trail'?'Trail':'Road'}${e.elevationGainM>0?' · '+esc(Math.round(e.elevationGainM).toLocaleString('en-IN'))+' m':''}</span><h3>${esc(e.name)}</h3><div class="m">${esc(loc(e))}</div>${tagsH(e,4)}<div class="cl"><b>${esc(closeTxt(e))}</b><span>${e.st!=='hot'&&e.est?'Date not published':''}</span></div></div></article>`;
-const gridHtml=list=>[...byMonth(list)].map(([k,es])=>`<section class="vsec">${mh(k,es.length)}<div class="cg">${es.map(gcard).join('')}</div></section>`).join('');
 const yearHtml=list=>{
   let rows='';
   for(let i=0;i<12;i++){const m=new Date(today.getFullYear(),today.getMonth()+i,1),y=m.getFullYear(),mo=m.getMonth(),dim=new Date(y,mo+1,0).getDate(),mk=y*12+mo;
@@ -797,24 +756,8 @@ const yearHtml=list=>{
   else if(st.ysel&&st.ysel[0]==='m'){const k=+st.ysel.slice(1);sel=list.filter(e=>e.s.getFullYear()*12+e.s.getMonth()===k);title=MONL[k%12]+' '+Math.floor(k/12)}
   else{const lim=new Date(today.getTime()+30*DAY);sel=list.filter(e=>e.s<=lim);title='Next 30 days'}
   return`<div class="yr"><div class="yh"><h2>The year ahead</h2><span>Tap a day or a month</span></div>${hd}${rows}<div class="ykey"><span><i style="background:var(--trail)"></i>Trail</span><span><i style="background:var(--road)"></i>Road</span><span><i style="box-shadow:inset 0 0 0 2px var(--acc)"></i>Entries closing in 2 weeks</span><span><i style="background:color-mix(in srgb,var(--soft) 60%,var(--line))"></i>Weekend</span></div></div><section class="vsec"><h2 class="vh">${esc(title)}<small>${sel.length} race${sel.length===1?'':'s'}${st.ysel?' · <a href="#" data-ysel="">Show next 30 days</a>':''}</small></h2>${sel.map(agRow).join('')||'<p class="empty">No races match.</p>'}</section>`};
-const VIEWS={agenda:agendaHtml,weekends:weekendsHtml,grid:gridHtml,year:yearHtml};
 const setBarH=()=>document.documentElement.style.setProperty('--barh',$('.bar').offsetHeight+'px');
 addEventListener('resize',setBarH);
-const calHtml=list=>{
-  const m=st.calM,y=m.getFullYear(),mo=m.getMonth();
-  const first=new Date(y,mo,1),off=(first.getDay()+6)%7;
-  const start=new Date(y,mo,1-off);
-  const atStart=y===today.getFullYear()&&mo===today.getMonth();
-  let cells='';
-  for(let i=0;i<42;i++){
-    const d=new Date(start.getFullYear(),start.getMonth(),start.getDate()+i);
-    if(i>=35&&d.getMonth()!==mo)break;
-    const es=d<today?[]:list.filter(e=>d>=e.s&&d<=e.en);
-    cells+=`<div class="day${d.getMonth()!==mo?' out':''}${d<today?' past':''}${+d===+today?' today':''}"><div class="dn">${d.getDate()}</div>${es.map(e=>`<a class="ce ${e.terrain}${e.st==='hot'?' hot':''}" href="${esc(safeUrl(e.url))}" target="_blank" rel="noopener" title="${esc(e.name)}">${esc(e.name)}</a>`).join('')}</div>`;
-  }
-  return`<div class="cal"><div class="calhead"><button class="nav" id="prev" aria-label="Previous month"${atStart?' disabled':''}>‹</button><h2>${MONL[mo]} ${y}</h2><button class="nav" id="next" aria-label="Next month">›</button></div>
-<div class="grid">${['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].map(d=>`<div class="dow">${d}</div>`).join('')}${cells}</div></div>`;
-};
 
 /* banner: tally and month tiles */
 const trailN=events.filter(e=>e.terrain==='trail').length;
@@ -828,9 +771,11 @@ $('#months').innerHTML=months.map((m,i)=>{
 }).join('');
 $('#months').addEventListener('click',ev=>{
   const b=ev.target.closest('.mo');if(!b)return;const k=+b.dataset.k;
-  if(st.view==='cal'){st.calM=new Date(Math.floor(k/12),k%12,1);render();$('#cal').scrollIntoView({behavior:'smooth'});return}
+  if(st.view==='year'){st.ysel='m'+k;render();$('#list').scrollIntoView({behavior:'smooth'});return}
   const t=document.getElementById('m'+k);if(t)t.scrollIntoView({behavior:'smooth'});
 });
+$('#list').addEventListener('keydown',ev=>{const b=ev.target.closest('[data-race][role=button]');if(b&&ev.target===b&&(ev.key==='Enter'||ev.key===' ')){ev.preventDefault();b.click()}});
+$('#ftog').addEventListener('click',()=>{const o=$('.bar').classList.toggle('open');$('#ftog').setAttribute('aria-expanded',o);setBarH()});
 $('#q').addEventListener('input',e=>{st.q=e.target.value.trim();render()});
 
 /* submission form */
@@ -867,7 +812,7 @@ const toast=t=>{const el=$('#toast');el.textContent=t;el.hidden=false;clearTimeo
 const openDlg=(p,title,desc)=>{pending=p;$('#dlgT').textContent=title;$('#dlgD').innerHTML=desc;$('#dlgM').textContent='';$('#dlgM').className='msg';$('#dlgS').disabled=false;
   try{$('#dlgE').value=localStorage.getItem('mnr-email')||''}catch(e){}
   if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','');$('#dlgE').focus()};
-$('#list').addEventListener('click',ev=>{const b=ev.target.closest('.fol');if(!b)return;const e=events.find(x=>x.id===b.dataset.id);if(!e)return;
+document.addEventListener('click',ev=>{const b=ev.target.closest('.fol');if(!b)return;const e=events.find(x=>x.id===b.dataset.id);if(!e)return;
   openDlg({race:{id:e.id}},'Remind me',`<span class="what">${esc(e.name)}</span><br>${e.est?'The organiser hasn\'t published a closing date yet. We\'ll email you a week before and the day before it closes, once they do.':'We\'ll email you a week before entries close on '+esc(fmt(e.close))+', and again the day before.'}`)});
 $('#alertBtn').addEventListener('click',()=>{const f=filterNow();if(!f)return;
   openDlg({filter:f},'Email me new races',`<span class="what">${esc(filterText(f))}</span><br>We'll email you when a new race matches, and a week before entries close for races that match.`)});
