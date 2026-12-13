@@ -108,6 +108,11 @@ Alerts run on Supabase (free tier, project `mynextrun`), code in `supabase/`:
 
 - `follow` (POST): a runner follows a race, or the current filters. New addresses get one confirmation email first.
 - `manage` (GET): confirm, unfollow and unsubscribe links from emails, plus one-click unsubscribe.
+- `submit` (POST): the "Know a race we're missing?" form. Runners send just a race name and website (a tip);
+  organisers can open "I'm the organiser" and send full details. Each one lands in the `race_submissions` table
+  (status `pending`) for review, and is emailed to the review inbox (`REVIEW_EMAIL` secret, or `app_config`
+  key `review_email`, else `GMAIL_USER`) once mail is set up. 10 an hour per visitor; a hidden field catches bots.
+  Table: `supabase/migrations/20261213_race_submissions.sql`.
 - `send-alerts`: called daily at 08:00 India time by `pg_cron`. Followed race: an email a week before its
   published closing date and the day before. Followed filters: races that newly match, and matching races
   closing within a week. `sent_alerts` makes sure each alert goes out once.
