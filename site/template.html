@@ -231,6 +231,69 @@ textarea{min-height:88px;resize:vertical}
 pre{overflow-x:auto;background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:12px;font-size:13px;margin:0 0 10px}
 .err{color:var(--acc);font-size:14px;grid-column:1/-1;margin:0}
 footer{padding:24px max(5vw,16px) 40px;font-size:14px;color:var(--mut)}
+/* ---- view options preview ---- */
+.vh{position:sticky;top:var(--barh,72px);z-index:3;background:var(--bg);display:flex;justify-content:space-between;align-items:baseline;font:800 26px/1 "Barlow Condensed",sans-serif;padding:14px 0 8px;border-bottom:2px solid var(--ink);margin:0}
+.vh small{font:500 14px Barlow,sans-serif;color:var(--mut)}
+.vsec{margin-bottom:32px}
+.ag{display:grid;grid-template-columns:52px 72px minmax(0,1fr) auto 150px 20px;gap:0 16px;align-items:center;padding:10px 6px;border-bottom:1px solid var(--line);cursor:pointer;border-radius:6px}
+.ag:hover{background:var(--soft)}
+.ag .d{font-family:"Barlow Condensed",sans-serif;line-height:1;text-align:center}
+.ag .d b{display:block;font-size:26px;font-weight:800}.ag .d span{font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
+.ag .th{aspect-ratio:16/10;border-radius:5px}
+.ag h3{font-size:19px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ag .m{font-size:14px;color:var(--mut);display:flex;gap:8px;align-items:center;white-space:nowrap;overflow:hidden}
+.ag .m svg{width:12px;height:12px}
+.ag.trail .m .t{color:var(--trail)}.ag.road .m .t{color:var(--road)}
+.ag .tags{margin:0;flex-wrap:nowrap}
+.ag .tg{padding:5px 8px;font-size:12px}
+.ag.trail .tg{background:var(--trailbg);border-color:transparent}.ag.road .tg{background:var(--roadbg);border-color:transparent}
+.ag .cl{font-size:13px;line-height:1.3;color:var(--mut)}.ag .cl b{display:block;color:var(--ink);font-weight:600;font-size:14px}
+.ag.hot .cl b{color:var(--acc)}
+.ag .ar{color:var(--mut);font-size:18px}
+.wk{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.wk .wl{font-family:"Barlow Condensed",sans-serif;line-height:1.05}.wk .wl b{display:block;font-size:22px;font-weight:800}.wk .wl span{font:500 13px Barlow,sans-serif;color:var(--mut)}
+.strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;scrollbar-width:thin}
+.mini{flex:0 0 208px;scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;cursor:pointer;text-align:left;font:inherit;color:inherit;padding:0}
+.mini:hover{border-color:var(--mut)}
+.mini .th{border:0;border-radius:0}
+.mini .b{padding:9px 11px 11px}
+.mini h3{font-size:17px;font-weight:800;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.1em}
+.mini .m{font-size:13px;color:var(--mut);margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mini .k{display:flex;justify-content:space-between;gap:6px;margin-top:7px;font-size:12px;font-weight:600}
+.mini.trail .k .t{color:var(--trail)}.mini.road .k .t{color:var(--road)}
+.mini.hot .k .c{color:var(--acc)}.mini .k .c{color:var(--mut)}
+.cg{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;padding-top:16px}
+.gc{position:relative;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;cursor:pointer;display:flex;flex-direction:column}
+.gc:hover{border-color:var(--mut)}
+.gc .th{border:0;border-radius:0}
+.gc .pill{position:absolute;right:10px;top:10px;background:rgba(18,34,28,.88);color:#eef0ea;border-radius:8px;padding:5px 8px;font-family:"Barlow Condensed",sans-serif;line-height:1;text-align:center}
+.gc .pill b{display:block;font-size:22px;font-weight:800}.gc .pill span{font-size:11px;text-transform:uppercase;letter-spacing:.05em}
+.gc .b{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.gc h3{font-size:20px;font-weight:800}
+.gc .m{font-size:14px;color:var(--mut)}
+.gc .tags{margin:0}.gc .tg{font-size:12px;padding:5px 8px}
+.gc.trail .tg{background:var(--trailbg);border-color:transparent}.gc.road .tg{background:var(--roadbg);border-color:transparent}
+.gc .cl{margin-top:auto;padding-top:8px;border-top:1px solid var(--line);font-size:13px;color:var(--mut);display:flex;justify-content:space-between}
+.gc.hot .cl b{color:var(--acc)}.gc .cl b{color:var(--ink);font-weight:600}
+.gc.trail .ty{color:var(--trail)}.gc.road .ty{color:var(--road)}.ty{font:600 12px Barlow,sans-serif;text-transform:uppercase;letter-spacing:.05em}
+.yr{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:22px}
+.yr .yh{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px}.yr .yh h2{font-size:26px;font-weight:800}.yr .yh span{font-size:14px;color:var(--mut)}
+.yrow{display:grid;grid-template-columns:64px repeat(31,minmax(0,1fr)) 40px;gap:3px;align-items:center;margin-bottom:3px}
+.yrow .ml{font:600 15px "Barlow Condensed",sans-serif;background:none;border:0;color:var(--ink);text-align:left;cursor:pointer;padding:0}
+.yrow .n{font:600 13px Barlow,sans-serif;color:var(--mut);text-align:right}
+.hc{height:26px;border-radius:4px;background:var(--soft);border:0;padding:0;position:relative;cursor:default;display:flex;flex-direction:column-reverse;overflow:hidden}
+.hc.we{background:color-mix(in srgb,var(--soft) 60%,var(--line))}
+.hc.x{visibility:hidden}.hc.past{opacity:.35}
+.hc.has{cursor:pointer}
+.hc i{display:block;flex:1;max-height:9px;margin:1px 2px 0}
+.hc i.trail{background:var(--trail)}.hc i.road{background:var(--road)}
+.hc.hot{box-shadow:inset 0 0 0 2px var(--acc)}
+.hc b{position:absolute;inset:0;display:grid;place-items:center;font:700 11px Barlow,sans-serif;color:#fff;text-shadow:0 0 3px rgba(0,0,0,.6)}
+.hc.sel{outline:2px solid var(--ink);outline-offset:1px}
+.yrow .ml.sel{text-decoration:underline;text-underline-offset:4px}
+.dhd{display:grid;grid-template-columns:64px repeat(31,minmax(0,1fr)) 40px;gap:3px;font-size:11px;color:var(--mut);text-align:center;margin-bottom:4px}
+.ykey{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--mut);margin-top:10px}.ykey i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+@media(max-width:760px){.ag{grid-template-columns:44px minmax(0,1fr) 20px;row-gap:6px}.ag .th,.ag .tags{display:none}.ag .cl{grid-column:2}.ag .ar{grid-row:1;grid-column:3}.wk{grid-template-columns:minmax(0,1fr)}.yrow,.dhd{grid-template-columns:40px repeat(31,minmax(0,1fr)) 24px;gap:1px}.hc{height:20px}}
 @media(max-width:980px){.ev{grid-template-columns:140px 52px minmax(0,1fr)}.side{grid-column:3;flex-direction:row;flex-wrap:wrap;align-items:center;gap:12px}}
 @media(max-width:860px){.subgrid{grid-template-columns:minmax(0,1fr)}.months{grid-template-columns:repeat(6,minmax(0,1fr))}}
 @media(max-width:860px){.shin{grid-template-columns:minmax(0,1fr);padding:20px}}
@@ -388,7 +451,7 @@ const DIST=[['10','Up to 10K',d=>d<=10],['21','Half',d=>d>10&&d<=25],['42','Mara
 /* race details from the crawler: only shown and filterable where a race's pages state them */
 const MORE=[['climb','1,000 m+ climb',e=>e.elevationGainM>=1000],['itra','ITRA points',e=>e.itraPoints>0],['utmb','UTMB Index',e=>!!e.utmbIndex],['comrades','Comrades qualifier',e=>(e.qualifiers||[]).includes('comrades')],['boston','Boston qualifier',e=>(e.qualifiers||[]).includes('boston')]];
 const st={q:'',terrain:'all',dist:new Set(),more:new Set(),reg:'all',view:'list',calM:new Date(today.getFullYear(),today.getMonth(),1)};
-try{const v=localStorage.getItem('mnr-view');if(v)st.view=v}catch(e){}
+st.view='agenda';try{const v=new URLSearchParams(location.search).get('view');if(v)st.view=v}catch(e){}
 
 const chips=(id,items,isOn,on)=>{const g=$(id);g.querySelectorAll('button').forEach(b=>b.remove());items.forEach(([k,l])=>{const b=document.createElement('button');b.className='chip';b.type='button';b.dataset.k=k;b.textContent=l;b.setAttribute('aria-pressed',isOn(k));b.onclick=()=>{on(k);render()};g.appendChild(b)})};
 const drawChips=()=>{
@@ -399,7 +462,7 @@ const drawChips=()=>{
   chips('#more',avail.map(([k,l])=>[k,l]),k=>st.more.has(k),k=>st.more.has(k)?st.more.delete(k):st.more.add(k));
   avail.forEach(([k,,n])=>{const b=$('#more').querySelector(`[data-k="${k}"]`);b.insertAdjacentHTML('beforeend',`<small>${n}</small>`);b.setAttribute('aria-label',`${b.firstChild.textContent}, ${n} race${n>1?'s':''}`)});
   chips('#reg',[['all','All open'],['hot','Closing in 2 weeks']],k=>st.reg===k,k=>st.reg=k);
-  chips('#views',[['list','List'],['cal','Month']],k=>st.view===k,k=>{st.view=k;try{localStorage.setItem('mnr-view',k)}catch(e){}});
+  chips('#views',[['agenda','A · Agenda'],['weekends','B · Weekends'],['grid','C · Grid'],['year','D · Year'],['list','Now: List'],['cal','Now: Month']],k=>st.view===k,k=>{st.view=k;try{localStorage.setItem('mnr-view',k)}catch(e){}});
 };
 
 const match=e=>{
@@ -652,7 +715,7 @@ const closeRace=()=>{if(race.open)race.close()};
 race.addEventListener('close',()=>{if(location.hash.startsWith('#race-'))history.replaceState(null,'',location.pathname+location.search)});
 $('#raceX').addEventListener('click',closeRace);
 race.addEventListener('click',ev=>{if(ev.target===race)closeRace()});
-$('#list').addEventListener('click',ev=>{const b=ev.target.closest('[data-race]');if(b)openRace(b.dataset.race)});
+$('#list').addEventListener('click',ev=>{const y=ev.target.closest('[data-ysel]');if(y){ev.preventDefault();st.ysel=y.dataset.ysel||null;render();return}const b=ev.target.closest('[data-race]');if(b)openRace(b.dataset.race)});
 const info=$('#info');
 const openInfo=()=>{if(info.showModal)info.showModal();else info.setAttribute('open','')};
 document.addEventListener('click',ev=>{if(ev.target.closest('[data-info]')){ev.stopPropagation();openInfo()}},true);
@@ -683,6 +746,8 @@ const render=()=>{
   const list=events.filter(match);
   const groups=new Map();
   list.forEach(e=>{const k=e.s.getFullYear()*12+e.s.getMonth();if(!groups.has(k))groups.set(k,[]);groups.get(k).push(e)});
+  setBarH();
+  if(VIEWS[st.view]){$('#cal').innerHTML='';$('#list').innerHTML=VIEWS[st.view](list)||'<p class="empty">No races match these filters.</p>';return}
   if(st.view==='cal'){
     $('#cal').innerHTML=calHtml(list);
     const k=st.calM.getFullYear()*12+st.calM.getMonth();
@@ -696,6 +761,45 @@ const render=()=>{
   }
 };
 
+/* ---- view options preview: A agenda, B weekends, C grid, D year ---- */
+const DOW=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+const loc=e=>[e.city,e.state].filter(Boolean).join(', ')||'Location to be announced';
+const closeTxt=e=>e.st==='hot'?(e.left===0?'Closes today':'Closes in '+e.left+' day'+(e.left>1?'s':'')):e.est?'Open':'Open to '+fmt(e.close);
+const closeSub=e=>e.est?'Close date not published':'Entries close '+fmt(e.close);
+const tagsH=(e,n)=>{const d=e.distancesKm,s=d.slice(0,n).map(x=>`<span class="tg">${esc(km(x))}</span>`).join('');return`<div class="tags">${s}${d.length>n?`<span class="tg">+${d.length-n}</span>`:''}</div>`};
+const agRow=e=>`<div class="ag ${e.terrain}${e.st==='hot'?' hot':''}" data-race="${esc(e.id)}" role="button" tabindex="0"><div class="d"><b>${e.s.getDate()}</b><span>${DOW[e.s.getDay()]}${e.en>e.s?'+':''}</span></div>${thumb(e)}<div><h3>${esc(e.name)}</h3><div class="m"><span class="t">${ICON[e.terrain]} ${e.terrain==='trail'?'Trail':'Road'}</span>· ${esc(loc(e))}${e.elevationGainM>0?' · '+esc(Math.round(e.elevationGainM).toLocaleString('en-IN'))+' m climb':''}</div></div>${tagsH(e,4)}<div class="cl"><b>${esc(closeTxt(e))}</b>${esc(e.st==='hot'?(e.est?'Estimate':fmt(e.close)):closeSub(e))}</div><span class="ar">›</span></div>`;
+const byMonth=list=>{const g=new Map();list.forEach(e=>{const k=e.s.getFullYear()*12+e.s.getMonth();if(!g.has(k))g.set(k,[]);g.get(k).push(e)});return g};
+const mh=(k,n)=>`<h2 class="vh" id="m${k}">${MONL[k%12]} ${Math.floor(k/12)}<small>${n} race${n>1?'s':''}</small></h2>`;
+const agendaHtml=list=>[...byMonth(list)].map(([k,es])=>`<section class="vsec">${mh(k,es.length)}${es.map(agRow).join('')}</section>`).join('');
+const mini=e=>`<button class="mini ${e.terrain}${e.st==='hot'?' hot':''}" type="button" data-race="${esc(e.id)}">${thumb(e)}<div class="b"><h3>${esc(e.name)}</h3><div class="m">${DOW[e.s.getDay()]} ${e.s.getDate()} · ${esc(loc(e))}</div><div class="k"><span class="t">${esc(e.distancesKm.map(km).slice(0,3).join(' · ')||(e.terrain==='trail'?'Trail':'Road'))}</span><span class="c">${e.st==='hot'?esc(e.left?e.left+'d to enter':'Last day to enter'):''}</span></div></div></button>`;
+const weekendsHtml=list=>{
+  const wk=new Map();
+  list.forEach(e=>{const m=new Date(e.s);m.setDate(m.getDate()-((m.getDay()+6)%7));const k=+m;if(!wk.has(k))wk.set(k,[]);wk.get(k).push(e)});
+  let lastM=-1,out='';
+  [...wk].forEach(([k,es])=>{const sat=new Date(k+5*DAY),sun=new Date(k+6*DAY);const mk=sat.getFullYear()*12+sat.getMonth();
+    if(mk!==lastM){if(lastM>=0)out+='</section>';const n=list.filter(e=>{const m=new Date(e.s);m.setDate(m.getDate()-((m.getDay()+6)%7)+5);return m.getFullYear()*12+m.getMonth()===mk}).length;out+=`<section class="vsec">${mh(mk,n)}`;lastM=mk}
+    const wd=es.filter(e=>e.s.getDay()%6!==0).length;
+    out+=`<div class="wk"><div class="wl"><b>${sat.getDate()}–${sun.getDate()} ${MON[sun.getMonth()]}</b><span>${es.length} race${es.length>1?'s':''}${wd?' · '+wd+' midweek':''}</span></div><div class="strip">${es.map(mini).join('')}</div></div>`});
+  return out+(out?'</section>':'')};
+const gcard=e=>`<article class="gc ${e.terrain}${e.st==='hot'?' hot':''}" data-race="${esc(e.id)}">${thumb(e)}<div class="pill"><b>${e.s.getDate()}</b><span>${MON[e.s.getMonth()]}</span></div><div class="b"><span class="ty">${e.terrain==='trail'?'Trail':'Road'}${e.elevationGainM>0?' · '+esc(Math.round(e.elevationGainM).toLocaleString('en-IN'))+' m':''}</span><h3>${esc(e.name)}</h3><div class="m">${esc(loc(e))}</div>${tagsH(e,4)}<div class="cl"><b>${esc(closeTxt(e))}</b><span>${e.st!=='hot'&&e.est?'Date not published':''}</span></div></div></article>`;
+const gridHtml=list=>[...byMonth(list)].map(([k,es])=>`<section class="vsec">${mh(k,es.length)}<div class="cg">${es.map(gcard).join('')}</div></section>`).join('');
+const yearHtml=list=>{
+  let rows='';
+  for(let i=0;i<12;i++){const m=new Date(today.getFullYear(),today.getMonth()+i,1),y=m.getFullYear(),mo=m.getMonth(),dim=new Date(y,mo+1,0).getDate(),mk=y*12+mo;
+    const ms=list.filter(e=>e.s.getFullYear()===y&&e.s.getMonth()===mo);
+    let cells='';for(let d=1;d<=31;d++){if(d>dim){cells+='<span class="hc x"></span>';continue}
+      const dt=new Date(y,mo,d),es=ms.filter(e=>e.s.getDate()===d),we=dt.getDay()===0||dt.getDay()===6,key='d'+(+dt);
+      cells+=`<button type="button" class="hc${we?' we':''}${dt<today?' past':''}${es.length?' has':''}${es.some(e=>e.st==='hot')?' hot':''}${st.ysel===key?' sel':''}" ${es.length?`data-ysel="${key}" title="${esc(fmt(dt)+': '+es.map(e=>e.name).join(', '))}"`:'tabindex="-1" disabled'}>${es.slice(0,3).map(e=>`<i class="${e.terrain}"></i>`).join('')}${es.length>3?`<b>${es.length}</b>`:''}</button>`}
+    rows+=`<div class="yrow"><button type="button" class="ml${st.ysel==='m'+mk?' sel':''}" data-ysel="m${mk}">${MON[mo]}${mo===0||i===0?' ’'+String(y).slice(2):''}</button>${cells}<span class="n">${ms.length||''}</span></div>`}
+  const hd=`<div class="dhd"><span></span>${Array.from({length:31},(_,i)=>`<span>${(i+1)%5===0||i===0?i+1:''}</span>`).join('')}<span></span></div>`;
+  let sel,title;
+  if(st.ysel&&st.ysel[0]==='d'){const d=new Date(+st.ysel.slice(1));sel=list.filter(e=>+e.s===+d);title=DOW[d.getDay()]+' '+fmt(d)}
+  else if(st.ysel&&st.ysel[0]==='m'){const k=+st.ysel.slice(1);sel=list.filter(e=>e.s.getFullYear()*12+e.s.getMonth()===k);title=MONL[k%12]+' '+Math.floor(k/12)}
+  else{const lim=new Date(today.getTime()+30*DAY);sel=list.filter(e=>e.s<=lim);title='Next 30 days'}
+  return`<div class="yr"><div class="yh"><h2>The year ahead</h2><span>Tap a day or a month</span></div>${hd}${rows}<div class="ykey"><span><i style="background:var(--trail)"></i>Trail</span><span><i style="background:var(--road)"></i>Road</span><span><i style="box-shadow:inset 0 0 0 2px var(--acc)"></i>Entries closing in 2 weeks</span><span><i style="background:color-mix(in srgb,var(--soft) 60%,var(--line))"></i>Weekend</span></div></div><section class="vsec"><h2 class="vh">${esc(title)}<small>${sel.length} race${sel.length===1?'':'s'}${st.ysel?' · <a href="#" data-ysel="">Show next 30 days</a>':''}</small></h2>${sel.map(agRow).join('')||'<p class="empty">No races match.</p>'}</section>`};
+const VIEWS={agenda:agendaHtml,weekends:weekendsHtml,grid:gridHtml,year:yearHtml};
+const setBarH=()=>document.documentElement.style.setProperty('--barh',$('.bar').offsetHeight+'px');
+addEventListener('resize',setBarH);
 const calHtml=list=>{
   const m=st.calM,y=m.getFullYear(),mo=m.getMonth();
   const first=new Date(y,mo,1),off=(first.getDay()+6)%7;
