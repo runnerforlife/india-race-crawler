@@ -416,23 +416,170 @@ const regHtml=e=>e.st==='hot'
   :(e.est?`<div class="reg"><b>Entries open</b><em>Closing date not published</em></div>`:`<div class="reg"><b>Entries open until ${fmt(e.close)}</b></div>`);
 const dateTxt=e=>e.en>e.s?'to '+fmt(e.en):['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][e.s.getDay()];
 
-/* drawn poster for races without a photo: a seeded mountain or city scene in a colour of its own */
+/* drawn poster for races without a photo. Each race gets a landscape of its own region (Himalaya, desert, coast,
+   tea hills, Sahyadri mesas, Deccan boulders, forest, lake, river plain, modern or old city), a muted time-of-day
+   palette, and a layout seeded by its id, so neighbouring cards never look alike. Trail races get a winding route,
+   road races a road; a big stated climb makes the hills taller. Signal orange is kept for "closing soon" only. */
 const hash=s=>{let h=7;for(const c of String(s))h=(h*31+c.charCodeAt(0))>>>0;return h};
-const PAL={trail:[['#e6eee8','#9dbfab','#3f6f57'],['#dfe9e2','#86ad97','#2e5a45'],['#ebf1ec','#a9c7b5','#4a7a61']],road:[['#e8ebf2','#a8b4cc','#4c5f87'],['#e1e6ef','#93a2c0','#3a4c74'],['#eceff5','#b4bfd4','#56688f']]};
+const PALS={
+  dawn:{s:['#d6dbe3','#f1e3d7'],f:'#bcc4cc',m:'#909fa6',n:'#5f7372',k:'#2b3836',sun:'#f6dcc7',w:'#c7d1d8',snow:'#f6f4f1'},
+  morning:{s:['#ccdae3','#eef1ec'],f:'#b3c6c8',m:'#86a29e',n:'#56786e',k:'#23362f',sun:'#fbf6e8',w:'#bcd0d5',snow:'#f7f8f6'},
+  golden:{s:['#e4d3b9','#f4ece0'],f:'#cdb99c',m:'#a89478',n:'#786853',k:'#3a3128',sun:'#f9ebd0',w:'#d6cbb6',snow:'#f7f2e8'},
+  dusk:{s:['#48526a','#bca6a3'],f:'#7f8094',m:'#5d6277',n:'#3e4458',k:'#1f2331',sun:'#edcdb8',w:'#8a8b9c',snow:'#d9d6dc'},
+  night:{s:['#141f28','#2d3c47'],f:'#354750',m:'#27363f',n:'#1b272e',k:'#10181c',sun:'#e9e6da',w:'#2a3a44',snow:'#c3cbcf'},
+  mist:{s:['#dbe3dc','#eff1ea'],f:'#c2cfc5',m:'#9ab0a2',n:'#6a8676',k:'#2d4136',sun:'#fbfaf3',w:'#c9d5cd',snow:'#f8f9f6'},
+  slate:{s:['#c6cfdc','#e7eaef'],f:'#a8b3c5',m:'#7f8ca4',n:'#56637d',k:'#2a3245',sun:'#f4f1ea',w:'#b6c1d1',snow:'#f5f6f8'}
+};
+const KIND={
+  himalaya:['dawn','morning','slate','dusk','night','mist'],arid:['golden','dusk','dawn','slate','night'],
+  desert:['golden','dusk','dawn','night'],saltflat:['dawn','slate','night','golden'],coast:['morning','dawn','dusk','slate','golden'],
+  tea:['mist','morning','dawn'],plateau:['mist','morning','dawn','golden','dusk'],boulders:['golden','dawn','dusk','mist'],
+  forest:['mist','morning','dawn','dusk','night'],lake:['dawn','morning','dusk','slate','night'],river:['golden','dawn','mist','dusk'],
+  cityM:['slate','morning','night','dawn','slate','dusk'],cityH:['golden','dawn','mist','dusk','slate','night']
+};
+const kindOf=(e,rnd)=>{
+  const t=[e.city,e.name].join(' ').toLowerCase(),s=(e.state||'').toLowerCase(),has=re=>re.test(t),trail=e.terrain==='trail';
+  if(/ladakh/.test(s)||has(/\b(leh|ladakh|spiti|zanskar)\b/))return has(/pangong|tso\b/)?'lake':'arid';
+  if(has(/udaipur|bhopal|nainital|pangong|lake|srinagar|dal\b/))return'lake';
+  if(has(/\b(hampi|jawai|ramanagara|savandurga|anegundi)\b/)||(trail&&/telangana|andhra|bengaluru rural/.test(s+' '+t)&&!has(/araku|alluri/)))return'boulders';
+  if(has(/munnar|ooty|nilgiri|vagamon|idukki|coorg|kodagu|yercaud|kodaikanal|wayanad|darjeeling|valparai|chikmagalur/))return'tea';
+  if(/\b(rimbick|sandakphu|kuling|mana|manali|bir|lohajung|mukteshwar|narkanda|dharamshala|auli|munsiyari|gangtok|patnitop)\b/.test((e.city||'').toLowerCase())||has(/patnitop|sandakphu|kedarkantha/)||/uttarakhand|himachal|sikkim|jammu|kashmir|arunachal/.test(s))return'himalaya';
+  if(has(/bhuj|kutch|rann/))return'saltflat';
+  if(/rajasthan/.test(s))return has(/jaipur|jodhpur/)&&!trail?'cityH':'desert';
+  if(has(/goa|taleigao|vasco|kochi|trivandrum|thiruvananthapuram|udupi|mangalore|mumbai|vasai|chennai|auroville|puducherry|pondicherry|visakhapatnam|vizag|kovalam|varkala|alibaug|gokarna|andaman/)||/goa/.test(s))return'coast';
+  if(trail&&(/maharashtra/.test(s)||has(/sahyadri|lonavala|satara|raigad|trimbak|pachmarhi|rohtas/)))return'plateau';
+  if(has(/kaziranga|asola|aravalli|araku|alluri|corbett|forest|jungle/))return'forest';
+  if(trail)return['forest','plateau','forest'][rnd()*3|0];
+  if(has(/delhi|lucknow|jaipur|agra|mysuru|mysore|hyderabad|kolkata|varanasi|ahmedabad|bidhannagar/))return rnd()<.65?'cityH':'cityM';
+  if(has(/bengaluru|bangalore|gurugram|gurgaon|noida|pune|faridabad|kasturba|pragati|kempapura|dwarka/))return rnd()<.8?'cityM':'cityH';
+  if(/kerala/.test(s))return'river';
+  if(/uttar pradesh|bihar|assam|west bengal|punjab/.test(s))return rnd()<.5?'river':'cityH';
+  return['cityM','cityH','river'][rnd()*3|0];
+};
+let SID=0;
 const scene=e=>{
-  let r=hash(e.id||e.name);const rnd=()=>(r=r*16807%2147483647)/2147483647;
-  const P=PAL[e.terrain==='trail'?'trail':'road'];const [a,b,c]=P[r%P.length];
-  const max=Math.max(0,...e.distancesKm);
-  let g=`<rect width="160" height="100" fill="${a}"/><circle cx="${30+rnd()*100}" cy="${18+rnd()*14}" r="${6+rnd()*4}" fill="#ff5a1f"/>`;
-  if(e.terrain==='trail'){
-    const ridge=(base,amp,col)=>{let d=`M0 100L0 ${base}`;for(let x=0;x<=160;x+=20)d+=`L${x} ${base-rnd()*amp}`;return`<path d="${d}L160 100Z" fill="${col}"/>`};
-    g+=ridge(62,34,b)+ridge(78,22,c)+`<path d="M0 100Q60 74 90 86T160 80V100Z" fill="#1a2b24"/><path d="M10 98Q60 82 92 90T150 86" stroke="#fff" stroke-width="2" stroke-dasharray="4 4" fill="none"/>`;
-  }else{
-    let x=0,bld='';while(x<160){const w=10+rnd()*16,h=18+rnd()*36;bld+=`<rect x="${x.toFixed(1)}" y="${(74-h).toFixed(1)}" width="${w.toFixed(1)}" height="${h.toFixed(1)}" fill="${rnd()>.5?b:c}"/>`;x+=w+2}
-    g+=bld+`<path d="M0 74H160V100H0Z" fill="#232b3a"/><path d="M0 87H160" stroke="#fff" stroke-width="2.5" stroke-dasharray="10 8"/>`;
+  let r=hash(e.id||e.name)||1;const rnd=()=>(r=r*16807%2147483647)/2147483647,R=(a,b)=>a+rnd()*(b-a);
+  const u='sc'+(++SID),kind=kindOf(e,rnd),pl=KIND[kind],P=PALS[pl[rnd()*pl.length|0]],trail=e.terrain==='trail';
+  const max=Math.max(0,...e.distancesKm),gain=+e.elevationGainM||0;
+  const E=gain?Math.min(1.5,Math.max(.75,.7+gain/2500)):trail?1:.8;
+  const f1=n=>(+n).toFixed(1);
+  const pts=(base,amp,n,y0=0)=>{const a=[];for(let i=0;i<=n;i++)a.push([i*160/n+(i&&i<n?R(-6,6):0),base-amp*(y0+rnd()*(1-y0))]);return a};
+  const jag=a=>'M'+a.map(p=>f1(p[0])+' '+f1(p[1])).join('L');
+  const smooth=a=>{let d=`M${f1(a[0][0])} ${f1(a[0][1])}`;for(let i=1;i<a.length-1;i++)d+=`Q${f1(a[i][0])} ${f1(a[i][1])} ${f1((a[i][0]+a[i+1][0])/2)} ${f1((a[i][1]+a[i+1][1])/2)}`;const l=a[a.length-1];return d+`L${f1(l[0])} ${f1(l[1])}`};
+  const fill=(d,c,x='')=>`<path d="${d}L160 100L0 100Z" fill="${c}"${x}/>`;
+  const ridge=(base,amp,n,c,j,y0)=>{const d=(j?jag:smooth)(pts(base,amp,n,y0));return{d,svg:fill(d,c)}};
+  const night=P===PALS.night,flip=rnd()<.5;
+  let defs=`<linearGradient id="${u}s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${P.s[0]}"/><stop offset="1" stop-color="${P.s[1]}"/></linearGradient>`;
+  let g=`<rect width="160" height="100" fill="url(#${u}s)"/>`;
+  const sun=(y,rr)=>{const x=flip?160-R(58,142):R(58,142);
+    if(night){let st='';for(let i=0;i<14;i++)st+=`<circle cx="${f1(R(0,160))}" cy="${f1(R(2,44))}" r="${f1(R(.3,.8))}" fill="#e9e6da" opacity="${f1(R(.35,.9))}"/>`;
+      return st+`<circle cx="${f1(x)}" cy="${f1(y)}" r="${f1(rr*.7)}" fill="${P.sun}"/><circle cx="${f1(x+rr*.3)}" cy="${f1(y-rr*.2)}" r="${f1(rr*.62)}" fill="${P.s[0]}"/>`}
+    return`<circle cx="${f1(x)}" cy="${f1(y)}" r="${f1(rr*1.9)}" fill="${P.sun}" opacity=".35"/><circle cx="${f1(x)}" cy="${f1(y)}" r="${f1(rr)}" fill="${P.sun}"/>`};
+  /* a trail winding into the hills: more bends for longer races */
+  const route=(yEnd,col='#fff')=>{const bends=1+Math.min(3,max/45),ph=R(0,6.3),cx=R(60,100),amp=R(18,34);let d='';
+    for(let i=0;i<=24;i++){const t=i/24,y=100-(100-yEnd)*Math.pow(t,.8),x=cx+Math.sin(t*Math.PI*bends+ph)*amp*(1-t*.85);d+=(i?'L':'M')+f1(x)+' '+f1(y)}
+    return`<path d="${d}" stroke="${col}" stroke-width="1.5" stroke-dasharray="3 3" stroke-linecap="round" fill="none" opacity=".85"/><circle cx="${f1(cx+Math.sin(Math.PI*bends+ph)*amp*.15)}" cy="${f1(yEnd)}" r="1.6" fill="${col}"/>`};
+  /* a road running to the horizon */
+  const road=(yH,col=P.k)=>{const vx=R(70,90),lx=R(10,40),rx=lx+R(85,115);let d='';
+    for(let i=0;i<7;i++){const a=Math.pow(i/7,1.6),b=Math.pow((i+.5)/7,1.6);d+=`M${f1(vx+((lx+rx)/2-vx)*a)} ${f1(yH+(100-yH)*a)}L${f1(vx+((lx+rx)/2-vx)*b)} ${f1(yH+(100-yH)*b)}`}
+    return`<path d="M${f1(vx-1)} ${yH}L${f1(vx+1)} ${yH}L${f1(rx)} 100L${f1(lx)} 100Z" fill="${col}"/><path d="${d}" stroke="#f3f1ea" stroke-width="1.4" opacity=".8"/>`};
+  const mark=y=>trail?route(y):road(y);
+  let land='';
+  if(kind==='himalaya'||kind==='arid'){
+    land+=sun(R(16,30),R(6,9));
+    const a=pts(58-6*E,34*E,R(5,8)|0,.35);land+=fill(jag(a),P.f);
+    const lim=Math.min(...a.map(p=>p[1]))+(kind==='arid'?6:14)*E;
+    for(let i=1;i<a.length-1;i++){const [x,y]=a[i],[lx,ly]=a[i-1],[rx,ry]=a[i+1];if(y<ly&&y<ry&&y<lim){const k=R(.22,.38),Lx=x+(lx-x)*k,Ly=y+(ly-y)*k,Rx=x+(rx-x)*k,Ry=y+(ry-y)*k;
+      land+=`<path d="M${f1(x)} ${f1(y)}L${f1(Rx)} ${f1(Ry)}L${f1((x+Rx)/2)} ${f1(Ry-2)}L${f1(x)} ${f1(Math.max(Ly,Ry)+1)}L${f1((x+Lx)/2)} ${f1(Ly-1.5)}L${f1(Lx)} ${f1(Ly)}Z" fill="${P.snow}" opacity=".95"/>`}}
+    land+=ridge(74,18*E,R(6,10)|0,kind==='arid'?P.m:P.m,1,.2).svg;
+    const near=ridge(88,8,4,P.n,0,.3);land+=near.svg+mark(80);
+  }else if(kind==='desert'){
+    land+=sun(R(40,56),R(9,13));
+    land+=ridge(66,7,4,P.f,0,.3).svg+ridge(76,11,3,P.m,0,.2).svg;
+    const near=ridge(90,14,3,P.n,0);land+=near.svg+`<path d="${near.d}" stroke="${P.sun}" stroke-width=".8" fill="none" opacity=".55"/>`+(trail?route(72):road(66));
+  }else if(kind==='saltflat'){
+    land+=sun(R(30,50),R(7,10))+ridge(62,5,6,P.f,0,.3).svg+`<rect y="64" width="160" height="36" fill="#ece8df"/>`;
+    for(let i=0;i<6;i++){const y=66+i*i*1.1;land+=`<path d="M0 ${f1(y)}H160" stroke="${P.f}" stroke-width=".5" opacity=".6"/>`}
+    land+=trail?route(66,P.k):road(64);
+  }else if(kind==='coast'){
+    land+=sun(R(28,46),R(7,11));const hy=R(56,62);
+    defs+=`<linearGradient id="${u}w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${P.w}"/><stop offset="1" stop-color="${P.m}"/></linearGradient>`;
+    land+=`<rect y="${f1(hy)}" width="160" height="${f1(100-hy)}" fill="url(#${u}w)"/>`;
+    for(let i=0;i<7;i++){const y=hy+3+i*i*.9,x=R(0,120);land+=`<path d="M${f1(x)} ${f1(y)}h${f1(R(14,40))}" stroke="#fff" stroke-width=".7" opacity=".45"/>`}
+    land+=`<path d="M0 ${f1(hy-R(6,16))}Q${f1(R(20,40))} ${f1(hy-R(10,22))} ${f1(R(50,75))} ${f1(hy)}L0 ${f1(hy)}Z" fill="${P.n}"/>`;
+    land+=`<path d="M0 ${f1(R(84,90))}Q${f1(R(50,80))} ${f1(R(78,86))} 160 ${f1(R(88,94))}V100H0Z" fill="#e8dfcd"/>`;
+    const palm=(x,y,h)=>{const tx=x+R(-8,8),ty=y-h;let p=`<path d="M${f1(x)} ${f1(y)}Q${f1(x+R(-3,3))} ${f1(y-h/2)} ${f1(tx)} ${f1(ty)}" stroke="${P.k}" stroke-width="1.6" fill="none"/>`;
+      for(let i=0;i<6;i++){const a=i/6*Math.PI*2+R(0,.5),l=R(8,12);p+=`<path d="M${f1(tx)} ${f1(ty)}q${f1(Math.cos(a)*l*.55)} ${f1(-R(3,5))} ${f1(Math.cos(a)*l)} ${f1(R(3,7))}" stroke="${P.k}" stroke-width="1.4" fill="none" stroke-linecap="round"/>`}return p};
+    if(trail)land+=route(R(84,88));
+    if(rnd()<.75){const x=R(100,146);land+=palm(x,R(88,94),R(26,36))+(rnd()<.6?palm(x-R(10,16),R(90,96),R(18,26)):'')}
+  }else if(kind==='tea'){
+    land+=sun(R(14,28),R(6,9))+ridge(54,18,5,P.f,0,.3).svg+ridge(68,16,4,P.m,0,.2).svg;
+    const near=ridge(80,18,3,P.n,0,.1);defs+=`<clipPath id="${u}t"><path d="${near.d}L160 100L0 100Z"/></clipPath>`;
+    let rows='';for(let i=0;i<11;i++){const y=66+i*4;rows+=`<path d="M-10 ${f1(y)}Q80 ${f1(y-R(6,14))} 170 ${f1(y+R(-2,4))}" stroke="${P.k}" stroke-width="1.4" fill="none" opacity=".22"/>`}
+    land+=near.svg+`<g clip-path="url(#${u}t)">${rows}</g>`+(trail?route(78):'');
+  }else if(kind==='plateau'){
+    land+=sun(R(16,30),R(6,9));
+    const mesa=(base,h,c)=>{let x=-5,d=`M-5 100L-5 ${f1(base-h*R(.6,1))}`;while(x<165){const top=base-h*R(.55,1),w=R(18,44);d+=`L${f1(x+R(5,9))} ${f1(top)}L${f1(x+w)} ${f1(top+R(-1,1))}`;x+=w+R(10,18);d+=`L${f1(x-R(4,7))} ${f1(base-h*R(.1,.35))}`}return`<path d="${d}L165 100Z" fill="${c}"/>`};
+    land+=mesa(62,22*E,P.f)+mesa(76,20*E,P.m);
+    if(rnd()<.5){const x=R(30,130);land+=`<path d="M${f1(x)} ${f1(76-14*E)}V82" stroke="#fff" stroke-width="1" opacity=".7"/>`}
+    land+=ridge(88,8,4,P.n,0,.3).svg+mark(80);
+  }else if(kind==='boulders'){
+    land+=sun(R(18,34),R(7,10))+ridge(64,8,5,P.f,0,.3).svg;
+    const pile=(cx,by,sz,c,hl)=>{let s='',y=by;const n=2+(rnd()*3|0);for(let i=0;i<n;i++){const rx=sz*R(.7,1)*(1-i*.2),ry=rx*R(.55,.8),x=cx+R(-sz*.3,sz*.3);
+      s+=`<ellipse cx="${f1(x)}" cy="${f1(y-ry*.9)}" rx="${f1(rx)}" ry="${f1(ry)}" fill="${c}"/><ellipse cx="${f1(x-rx*.25)}" cy="${f1(y-ry*1.3)}" rx="${f1(rx*.45)}" ry="${f1(ry*.35)}" fill="${hl}" opacity=".18"/>`;y-=ry*1.6}return s};
+    for(let x=R(-10,10);x<170;x+=R(16,30))land+=pile(x,R(74,78),R(7,11)*E,P.m,'#fff');
+    land+=`<rect y="76" width="160" height="24" fill="${P.m}"/>`+ridge(90,6,3,P.n,0).svg;
+    const bx=R(15,45);land+=pile(bx,R(94,98),R(14,20)*E,P.k,'#fff')+(rnd()<.6?pile(bx+R(70,100),R(96,100),R(11,16)*E,P.k,'#fff'):'')+(trail?route(78):road(76));
+  }else if(kind==='forest'){
+    land+=sun(R(16,32),R(6,9))+ridge(60,14*E,5,P.f,0,.3).svg;
+    const pine=rnd()<.5,tree=(x,y,h,c)=>pine?`<path d="M${f1(x)} ${f1(y-h)}L${f1(x+h*.28)} ${f1(y)}L${f1(x-h*.28)} ${f1(y)}Z" fill="${c}"/>`:`<path d="M${f1(x)} ${f1(y)}V${f1(y-h*.45)}" stroke="${c}" stroke-width="1.2"/><ellipse cx="${f1(x)}" cy="${f1(y-h*.6)}" rx="${f1(h*.3)}" ry="${f1(h*.38)}" fill="${c}"/>`;
+    land+=`<rect y="72" width="160" height="28" fill="${P.m}"/>`;
+    for(let x=-4;x<164;x+=R(5,9))land+=tree(x,R(72,75),R(10,20),P.m);
+    land+=`<rect y="82" width="160" height="18" fill="${P.n}"/>`;
+    for(let x=-4;x<164;x+=R(9,16))if(x<55||x>105||rnd()<.3)land+=tree(x,R(84,88),R(16,30),P.k);
+    land+=mark(76);
+  }else if(kind==='lake'){
+    land+=sun(R(16,30),R(6,9));const wy=R(64,70),far=ridge(wy-6,26*E,R(5,8)|0,P.f,kind==='lake'&&rnd()<.5,.3),mid=ridge(wy,10,4,P.m,0,.3);
+    defs+=`<clipPath id="${u}l"><rect y="${f1(wy)}" width="160" height="${f1(100-wy)}"/></clipPath>`;
+    land+=far.svg+mid.svg+`<rect y="${f1(wy)}" width="160" height="${f1(100-wy)}" fill="${P.w}"/>`;
+    land+=`<g clip-path="url(#${u}l)" opacity=".35" transform="matrix(1 0 0 -1 0 ${f1(wy*2)})">${far.svg}${mid.svg}</g>`;
+    for(let i=0;i<6;i++){const y=wy+3+i*i*.8;land+=`<path d="M${f1(R(0,120))} ${f1(y)}h${f1(R(10,30))}" stroke="#fff" stroke-width=".6" opacity=".5"/>`}
+    land+=`<path d="M0 ${f1(R(88,94))}Q${f1(R(40,90))} ${f1(R(84,90))} 160 ${f1(R(90,96))}V100H0Z" fill="${P.n}"/>`;
+  }else if(kind==='river'){
+    land+=sun(R(28,46),R(8,11))+ridge(60,6,6,P.f,0,.3).svg+`<rect y="62" width="160" height="38" fill="${P.m}"/>`;
+    const vx=R(50,110);let L='',Rt='';for(let i=0;i<=12;i++){const t=i/12,y=62+38*t*t,x=vx+Math.sin(t*4+vx)*16*t,w=1+t*t*34;L+=(i?'L':'M')+f1(x-w)+' '+f1(y);Rt=`L${f1(x+w)} ${f1(y)}`+Rt}
+    land+=`<path d="${L}${Rt.replace(/^L/,'L')}Z" fill="${P.w}"/>`;
+    for(let i=0;i<9;i++){const x=R(0,160),y=R(64,72),h=R(4,8);land+=`<ellipse cx="${f1(x)}" cy="${f1(y-h/2)}" rx="${f1(h*.45)}" ry="${f1(h/2)}" fill="${P.n}"/>`}
+    land+=`<rect y="92" width="160" height="8" fill="${P.n}" opacity=".5"/>`;
+  }else{ /* cities */
+    land+=sun(R(14,30),R(6,9));const hy=74;
+    if(kind==='cityM'){
+      const tower=(x,w,h,c,win)=>{let s=`<rect x="${f1(x)}" y="${f1(hy-h)}" width="${f1(w)}" height="${f1(h)}" fill="${c}"/>`;
+        if(win)for(let y=hy-h+3;y<hy-2;y+=3)s+=`<path d="M${f1(x+1.5)} ${f1(y)}H${f1(x+w-1.5)}" stroke="#fff" stroke-width=".5" opacity=".18"/>`;
+        if(rnd()<.2)s+=`<path d="M${f1(x+w/2)} ${f1(hy-h)}v-${f1(R(5,10))}" stroke="${c}" stroke-width="1"/>`;return s};
+      for(let x=-2;x<162;){const w=R(8,16);land+=tower(x,w,R(20,48),P.f,0);x+=w+R(0,3)}
+      for(let x=-4;x<164;){const w=R(9,18);land+=tower(x,w,R(10,34),P.m,1);x+=w+R(3,10)}
+    }else{
+      const dome=(x,w,h,c)=>`<rect x="${f1(x)}" y="${f1(hy-h)}" width="${f1(w)}" height="${f1(h)}" fill="${c}"/><path d="M${f1(x+w*.1)} ${f1(hy-h)}Q${f1(x+w*.1)} ${f1(hy-h-w*.75)} ${f1(x+w/2)} ${f1(hy-h-w*.9)}Q${f1(x+w*.9)} ${f1(hy-h-w*.75)} ${f1(x+w*.9)} ${f1(hy-h)}Z" fill="${c}"/>`;
+      const minar=(x,h,c)=>`<rect x="${f1(x)}" y="${f1(hy-h)}" width="2.6" height="${f1(h)}" fill="${c}"/><circle cx="${f1(x+1.3)}" cy="${f1(hy-h)}" r="2.2" fill="${c}"/>`;
+      const arches=(x,w,h,c)=>{let s=`<rect x="${f1(x)}" y="${f1(hy-h)}" width="${f1(w)}" height="${f1(h)}" fill="${c}"/>`;const n=Math.max(2,w/7|0),aw=w/n;
+        for(let i=0;i<n;i++)s+=`<path d="M${f1(x+i*aw+aw*.2)} ${f1(hy)}V${f1(hy-h*.45)}Q${f1(x+i*aw+aw*.5)} ${f1(hy-h*.8)} ${f1(x+i*aw+aw*.8)} ${f1(hy-h*.45)}V${f1(hy)}Z" fill="${P.s[1]}" opacity=".35"/>`;return s};
+      for(let x=-2;x<162;){const w=R(10,20);land+=`<rect x="${f1(x)}" y="${f1(hy-R(8,18))}" width="${f1(w)}" height="30" fill="${P.f}"/>`;x+=w}
+      const cx=R(40,120),dw=R(22,34);land+=dome(cx-dw/2,dw,R(10,16),P.m)+minar(cx-dw/2-R(6,10),R(26,38),P.m)+minar(cx+dw/2+R(4,8),R(26,38),P.m);
+      land+=arches(R(-4,20),R(22,34),R(10,16),P.m)+arches(R(124,140),R(22,34),R(10,16),P.m);
+      for(let i=0;i<5;i++){const x=R(0,160),h=R(6,10);land+=`<ellipse cx="${f1(x)}" cy="${f1(hy-h/2)}" rx="${f1(h*.5)}" ry="${f1(h/2)}" fill="${P.n}"/>`}
+    }
+    if(!trail&&rnd()<.4){const sky=land;
+      defs+=`<clipPath id="${u}r"><rect y="${hy}" width="160" height="${100-hy}"/></clipPath>`;
+      land+=`<rect y="${hy}" width="160" height="${100-hy}" fill="${P.w}"/><g clip-path="url(#${u}r)" opacity=".3" transform="matrix(1 0 0 -1 0 ${hy*2})">${sky}</g>`;
+      for(let i=0;i<6;i++){const y=hy+3+i*i*.7;land+=`<path d="M${f1(R(0,130))} ${f1(y)}h${f1(R(8,26))}" stroke="#fff" stroke-width=".6" opacity=".45"/>`}
+      land+=`<path d="M0 ${f1(R(92,96))}H160V100H0Z" fill="${P.k}"/>`+(rnd()<.5?`<path d="M0 ${hy+R(6,10)}H160" stroke="${P.k}" stroke-width="2"/>${Array.from({length:9},(_,i)=>`<path d="M${i*20+5} ${hy}V${hy+12}" stroke="${P.k}" stroke-width="1.6"/>`).join('')}`:'');
+    }else land+=`<rect y="${hy}" width="160" height="${100-hy}" fill="${P.n}"/>`+(trail?route(hy+2):road(hy));
   }
-  if(max)g+=`<rect x="6" y="6" width="${12+km(max).length*8}" height="20" rx="10" fill="#1a1f1c"/><text x="${12+km(max).length*4}" y="20.5" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-weight="800" font-size="14" fill="#fff">${esc(km(max))}</text>`;
-  return`<svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${g}</svg>`;
+  if(flip)land=`<g transform="matrix(-1 0 0 1 160 0)">${land}</g>`;
+  g+=land;
+  if(max){const t=km(max);g+=`<rect x="6" y="6" width="${12+t.length*8}" height="20" rx="10" fill="#10161a" opacity=".78"/><text x="${12+t.length*4}" y="20.5" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-weight="800" font-size="14" fill="#fff">${esc(t)}</text>`}
+  return`<svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true" data-scene="${kind}"><defs>${defs}</defs>${g}</svg>`;
 };
 const thumb=e=>{const p=safePath(e.thumb);
   return p?`<div class="th"><img src="${esc(p)}" alt="${esc(e.name)} poster" loading="lazy"><a class="cr" href="${esc(safeUrl(e.thumbCredit||e.url))}" target="_blank" rel="noopener">Photo: organiser</a></div>`:`<div class="th">${scene(e)}</div>`};
