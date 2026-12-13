@@ -61,11 +61,7 @@ def main(out: str = "public"):
     template = (ROOT / "site" / "template.html").read_text()
     if "/*EVENTS*/" not in template:
         sys.exit("site/template.html has no /*EVENTS*/ placeholder")
-    crawled_on = json.loads((ROOT / "data" / "report.json").read_text()).get("ranAt", "")[:10] if (ROOT / "data" / "report.json").exists() else ""
     html = template.replace("/*EVENTS*/", "[" + body + "]", 1)
-    if crawled_on:
-        d = date.fromisoformat(crawled_on)
-        html = re.sub(r"last crawled [^.]*\.", f"last crawled {d.day} {d.strftime('%b %Y')}.", html, count=1)
     (out_dir / "index.html").write_text(html)
     shutil.copy2(ROOT / "site" / "why.html", out_dir / "why.html")
     (out_dir / "races.json").write_text(json.dumps(records, ensure_ascii=False))
