@@ -2,7 +2,7 @@ name: Crawl races
 
 on:
   schedule:
-    - cron: "30 0 * * 1"   # 06:00 India time, every Monday
+    - cron: "30 11 * * 1"   # 17:00 India time, every Monday (when the Mac is usually on)
   workflow_dispatch:
     inputs:
       only:
