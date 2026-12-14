@@ -73,6 +73,13 @@ def listed_match(name: str, when: date, listed: list) -> bool:
     return False
 
 
+def usable_history(r: dict) -> bool:
+    from . import clean  # late import: clean imports dedupe, which this module also uses
+    url = (r.get("url") or "").rstrip("/")
+    return not (clean.GENERIC.match(r["name"].strip()) or clean.host(url) == "capitaltrails.in"
+                or url in {u.rstrip("/") for u in clean.EXCLUDE_URLS})
+
+
 def known_races(data_dir: Path) -> list[dict]:
     """annual.json plus history.json, one entry per race name (the latest edition wins)."""
     out: dict[str, dict] = {}
@@ -87,6 +94,9 @@ def known_races(data_dir: Path) -> list[dict]:
             # site or a news report (verified: <url>); the seed calendar had wrong dates (Satara: May vs 6 Sep)
             if fname == "annual.json" and not r.get("verified"):
                 continue
+            # history.json is crawl-learned: skip page headings read as names and calendar-only dates
+            if fname == "history.json" and not usable_history(r):
+                continue
             k = squash(r["name"])
             if k and (k not in out or r["lastStart"] > out[k]["lastStart"]):
                 out[k] = {**out.get(k, {}), **{key: v for key, v in r.items() if v not in (None, "", [])}}
@@ -97,6 +107,8 @@ def expected_editions(known: list[dict], listed: list, today: str, horizon_days:
     out = []
     t = date.fromisoformat(today)
     for r in known:
+        if r["lastStart"] >= today:  # not held yet: nothing to project from (the listing itself shows it)
+            continue
         nxt = project(r["lastStart"], today)
         if not nxt or (nxt - t).days > horizon_days:
             continue
