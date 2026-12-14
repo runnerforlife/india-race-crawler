@@ -16,6 +16,8 @@ RANK = {"zenmountain": 0, "district": 1, "konfhub": 1, "ifinish": 1, "mysamay": 
 def rank(source: str) -> int:
     if source in RANK:
         return RANK[source]
+    if source == "expected":
+        return 9  # a projected date never beats a listed one
     return 2 if source.startswith("organiser:") else 3
 
 

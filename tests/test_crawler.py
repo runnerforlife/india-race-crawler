@@ -253,6 +253,31 @@ class Site(unittest.TestCase):
             self.assertEqual(len({r["id"] for r in races}), len(races))
 
 
+class Expected(unittest.TestCase):
+    def test_projects_unannounced_annual_races(self):
+        from crawler.expected import expected_editions, project
+        self.assertEqual(project("2026-11-22", "2026-12-14"), __import__("datetime").date(2027, 11, 21))  # same weekday
+        self.assertIsNone(project("2023-11-19", "2026-12-14"))  # not seen for years: assume discontinued
+        known = [{"name": "Malnad Ultra", "lastStart": "2026-11-22", "city": "Mallanduru", "state": "Karnataka", "distancesKm": [50, 100]},
+                 {"name": "Bison Ultra Yercaud", "lastStart": "2026-06-07", "city": "Yercaud"}]
+        listed = [Event(name="Bison Ultra", start="2027-06-06", source="zenmountain", url="b").finish(TODAY)]
+        out = expected_editions(known, listed, TODAY)
+        self.assertEqual([e.name for e in out], ["Malnad Ultra"])  # Bison's 2027 date is already listed
+        e = out[0]
+        self.assertTrue(e.expected)
+        self.assertEqual((e.start, e.regStatus, e.regClose), ("2027-11-21", "not_open", None))
+        self.assertIn("late November", e.dateNote)
+        self.assertTrue(e.id.endswith("-expected"))
+
+    def test_listed_race_wins_merge(self):
+        from crawler.expected import expected_editions
+        ex = expected_editions([{"name": "Deccan Ultra", "lastStart": "2026-01-25"}], [], TODAY)[0]
+        real = Event(name="Deccan Ultra", start="2027-01-24", source="ultraracecalendar", url="u").finish(TODAY)
+        out = dedupe([ex, real])
+        self.assertEqual(len(out), 1)
+        self.assertFalse(out[0].expected)
+
+
 class Robots(unittest.TestCase):
     def test_skip_list(self):
         f = Fetcher(delay=0)

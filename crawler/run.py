@@ -22,6 +22,7 @@ from .common import Fetcher
 from .details import add_details
 from .score import add_scores
 from .dedupe import dedupe
+from . import expected
 from .thumbs import add_thumbs
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -78,6 +79,7 @@ def main(argv=None):
     race_details = {} if args.no_details else add_details(merged, f, out, today, prune=not only)
     scores = {} if args.no_scores else add_scores(merged, f, out, today)
     thumbs = {} if args.no_thumbs else add_thumbs(merged, f, out, prune=not only)
+    known = expected.update_history(out, merged)  # races seen, for next year's expected editions
     (out / "events.json").write_text(json.dumps([e.as_dict() for e in merged], indent=1, ensure_ascii=False))
     (out / "candidates.json").write_text(json.dumps(candidates, indent=1, ensure_ascii=False))
     report = {
@@ -87,7 +89,7 @@ def main(argv=None):
         "onMoreThanOneSource": sum(len(e.sources) > 1 for e in merged),
         "perSource": per_source, "secondsPerSource": timings,
         "skipped": f.skipped, "errors": f.errors[:200], "errorCount": len(f.errors),
-        "reviewCandidates": len(candidates), "thumbs": thumbs, "details": race_details, "scores": scores,
+        "reviewCandidates": len(candidates), "knownAnnualRaces": known, "thumbs": thumbs, "details": race_details, "scores": scores,
     }
     (out / "report.json").write_text(json.dumps(report, indent=1, ensure_ascii=False))
     print(json.dumps({k: v for k, v in report.items() if k not in ("errors", "skipped")}, indent=1))

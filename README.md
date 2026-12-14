@@ -127,3 +127,16 @@ RunRadar (runradar.in) forbids bulk scraping in its terms, and IndiaRunning bloc
 is crawled. Many city races register on IndiaRunning; the crawler reaches them through organiser sites and
 BookMyRace, which link out to it. Races added by hand, after checking the race's own site or sign-up page, go
 in `data/manual.json`.
+
+## Expected editions (annual races with no date yet)
+
+Most races from March to November open registration 2 to 6 months ahead, so later months look empty
+in December. `crawler/expected.py` adds the next edition of every known annual race whose date isn't
+listed yet: same weekday 52 weeks after the last edition, flagged `expected: true`, `regStatus: "not_open"`,
+no deadline, and a `dateNote` such as "Usually late November; 2027 date not announced yet". A listed race
+with the same name within about 8 months replaces it.
+
+Known annual races: `data/annual.json` (seed list, Dec 2026, from public calendars; month-level hints)
+plus `data/history.json`, which every crawl updates with the races it listed, so a race that has been
+listed once is projected the next year by itself. `scripts/build_site.py` adds expected editions only
+when `site/template.html` reads `e.expected` (so the page can show them as "usually <month>").

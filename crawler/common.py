@@ -340,6 +340,8 @@ class Event:
     courseCert: str | None = None
     detailsFrom: str | None = None
     score: dict | None = None           # race score from public signals, see crawler.score
+    expected: bool = False              # next edition of an annual race, date not announced yet (crawler.expected)
+    dateNote: str | None = None         # e.g. "Usually late November; 2027 date not announced"
 
     def finish(self, today: str) -> "Event":
         self.name = re.sub(r"\s*[-|–]?\s*\b20\d\d\b\s*$", "", " ".join(self.name.split())).strip() or self.name

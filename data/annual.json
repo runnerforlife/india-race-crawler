@@ -1,0 +1,3293 @@
+{
+ "_comment": "Annual races and their last edition, for expected next editions (crawler/expected.py). Seed list Dec 2026 from public calendars; dates are month-level hints, not confirmed. Add races that repeat yearly.",
+ "races": [
+  {
+   "name": "Bhopal Half Marathon",
+   "lastStart": "2026-03-01",
+   "city": "Bhopal",
+   "state": "Madhya Pradesh",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Pench Trail Run",
+   "lastStart": "2026-03-01",
+   "city": "Pench",
+   "state": "Madhya Pradesh",
+   "distancesKm": [
+    10,
+    21,
+    42
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Pune Half Marathon",
+   "lastStart": "2026-03-01",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Surat Trail Marathon",
+   "lastStart": "2026-03-01",
+   "city": "Surat",
+   "state": "Gujarat",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Lotus Juhu Half Marathon",
+   "lastStart": "2026-03-01",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "distancesKm": [
+    4,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Chandigarh Marathon (SkyAim)",
+   "lastStart": "2026-03-01",
+   "city": "Chandigarh",
+   "state": "Chandigarh",
+   "distancesKm": [
+    5,
+    10,
+    21,
+    42
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Trail-a-thon",
+   "lastStart": "2026-03-01",
+   "city": "Gurugram",
+   "state": "Haryana",
+   "distancesKm": [
+    28,
+    56,
+    84
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Tuffman 24 Hours Stadium Run",
+   "lastStart": "2026-03-07",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "distancesKm": [],
+   "format": "24h",
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Indian Coast Guard 10K Run",
+   "lastStart": "2026-03-07",
+   "city": "Noida",
+   "state": "Uttar Pradesh",
+   "distancesKm": [
+    5,
+    10
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Bhatti Mines Ultra",
+   "lastStart": "2026-03-08",
+   "city": "Faridabad",
+   "state": "Haryana",
+   "distancesKm": [
+    10,
+    25,
+    50
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Imphal Spring Run",
+   "lastStart": "2026-03-08",
+   "city": "Imphal",
+   "state": "Manipur",
+   "distancesKm": [
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Kerala Marathon",
+   "lastStart": "2026-03-08",
+   "city": "Thiruvananthapuram",
+   "state": "Kerala",
+   "distancesKm": [
+    10,
+    21,
+    42
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Vizag Half Marathon",
+   "lastStart": "2026-03-08",
+   "city": "Visakhapatnam",
+   "state": "Andhra Pradesh",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "World Women's Day Run Bengaluru",
+   "lastStart": "2026-03-08",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "distancesKm": [
+    3,
+    5,
+    10
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Tsomgo Ultra",
+   "lastStart": "2026-03-09",
+   "city": "Gangtok",
+   "state": "Sikkim",
+   "distancesKm": [
+    10,
+    21,
+    42,
+    75
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Anant Raj Runathon",
+   "lastStart": "2026-03-14",
+   "city": "Gurugram",
+   "state": "Haryana",
+   "distancesKm": [
+    5,
+    8,
+    16
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Bengaluru Trail Running Festival",
+   "lastStart": "2026-03-15",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "distancesKm": [
+    5,
+    12,
+    25
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Delhi Night Half Marathon",
+   "lastStart": "2026-03-15",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "distancesKm": [
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Jim Corbett Marathon",
+   "lastStart": "2026-03-15",
+   "city": "Ramnagar",
+   "state": "Uttarakhand",
+   "distancesKm": [
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Pahalgam Trail Marathon",
+   "lastStart": "2026-03-15",
+   "city": "Pahalgam",
+   "state": "Jammu and Kashmir",
+   "distancesKm": [
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Delhi Heroes Half Marathon",
+   "lastStart": "2026-03-15",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Lucknow Heritage Half Marathon",
+   "lastStart": "2026-03-15",
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "distancesKm": [
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "SBI Patna Marathon",
+   "lastStart": "2026-03-15",
+   "city": "Patna",
+   "state": "Bihar",
+   "distancesKm": [
+    5,
+    10,
+    21,
+    42
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "White Sand Ultra",
+   "lastStart": "2026-03-21",
+   "city": "Kutch",
+   "state": "Gujarat",
+   "distancesKm": [
+    50,
+    100,
+    160,
+    216
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Belgaum Half Marathon",
+   "lastStart": "2026-03-22",
+   "city": "Belagavi",
+   "state": "Karnataka",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Cochin Runners Half Marathon",
+   "lastStart": "2026-03-22",
+   "city": "Kochi",
+   "state": "Kerala",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Haridwar Marathon",
+   "lastStart": "2026-03-22",
+   "city": "Haridwar",
+   "state": "Uttarakhand",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Kohima Marathon",
+   "lastStart": "2026-03-22",
+   "city": "Kohima",
+   "state": "Nagaland",
+   "distancesKm": [
+    10,
+    21,
+    42
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Madurai Half Marathon",
+   "lastStart": "2026-03-22",
+   "city": "Madurai",
+   "state": "Tamil Nadu",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Ooty Ultra",
+   "lastStart": "2026-03-22",
+   "city": "Ooty",
+   "state": "Tamil Nadu",
+   "distancesKm": [
+    15,
+    30,
+    50,
+    60,
+    75,
+    90
+   ],
+   "url": "https://ootyultra.com/",
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Panikot Trail",
+   "lastStart": "2026-03-22",
+   "city": "Sohna",
+   "state": "Haryana",
+   "distancesKm": [
+    11,
+    22
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Snow Marathon Lahaul",
+   "lastStart": "2026-03-22",
+   "city": "Lahaul",
+   "state": "Himachal Pradesh",
+   "distancesKm": [
+    5,
+    10,
+    21,
+    42
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Western Ghats Ultra Marathon",
+   "lastStart": "2026-03-22",
+   "city": "Mulshi",
+   "state": "Maharashtra",
+   "distancesKm": [
+    8,
+    16,
+    32,
+    48
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Bharat Soka Gakkai Half Marathon",
+   "lastStart": "2026-03-22",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Lucknow Half Marathon (Janeshwar Mishra Park)",
+   "lastStart": "2026-03-22",
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "distancesKm": [
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Bastar Heritage Marathon",
+   "lastStart": "2026-03-22",
+   "city": "Jagdalpur",
+   "state": "Chhattisgarh",
+   "distancesKm": [
+    5,
+    10,
+    21.1,
+    42.2
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Shaheed-E-Azam Bhagat Singh National Marathon",
+   "lastStart": "2026-03-23",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "distancesKm": [
+    5,
+    10,
+    21.1
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Guwahati Half Marathon",
+   "lastStart": "2026-03-29",
+   "city": "Guwahati",
+   "state": "Assam",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Nainital Spring Run",
+   "lastStart": "2026-03-29",
+   "city": "Nainital",
+   "state": "Uttarakhand",
+   "distancesKm": [
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Spirit of Pinkathon Mumbai to Pune",
+   "lastStart": "2026-04-02",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "distancesKm": [
+    160
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "The Buddha Trails",
+   "lastStart": "2026-04-04",
+   "city": "Rimbick",
+   "state": "West Bengal",
+   "distancesKm": [
+    12,
+    30,
+    65
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Dharamsala Trail Run",
+   "lastStart": "2026-04-05",
+   "city": "Dharamsala",
+   "state": "Himachal Pradesh",
+   "distancesKm": [
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Kaveri Trail Marathon",
+   "lastStart": "2026-11-22",
+   "city": "Srirangapatna",
+   "state": "Karnataka",
+   "distancesKm": [
+    21,
+    25,
+    42
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Rishikesh Trail Runs",
+   "lastStart": "2026-04-05",
+   "city": "Rishikesh",
+   "state": "Uttarakhand",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "The Ultra Beast",
+   "lastStart": "2026-04-05",
+   "city": "Pokhran",
+   "state": "Rajasthan",
+   "distancesKm": [
+    25,
+    50,
+    75,
+    80,
+    100,
+    160
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Kochi World Health Day Run",
+   "lastStart": "2026-04-05",
+   "city": "Kochi",
+   "state": "Kerala",
+   "distancesKm": [
+    3,
+    5,
+    10
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "PNB Soldierathon Delhi",
+   "lastStart": "2026-04-05",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Zydus Pinkathon Pune",
+   "lastStart": "2026-04-05",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "distancesKm": [
+    3,
+    5,
+    10
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Green Madurai Marathon",
+   "lastStart": "2026-04-06",
+   "city": "Madurai",
+   "state": "Tamil Nadu",
+   "distancesKm": [
+    2,
+    3,
+    10
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Silk Route Ultra Trail",
+   "lastStart": "2026-04-11",
+   "city": "Narkanda",
+   "state": "Himachal Pradesh",
+   "distancesKm": [
+    13,
+    30,
+    55,
+    100
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Bhujalvayu Half Marathon",
+   "lastStart": "2026-04-12",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Delhi Stride Half Marathon",
+   "lastStart": "2026-04-12",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "distancesKm": [
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Guwahati Half Marathon (Techniche IIT-G)",
+   "lastStart": "2026-04-12",
+   "city": "Guwahati",
+   "state": "Assam",
+   "distancesKm": [
+    6,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "IPA Neerathon Delhi",
+   "lastStart": "2026-04-18",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "distancesKm": [
+    5,
+    10.5,
+    21.1
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Delhi Marathon Women Empowerment Run",
+   "lastStart": "2026-04-19",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Mumbai Fast Marathon",
+   "lastStart": "2026-04-19",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "TCS World 10K Bengaluru",
+   "lastStart": "2026-04-26",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "distancesKm": [
+    4.2,
+    5.7,
+    10
+   ],
+   "url": "https://tcsworld10k.procam.in/",
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Noida City Half Marathon",
+   "lastStart": "2026-04-26",
+   "city": "Greater Noida",
+   "state": "Uttar Pradesh",
+   "distancesKm": [
+    3,
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Run for Sindhu",
+   "lastStart": "2026-04-26",
+   "city": "Chandigarh",
+   "state": "Chandigarh",
+   "distancesKm": [
+    3,
+    5,
+    10
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Night Runner Delhi",
+   "lastStart": "2026-05-02",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Deathman Mountain Trail",
+   "lastStart": "2026-05-03",
+   "city": "Mussoorie",
+   "state": "Uttarakhand",
+   "distancesKm": [
+    75
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Vadakkenchery Harriers Marathon",
+   "lastStart": "2026-05-03",
+   "city": "Vadakkenchery",
+   "state": "Kerala",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Delhi Legends Half Marathon",
+   "lastStart": "2026-05-03",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "distancesKm": [
+    2,
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Gurugram Grand Half Marathon",
+   "lastStart": "2026-05-10",
+   "city": "Gurugram",
+   "state": "Haryana",
+   "distancesKm": [
+    3,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Shimla Mashobra Marathon",
+   "lastStart": "2026-05-10",
+   "city": "Shimla",
+   "state": "Himachal Pradesh",
+   "distancesKm": [
+    10,
+    21,
+    42
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Kasauli Rhythm & Blues Run",
+   "lastStart": "2026-05-17",
+   "city": "Kasauli",
+   "state": "Himachal Pradesh",
+   "distancesKm": [
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Satara Hill Half Marathon",
+   "lastStart": "2026-05-17",
+   "city": "Satara",
+   "state": "Maharashtra",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "url": "https://runsatara.com/",
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Bir Running Festival",
+   "lastStart": "2026-05-23",
+   "city": "Bir",
+   "state": "Himachal Pradesh",
+   "distancesKm": [
+    19,
+    32
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Lalkot Trail",
+   "lastStart": "2026-05-24",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "distancesKm": [
+    10,
+    20
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Munnar Mountain Marathon",
+   "lastStart": "2026-05-24",
+   "city": "Munnar",
+   "state": "Kerala",
+   "distancesKm": [
+    7,
+    10,
+    21,
+    42
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Freedom Bengaluru Half Marathon",
+   "lastStart": "2026-05-24",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Footloose Run",
+   "lastStart": "2026-05-24",
+   "city": "Gurugram",
+   "state": "Haryana",
+   "distancesKm": [
+    5,
+    10.5
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Lonavala Pre-Monsoon Trail",
+   "lastStart": "2026-05-31",
+   "city": "Lonavala",
+   "state": "Maharashtra",
+   "distancesKm": [
+    10,
+    25,
+    50
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Great Mawla Ghaati Ultra",
+   "lastStart": "2026-06-05",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "distancesKm": [
+    25,
+    50,
+    75,
+    100,
+    160,
+    320
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Tuffman Shimla Ultra",
+   "lastStart": "2026-06-06",
+   "city": "Mashobra",
+   "state": "Himachal Pradesh",
+   "distancesKm": [
+    10,
+    21,
+    30,
+    50,
+    80
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Bison Ultra Yercaud",
+   "lastStart": "2026-06-07",
+   "city": "Yercaud",
+   "state": "Tamil Nadu",
+   "distancesKm": [
+    18,
+    36,
+    45,
+    60
+   ],
+   "url": "https://bisonultra.com/",
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Kharghar Half Marathon",
+   "lastStart": "2026-06-07",
+   "city": "Navi Mumbai",
+   "state": "Maharashtra",
+   "distancesKm": [
+    3,
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Avantika Telangana Run",
+   "lastStart": "2026-06-07",
+   "city": "Hyderabad",
+   "state": "Telangana",
+   "distancesKm": [
+    3,
+    5,
+    10
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Pargad Heritage Run",
+   "lastStart": "2026-06-07",
+   "city": "Kolhapur",
+   "state": "Maharashtra",
+   "distancesKm": [
+    5,
+    10,
+    21.1
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Sethan Dome Summit Run",
+   "lastStart": "2026-06-13",
+   "city": "Manali",
+   "state": "Himachal Pradesh",
+   "distancesKm": [
+    16,
+    25,
+    50
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Lonavala Ultra",
+   "lastStart": "2026-06-14",
+   "city": "Lonavala",
+   "state": "Maharashtra",
+   "distancesKm": [
+    25,
+    50,
+    100
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Pondicherry Heritage Run",
+   "lastStart": "2026-06-14",
+   "city": "Puducherry",
+   "state": "Puducherry",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Bengaluru Half Marathon June Edition",
+   "lastStart": "2026-06-14",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "distancesKm": [
+    3,
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "BMF Ultra",
+   "lastStart": "2026-06-21",
+   "city": "Avati",
+   "state": "Karnataka",
+   "distancesKm": [
+    8,
+    15,
+    25,
+    50
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Great Himalayan Running Festival",
+   "lastStart": "2026-06-21",
+   "city": "Manali",
+   "state": "Himachal Pradesh",
+   "distancesKm": [
+    80,
+    480
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Mawlynnong Village Run",
+   "lastStart": "2026-06-21",
+   "city": "Mawlynnong",
+   "state": "Meghalaya",
+   "distancesKm": [
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Wayanad Monsoon Trail",
+   "lastStart": "2026-06-21",
+   "city": "Wayanad",
+   "state": "Kerala",
+   "distancesKm": [
+    15,
+    25
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Sinhagad Epic Trail",
+   "lastStart": "2026-06-27",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "distancesKm": [
+    11,
+    21,
+    30,
+    42
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Pune Monsoon Stadium Run",
+   "lastStart": "2026-06-27",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "distancesKm": [
+    100
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Shillong 10K Run",
+   "lastStart": "2026-06-27",
+   "city": "Shillong",
+   "state": "Meghalaya",
+   "distancesKm": [
+    10
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Foxed Run",
+   "lastStart": "2026-06-27",
+   "city": "Gurugram",
+   "state": "Haryana",
+   "distancesKm": [
+    5,
+    10.5,
+    21.1
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Mysuru Half Marathon (Birla Opus)",
+   "lastStart": "2026-06-28",
+   "city": "Mysuru",
+   "state": "Karnataka",
+   "distancesKm": [
+    3,
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Thane Monsoon 15K Run",
+   "lastStart": "2026-06-28",
+   "city": "Thane",
+   "state": "Maharashtra",
+   "distancesKm": [
+    3,
+    5,
+    10,
+    15
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Celebration Mysore Run June Edition",
+   "lastStart": "2026-06-28",
+   "city": "Mysuru",
+   "state": "Karnataka",
+   "distancesKm": [
+    3,
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Foxed Trail Run",
+   "lastStart": "2026-06-28",
+   "city": "Gurugram",
+   "state": "Haryana",
+   "distancesKm": [
+    7,
+    14,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Bengaluru 10K Challenge",
+   "lastStart": "2026-07-05",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "distancesKm": [
+    5,
+    10
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Fastest Delhi Half Marathon",
+   "lastStart": "2026-07-05",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "distancesKm": [
+    5,
+    10.5,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Wings Marathon",
+   "lastStart": "2026-07-05",
+   "city": "Noida",
+   "state": "Uttar Pradesh",
+   "distancesKm": [
+    5,
+    10,
+    21.1,
+    30
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Leh Marathon",
+   "lastStart": "2026-07-10",
+   "city": "Leh",
+   "state": "Ladakh",
+   "distancesKm": [
+    21,
+    42
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Desinganad Backwaters Marathon",
+   "lastStart": "2026-07-12",
+   "city": "Kollam",
+   "state": "Kerala",
+   "distancesKm": [
+    5,
+    10,
+    21.1
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Noida Monsoon Run",
+   "lastStart": "2026-07-12",
+   "city": "Noida",
+   "state": "Uttar Pradesh",
+   "distancesKm": [
+    3,
+    5,
+    10,
+    16,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Bhaag Meri Jaan Dwarka",
+   "lastStart": "2026-07-12",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Runtastics Dilse 6-Hour Midnight Run",
+   "lastStart": "2026-07-18",
+   "city": "Noida",
+   "state": "Uttar Pradesh",
+   "distancesKm": [],
+   "format": "6h",
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Spiti River Run",
+   "lastStart": "2026-07-19",
+   "city": "Kaza",
+   "state": "Himachal Pradesh",
+   "distancesKm": [
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Hexaware Dream Runners Half Marathon",
+   "lastStart": "2026-07-19",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "distancesKm": [
+    10,
+    21.1
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Lakes Forest Trail Run",
+   "lastStart": "2026-07-19",
+   "city": "Gurugram",
+   "state": "Haryana",
+   "distancesKm": [
+    5,
+    10.5,
+    21.1,
+    33,
+    42.2
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Kargil Vijay Diwas Half Marathon",
+   "lastStart": "2026-07-25",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Manali Adventure Trail",
+   "lastStart": "2026-07-26",
+   "city": "Manali",
+   "state": "Himachal Pradesh",
+   "distancesKm": [
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Bengaluru Monsoon Run",
+   "lastStart": "2026-07-26",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "distancesKm": [
+    5,
+    10
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Durshet Forest Marathon",
+   "lastStart": "2026-07-26",
+   "city": "Durshet",
+   "state": "Maharashtra",
+   "distancesKm": [
+    3,
+    5,
+    10,
+    15,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Belagavi Monsoon Ultra",
+   "lastStart": "2026-07-26",
+   "city": "Belagavi",
+   "state": "Karnataka",
+   "distancesKm": [
+    13,
+    25,
+    50
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Dwarka Half Marathon",
+   "lastStart": "2026-08-01",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "distancesKm": [
+    3,
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Indore Fun Run Night Marathon",
+   "lastStart": "2026-08-01",
+   "city": "Indore",
+   "state": "Madhya Pradesh",
+   "distancesKm": [
+    10
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Pune Marathon (Rohan More)",
+   "lastStart": "2026-08-02",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "distancesKm": [
+    5,
+    10,
+    21,
+    42
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Kalyan Monsoon Run",
+   "lastStart": "2026-08-02",
+   "city": "Kalyan",
+   "state": "Maharashtra",
+   "distancesKm": [
+    3,
+    5,
+    10
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Rajdari Monsoon Ultra",
+   "lastStart": "2026-08-02",
+   "city": "Varanasi",
+   "state": "Uttar Pradesh",
+   "distancesKm": [
+    15,
+    24,
+    52,
+    76
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Idovent Monsoon Run Bengaluru",
+   "lastStart": "2026-08-02",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "distancesKm": [
+    3,
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Gadinadu Lake Run",
+   "lastStart": "2026-08-02",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "distancesKm": [
+    3,
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Noida Half Marathon",
+   "lastStart": "2026-08-02",
+   "city": "Noida",
+   "state": "Uttar Pradesh",
+   "distancesKm": [
+    3,
+    5,
+    10,
+    21.1
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Ballari Runners Run",
+   "lastStart": "2026-08-02",
+   "city": "Ballari",
+   "state": "Karnataka",
+   "distancesKm": [
+    3,
+    5,
+    10,
+    16
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Raigad Run",
+   "lastStart": "2026-08-02",
+   "city": "Raigad",
+   "state": "Maharashtra",
+   "distancesKm": [
+    15,
+    21.1
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Trail to Heaven Ladakh",
+   "lastStart": "2026-08-06",
+   "city": "Leh",
+   "state": "Ladakh",
+   "distancesKm": [
+    42,
+    100,
+    160
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "The One Hundred Ladakh",
+   "lastStart": "2026-08-06",
+   "city": "Leh",
+   "state": "Ladakh",
+   "distancesKm": [
+    35,
+    100,
+    160
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "K2S Katraj To Sinhgad Adventure Race",
+   "lastStart": "2026-08-08",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "distancesKm": [
+    23
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Himachal Heritage Run",
+   "lastStart": "2026-08-09",
+   "city": "Dharamsala",
+   "state": "Himachal Pradesh",
+   "distancesKm": [
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Delhi Freedom Half Marathon",
+   "lastStart": "2026-08-09",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "distancesKm": [
+    2,
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Nandi Hills Monsoon Run",
+   "lastStart": "2026-08-09",
+   "city": "Nandi Hills",
+   "state": "Karnataka",
+   "distancesKm": [
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Dwarka Monsoon Run",
+   "lastStart": "2026-08-09",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "distancesKm": [
+    3,
+    5,
+    10,
+    21.1
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "FHS Holystico Run",
+   "lastStart": "2026-08-09",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "distancesKm": [
+    3,
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Stone Ridge Valley Marathon",
+   "lastStart": "2026-08-09",
+   "city": "Pahine",
+   "state": "Maharashtra",
+   "distancesKm": [
+    3,
+    5,
+    10,
+    15,
+    22
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Bengaluru Endurance Run",
+   "lastStart": "2026-08-13",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "distancesKm": [],
+   "format": "72h",
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Darjeeling Night 10K",
+   "lastStart": "2026-08-14",
+   "city": "Darjeeling",
+   "state": "West Bengal",
+   "distancesKm": [
+    10
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Hyderabad City Slam Monsoon Run",
+   "lastStart": "2026-08-15",
+   "city": "Hyderabad",
+   "state": "Telangana",
+   "distancesKm": [
+    16.1
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Bengaluru Ultra (Summer Edition)",
+   "lastStart": "2026-08-16",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "distancesKm": [
+    30,
+    60,
+    100
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Mount Abu Marathon",
+   "lastStart": "2026-08-16",
+   "city": "Mount Abu",
+   "state": "Rajasthan",
+   "distancesKm": [
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Palm Beach 10K Run",
+   "lastStart": "2026-08-22",
+   "city": "Navi Mumbai",
+   "state": "Maharashtra",
+   "distancesKm": [
+    5,
+    10
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Asola Trail",
+   "lastStart": "2026-08-23",
+   "city": "Faridabad",
+   "state": "Haryana",
+   "distancesKm": [
+    9,
+    23
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Coorg Trail Run",
+   "lastStart": "2026-08-23",
+   "city": "Coorg",
+   "state": "Karnataka",
+   "distancesKm": [
+    12,
+    25
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Spiti Marathon",
+   "lastStart": "2026-08-23",
+   "city": "Kaza",
+   "state": "Himachal Pradesh",
+   "distancesKm": [
+    10,
+    21,
+    42,
+    77
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Tuffman Half Marathon Delhi",
+   "lastStart": "2026-08-23",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "distancesKm": [
+    3,
+    5,
+    10.5,
+    21.1
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Fit India Bengaluru Run",
+   "lastStart": "2026-08-23",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "distancesKm": [
+    3,
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Green BLR",
+   "lastStart": "2026-08-23",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "distancesKm": [
+    3,
+    5,
+    10
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Eastern Express Highway 10K",
+   "lastStart": "2026-08-23",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "distancesKm": [
+    10
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Thiruporur Marathon",
+   "lastStart": "2026-08-23",
+   "city": "Thiruporur",
+   "state": "Tamil Nadu",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Kovai MarathON",
+   "lastStart": "2026-08-23",
+   "city": "Coimbatore",
+   "state": "Tamil Nadu",
+   "distancesKm": [
+    5,
+    10,
+    21.1
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Jotiba Dakkhan Hill Half Marathon",
+   "lastStart": "2026-08-23",
+   "city": "Kolhapur",
+   "state": "Maharashtra",
+   "distancesKm": [
+    5,
+    10,
+    21.1
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Gurgaon Half Marathon (Beyond F8)",
+   "lastStart": "2026-08-29",
+   "city": "Gurugram",
+   "state": "Haryana",
+   "distancesKm": [
+    3,
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Dwarka 10K Run",
+   "lastStart": "2026-08-29",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "distancesKm": [
+    3,
+    5,
+    10
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Avenue X Arks Run",
+   "lastStart": "2026-08-29",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "distancesKm": [
+    10
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Varsha Marathon",
+   "lastStart": "2026-08-30",
+   "city": "Gondia",
+   "state": "Maharashtra",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Mumbai Half Marathon",
+   "lastStart": "2026-08-30",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "NMDC Hyderabad Marathon",
+   "lastStart": "2026-08-30",
+   "city": "Hyderabad",
+   "state": "Telangana",
+   "distancesKm": [
+    5,
+    10,
+    21,
+    42
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Felix Plaza Family Run",
+   "lastStart": "2026-08-30",
+   "city": "Gurugram",
+   "state": "Haryana",
+   "distancesKm": [
+    3,
+    5,
+    10
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Nainital Monsoon Run",
+   "lastStart": "2026-08-30",
+   "city": "Nainital",
+   "state": "Uttarakhand",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Mana Run Vizag",
+   "lastStart": "2026-08-30",
+   "city": "Visakhapatnam",
+   "state": "Andhra Pradesh",
+   "distancesKm": [
+    1,
+    2,
+    3,
+    5,
+    10
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Say No To Drugs Freedom Run",
+   "lastStart": "2026-08-30",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "distancesKm": [
+    5,
+    10,
+    21.1
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Sohra International Half Marathon",
+   "lastStart": "2026-09-04",
+   "city": "Cherrapunji",
+   "state": "Meghalaya",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Chennai Trail Ultra",
+   "lastStart": "2026-09-06",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "distancesKm": [
+    16,
+    32,
+    50
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Goa Pre-Season Run",
+   "lastStart": "2026-09-06",
+   "city": "Panaji",
+   "state": "Goa",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Mumbai 10K Challenge",
+   "lastStart": "2026-09-06",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "distancesKm": [
+    5,
+    10
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Run for Cancer Awareness Hyderabad",
+   "lastStart": "2026-09-06",
+   "city": "Hyderabad",
+   "state": "Telangana",
+   "distancesKm": [
+    5,
+    10
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Redtape 10K Run Delhi",
+   "lastStart": "2026-09-06",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "distancesKm": [
+    5,
+    10
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Silk Route Ultra 122K",
+   "lastStart": "2026-09-10",
+   "city": "Leh",
+   "state": "Ladakh",
+   "distancesKm": [
+    122
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Khardung La Challenge",
+   "lastStart": "2026-09-11",
+   "city": "Leh",
+   "state": "Ladakh",
+   "distancesKm": [
+    72
+   ],
+   "url": "https://ladakhmarathon.com/races/khardung-la-challenge",
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Ladakh Marathon",
+   "lastStart": "2026-09-13",
+   "city": "Leh",
+   "state": "Ladakh",
+   "distancesKm": [
+    5,
+    11.2,
+    21,
+    42
+   ],
+   "url": "https://ladakhmarathon.com/",
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Dibrugarh Half Marathon",
+   "lastStart": "2026-09-13",
+   "city": "Dibrugarh",
+   "state": "Assam",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Imphal Marathon",
+   "lastStart": "2026-09-13",
+   "city": "Imphal",
+   "state": "Manipur",
+   "distancesKm": [
+    10,
+    21,
+    42
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "New Balance City Series Delhi",
+   "lastStart": "2026-09-13",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "distancesKm": [
+    5.3,
+    10
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Patnitop Mountain Marathon",
+   "lastStart": "2026-09-13",
+   "city": "Patnitop",
+   "state": "Jammu and Kashmir",
+   "distancesKm": [
+    10,
+    21,
+    42
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Kovalam Marathon",
+   "lastStart": "2026-09-13",
+   "city": "Thiruvananthapuram",
+   "state": "Kerala",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Bengaluru Freshathon",
+   "lastStart": "2026-09-13",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "distancesKm": [
+    3,
+    5,
+    10
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "SPJ 10K Run Pune",
+   "lastStart": "2026-09-13",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "distancesKm": [
+    3,
+    5,
+    10
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Kondaveedu Trail Run",
+   "lastStart": "2026-09-15",
+   "city": "Guntur",
+   "state": "Andhra Pradesh",
+   "distancesKm": [
+    5,
+    10,
+    25
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Bigfoot Backyard Ultra Pune",
+   "lastStart": "2026-09-19",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "distancesKm": [],
+   "format": "backyard",
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Youth First Marathon",
+   "lastStart": "2026-09-20",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "distancesKm": [
+    3,
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Mussoorie Mountain Trail",
+   "lastStart": "2026-09-20",
+   "city": "Mussoorie",
+   "state": "Uttarakhand",
+   "distancesKm": [
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Harvest Gold Global Race",
+   "lastStart": "2026-09-20",
+   "city": "Gurugram",
+   "state": "Haryana",
+   "distancesKm": [
+    3,
+    5,
+    10
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Run for Humanity",
+   "lastStart": "2026-09-20",
+   "city": "Jaipur",
+   "state": "Rajasthan",
+   "distancesKm": [
+    3,
+    5,
+    10
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Chase 10K Noida",
+   "lastStart": "2026-09-20",
+   "city": "Noida",
+   "state": "Uttar Pradesh",
+   "distancesKm": [
+    2,
+    5,
+    10
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Tamralipta Ultra",
+   "lastStart": "2026-09-20",
+   "city": "Tamluk",
+   "state": "West Bengal",
+   "distancesKm": [
+    50,
+    75,
+    100
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Hennur Bamboo Ultra",
+   "lastStart": "2026-09-25",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "distancesKm": [
+    30,
+    50,
+    80,
+    100,
+    160,
+    220
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Wipro Bengaluru Marathon",
+   "lastStart": "2026-09-27",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "distancesKm": [
+    5,
+    10,
+    21,
+    42
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Dehradun Against Drugs 10K",
+   "lastStart": "2026-09-27",
+   "city": "Dehradun",
+   "state": "Uttarakhand",
+   "distancesKm": [
+    5,
+    10
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "NaneGhat Ultra",
+   "lastStart": "2026-09-27",
+   "city": "Naneghat",
+   "state": "Maharashtra",
+   "distancesKm": [
+    25
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Pune Trail Run",
+   "lastStart": "2026-09-27",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "distancesKm": [
+    12,
+    25
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Kauvery Marathon",
+   "lastStart": "2026-09-27",
+   "city": null,
+   "state": "Tamil Nadu",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Runway Marathon Dwarka",
+   "lastStart": "2026-09-27",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "distancesKm": [
+    3,
+    5,
+    10
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Matheran Endurathon Monsoon Edition",
+   "lastStart": "2026-09-27",
+   "city": "Matheran",
+   "state": "Maharashtra",
+   "distancesKm": [
+    5,
+    10,
+    21,
+    35,
+    50
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Kota Gandiv Marathon",
+   "lastStart": "2026-09-27",
+   "city": "Kota",
+   "state": "Rajasthan",
+   "distancesKm": [
+    5,
+    10,
+    21.1
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Elevate Miles Gurugram Half Marathon",
+   "lastStart": "2026-09-27",
+   "city": "Gurugram",
+   "state": "Haryana",
+   "distancesKm": [
+    3,
+    5,
+    10.5,
+    21.1
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Faridabad Half Marathon",
+   "lastStart": "2026-09-27",
+   "city": "Faridabad",
+   "state": "Haryana",
+   "distancesKm": [
+    3,
+    5,
+    10,
+    21.1
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Namma Run Chennai",
+   "lastStart": "2026-09-27",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "distancesKm": [
+    1,
+    2,
+    3,
+    5,
+    10
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Mukteshwar Ultra",
+   "lastStart": "2026-10-01",
+   "city": "Mukteshwar",
+   "state": "Uttarakhand",
+   "distancesKm": [],
+   "format": "ultra",
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Indrahar Summit Run",
+   "lastStart": "2026-10-03",
+   "city": "McLeodganj",
+   "state": "Himachal Pradesh",
+   "distancesKm": [
+    10,
+    15,
+    20,
+    30
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Sarmang Dehradun Marathon",
+   "lastStart": "2026-10-04",
+   "city": "Dehradun",
+   "state": "Uttarakhand",
+   "distancesKm": [
+    5,
+    10,
+    21,
+    42,
+    51
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Darjeeling Mountain Marathon",
+   "lastStart": "2026-10-04",
+   "city": "Darjeeling",
+   "state": "West Bengal",
+   "distancesKm": [
+    10,
+    21,
+    42
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Punjab Half Marathon",
+   "lastStart": "2026-10-04",
+   "city": "Chandigarh",
+   "state": "Chandigarh",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Tirupati Temple Run",
+   "lastStart": "2026-10-04",
+   "city": "Tirupati",
+   "state": "Andhra Pradesh",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Ikris Run",
+   "lastStart": "2026-10-04",
+   "city": "Noida",
+   "state": "Uttar Pradesh",
+   "distancesKm": [
+    3,
+    5,
+    10
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Run for Child Health",
+   "lastStart": "2026-10-04",
+   "city": "Hyderabad",
+   "state": "Telangana",
+   "distancesKm": [
+    3,
+    5,
+    10
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Nainital Trail Ultra",
+   "lastStart": "2026-10-04",
+   "city": "Nainital",
+   "state": "Uttarakhand",
+   "distancesKm": [
+    31,
+    51,
+    64
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "SEARATHON",
+   "lastStart": "2026-10-10",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "distancesKm": [
+    3,
+    5,
+    10
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Bigfoot Backyard Ultra Ahmedabad",
+   "lastStart": "2026-10-10",
+   "city": "Ahmedabad",
+   "state": "Gujarat",
+   "distancesKm": [],
+   "format": "backyard",
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Kolkata Half Marathon (Oct)",
+   "lastStart": "2026-10-11",
+   "city": "Kolkata",
+   "state": "West Bengal",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Puri Beach Marathon",
+   "lastStart": "2026-10-11",
+   "city": "Puri",
+   "state": "Odisha",
+   "distancesKm": [
+    5,
+    10,
+    21,
+    42
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Sikkim Marathon",
+   "lastStart": "2026-10-11",
+   "city": "Gangtok",
+   "state": "Sikkim",
+   "distancesKm": [
+    10,
+    21,
+    42
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Solang Sky Ultra",
+   "lastStart": "2026-10-11",
+   "city": "Manali",
+   "state": "Himachal Pradesh",
+   "distancesKm": [
+    14,
+    30,
+    60,
+    100
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "World Mental Health Day Run Bengaluru",
+   "lastStart": "2026-10-11",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "distancesKm": [
+    3,
+    5,
+    10
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Namma Run Bengaluru",
+   "lastStart": "2026-10-11",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "distancesKm": [
+    3,
+    5,
+    10
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Chennai Soldierathon",
+   "lastStart": "2026-10-11",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "distancesKm": [
+    3,
+    5,
+    10
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Chandigarh Marathon & Wellness",
+   "lastStart": "2026-10-11",
+   "city": "Chandigarh",
+   "state": "Chandigarh",
+   "distancesKm": [
+    3,
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Itanagar Half Marathon",
+   "lastStart": "2026-10-18",
+   "city": "Itanagar",
+   "state": "Arunachal Pradesh",
+   "distancesKm": [
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Mysuru 10K",
+   "lastStart": "2026-10-18",
+   "city": "Mysuru",
+   "state": "Karnataka",
+   "distancesKm": [
+    3,
+    5,
+    10
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Rajasthan Heritage Marathon",
+   "lastStart": "2026-10-18",
+   "city": "Udaipur",
+   "state": "Rajasthan",
+   "distancesKm": [
+    5,
+    10,
+    21,
+    42
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Vedanta Delhi Half Marathon",
+   "lastStart": "2026-10-18",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "url": "https://vedantadelhihalfmarathon.procam.in/",
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Visakhapatnam Marathon",
+   "lastStart": "2026-10-18",
+   "city": "Visakhapatnam",
+   "state": "Andhra Pradesh",
+   "distancesKm": [
+    5,
+    10,
+    21,
+    42
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Bhatti Lakes Ultra",
+   "lastStart": "2026-10-23",
+   "city": "Faridabad",
+   "state": "Haryana",
+   "distancesKm": [
+    30,
+    50,
+    80,
+    100,
+    160,
+    200
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Aizawl Marathon",
+   "lastStart": "2026-10-25",
+   "city": "Aizawl",
+   "state": "Mizoram",
+   "distancesKm": [
+    10,
+    21,
+    42
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Kohima Autumn Run",
+   "lastStart": "2026-10-25",
+   "city": "Kohima",
+   "state": "Nagaland",
+   "distancesKm": [
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Nainital Marathon",
+   "lastStart": "2026-10-25",
+   "city": "Nainital",
+   "state": "Uttarakhand",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Spice Coast Marathon",
+   "lastStart": "2026-10-25",
+   "city": "Kochi",
+   "state": "Kerala",
+   "distancesKm": [
+    5,
+    21,
+    42
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Celebration Mysuru Half Marathon",
+   "lastStart": "2026-10-25",
+   "city": "Mysuru",
+   "state": "Karnataka",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "IPA Neerathon Bengaluru",
+   "lastStart": "2026-10-25",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "distancesKm": [
+    3,
+    5,
+    10
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Belagavi Hill Survival Challenge",
+   "lastStart": "2026-10-25",
+   "city": "Belagavi",
+   "state": "Karnataka",
+   "distancesKm": [
+    13,
+    25,
+    50
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Kashmir Marathon",
+   "lastStart": "2026-10-25",
+   "city": "Srinagar",
+   "state": "Jammu and Kashmir",
+   "distancesKm": [
+    21.1,
+    42.2
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Himalayan 100 Mile Stage Race",
+   "lastStart": "2026-10-29",
+   "city": "Darjeeling",
+   "state": "West Bengal",
+   "distancesKm": [
+    100,
+    160
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Jawadhu Hills Ultra",
+   "lastStart": "2026-10-31",
+   "city": "Jamanamarathur",
+   "state": "Tamil Nadu",
+   "distancesKm": [
+    25,
+    50,
+    85
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Manali Marathon",
+   "lastStart": "2026-10-31",
+   "city": "Manali",
+   "state": "Himachal Pradesh",
+   "distancesKm": [
+    5,
+    10,
+    21,
+    42,
+    100
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Mt. Everest Challenge Marathon",
+   "lastStart": "2026-10-31",
+   "city": "Sandakphu",
+   "state": "West Bengal",
+   "distancesKm": [
+    42
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Adi Kailash Parikrama Run",
+   "lastStart": "2026-11-01",
+   "city": "Gunji",
+   "state": "Uttarakhand",
+   "distancesKm": [
+    5,
+    10,
+    21,
+    42,
+    60
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Winter Delhi Half Marathon",
+   "lastStart": "2026-11-01",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "distancesKm": [
+    3,
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Bhubaneswar-Cuttack Twin City Marathon",
+   "lastStart": "2026-11-01",
+   "city": "Bhubaneswar",
+   "state": "Odisha",
+   "distancesKm": [
+    5,
+    10,
+    21,
+    42
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Khadakwasla Ultra",
+   "lastStart": "2026-11-01",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "distancesKm": [
+    25,
+    35,
+    55,
+    75,
+    100
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Hoysala Hustle",
+   "lastStart": "2026-11-01",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Lucknow Run",
+   "lastStart": "2026-11-01",
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "distancesKm": [
+    3,
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Jhansi Half Marathon",
+   "lastStart": "2026-11-01",
+   "city": "Jhansi",
+   "state": "Uttar Pradesh",
+   "distancesKm": [
+    21.1
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Amritsar Half Marathon",
+   "lastStart": "2026-11-08",
+   "city": "Amritsar",
+   "state": "Punjab",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Aurangabad Marathon",
+   "lastStart": "2026-11-08",
+   "city": "Aurangabad",
+   "state": "Maharashtra",
+   "distancesKm": [
+    5,
+    10,
+    21,
+    42
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Kakinada Marathon",
+   "lastStart": "2026-11-08",
+   "city": "Kakinada",
+   "state": "Andhra Pradesh",
+   "distancesKm": [
+    10,
+    21,
+    42
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Kolkata Night Marathon",
+   "lastStart": "2026-11-08",
+   "city": "Kolkata",
+   "state": "West Bengal",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Meerut Half Marathon",
+   "lastStart": "2026-11-08",
+   "city": "Meerut",
+   "state": "Uttar Pradesh",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "ADR Ravine Run",
+   "lastStart": "2026-11-09",
+   "city": "Gandhinagar",
+   "state": "Gujarat",
+   "distancesKm": [
+    10,
+    21,
+    32
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "The Coffee Trails",
+   "lastStart": "2026-11-09",
+   "city": "Coorg",
+   "state": "Karnataka",
+   "distancesKm": [
+    11,
+    35,
+    65
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Bigfoot Backyard Ultra Chandigarh",
+   "lastStart": "2026-11-14",
+   "city": "Chandigarh",
+   "state": "Chandigarh",
+   "distancesKm": [],
+   "format": "backyard",
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Adani Ahmedabad Marathon",
+   "lastStart": "2026-11-15",
+   "city": "Ahmedabad",
+   "state": "Gujarat",
+   "distancesKm": [
+    5,
+    10,
+    21,
+    42
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Bison Marathon",
+   "lastStart": "2026-11-15",
+   "city": "Kohima",
+   "state": "Nagaland",
+   "distancesKm": [
+    10,
+    21,
+    42
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Lucknow Half Marathon",
+   "lastStart": "2026-11-15",
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Panaji Half Marathon",
+   "lastStart": "2026-11-15",
+   "city": "Panaji",
+   "state": "Goa",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Shillong Marathon",
+   "lastStart": "2026-11-15",
+   "city": "Shillong",
+   "state": "Meghalaya",
+   "distancesKm": [
+    5,
+    10,
+    21,
+    42
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "UST Trivandrum Marathon",
+   "lastStart": "2026-11-15",
+   "city": "Thiruvananthapuram",
+   "state": "Kerala",
+   "distancesKm": [
+    5,
+    10,
+    21,
+    42
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Lokmat MahaMarathon Kolhapur",
+   "lastStart": "2026-11-16",
+   "city": "Kolhapur",
+   "state": "Maharashtra",
+   "distancesKm": [
+    3,
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Bengaluru Half Marathon",
+   "lastStart": "2026-11-22",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Bhubaneswar Half Marathon",
+   "lastStart": "2026-11-22",
+   "city": "Bhubaneswar",
+   "state": "Odisha",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Jodhpur Marathon",
+   "lastStart": "2026-11-22",
+   "city": "Jodhpur",
+   "state": "Rajasthan",
+   "distancesKm": [
+    5,
+    10,
+    21,
+    42
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Ludhiana Half Marathon",
+   "lastStart": "2026-11-22",
+   "city": "Ludhiana",
+   "state": "Punjab",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Malnad Ultra",
+   "lastStart": "2026-11-22",
+   "city": "Mallanduru",
+   "state": "Karnataka",
+   "distancesKm": [
+    50,
+    100
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Mysuru Marathon",
+   "lastStart": "2026-11-22",
+   "city": "Mysuru",
+   "state": "Karnataka",
+   "distancesKm": [
+    5,
+    10,
+    21,
+    42
+   ],
+   "url": "https://mysurumarathon.com/",
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Rourkela Half Marathon",
+   "lastStart": "2026-11-22",
+   "city": "Rourkela",
+   "state": "Odisha",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Erode Marathon",
+   "lastStart": "2026-11-22",
+   "city": "Erode",
+   "state": "Tamil Nadu",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Yashoda Half Marathon",
+   "lastStart": "2026-11-22",
+   "city": "Ghaziabad",
+   "state": "Uttar Pradesh",
+   "distancesKm": [
+    3,
+    5,
+    10,
+    21.1
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Assam Rifles Half Marathon Shillong",
+   "lastStart": "2026-11-22",
+   "city": "Shillong",
+   "state": "Meghalaya",
+   "distancesKm": [
+    5,
+    10,
+    21.1
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Baramati Power Marathon",
+   "lastStart": "2026-11-28",
+   "city": "Baramati",
+   "state": "Maharashtra",
+   "distancesKm": [
+    5,
+    10,
+    21,
+    42
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Coimbatore Half Marathon",
+   "lastStart": "2026-11-29",
+   "city": "Coimbatore",
+   "state": "Tamil Nadu",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Indore Marathon",
+   "lastStart": "2026-11-29",
+   "city": "Indore",
+   "state": "Madhya Pradesh",
+   "distancesKm": [
+    5,
+    10,
+    21,
+    42
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Kochi Half Marathon",
+   "lastStart": "2026-11-29",
+   "city": "Kochi",
+   "state": "Kerala",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "TCS Noida 10K",
+   "lastStart": "2026-11-29",
+   "city": "Noida",
+   "state": "Uttar Pradesh",
+   "distancesKm": [
+    5,
+    10
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Tirupur Half Marathon",
+   "lastStart": "2026-11-29",
+   "city": "Tirupur",
+   "state": "Tamil Nadu",
+   "distancesKm": [
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Mussoorie Ultra",
+   "lastStart": "2026-11-29",
+   "city": "Mussoorie",
+   "state": "Uttarakhand",
+   "distancesKm": [
+    3,
+    5,
+    10,
+    21,
+    42,
+    50
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Tata Steel Jamshedpur Half Marathon",
+   "lastStart": "2026-11-29",
+   "city": "Jamshedpur",
+   "state": "Jharkhand",
+   "distancesKm": [
+    21.1
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Vedanta Pink City Half Marathon",
+   "lastStart": "2026-11-29",
+   "city": "Jaipur",
+   "state": "Rajasthan",
+   "distancesKm": [
+    5,
+    10,
+    21.1
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Brute Basar Run",
+   "lastStart": "2026-11-30",
+   "city": "Basar",
+   "state": "Telangana",
+   "distancesKm": [
+    5,
+    10,
+    30,
+    50
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Sargakshetra Marathon",
+   "lastStart": "2026-11-30",
+   "city": "Changanacherry",
+   "state": "Kerala",
+   "distancesKm": [
+    1,
+    3,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  },
+  {
+   "name": "Lokmat Maha Mumbai MahaMarathon",
+   "lastStart": "2026-11-30",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "distancesKm": [
+    3,
+    5,
+    10,
+    21
+   ],
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+  }
+ ]
+}

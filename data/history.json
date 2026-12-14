@@ -1,0 +1,1686 @@
+[
+ {
+  "name": "Dudhsagar Ultra Trail",
+  "lastStart": "2026-12-06",
+  "city": "South Goa",
+  "state": "Goa",
+  "terrain": "trail",
+  "distancesKm": [
+   3,
+   10,
+   21,
+   50,
+   100
+  ],
+  "url": "https://www.zenmountain.in/event/dudhsagar-ultra-trail",
+  "organiser": "Grand Indian Trails",
+  "evidence": "https://www.zenmountain.in/event/dudhsagar-ultra-trail"
+ },
+ {
+  "name": "Ultribe Paderu",
+  "lastStart": "2026-12-06",
+  "city": "Alluri Sitharama Raju",
+  "state": "Andhra Pradesh",
+  "terrain": "trail",
+  "distancesKm": [
+   10,
+   25,
+   50,
+   110
+  ],
+  "url": "https://www.vtra.run/ultribe-paderu",
+  "organiser": "Vishaka Trail Running Association",
+  "evidence": "https://www.vtra.run/ultribe-paderu"
+ },
+ {
+  "name": "SRT Ultra",
+  "lastStart": "2026-12-12",
+  "city": "Satara",
+  "state": "Maharashtra",
+  "terrain": "trail",
+  "distancesKm": [
+   11,
+   25,
+   53,
+   100
+  ],
+  "url": "https://www.wgrf.in/",
+  "organiser": "Western Ghats Running Foundation",
+  "evidence": "https://www.wgrf.in/"
+ },
+ {
+  "name": "Mysuru Marathon",
+  "lastStart": "2026-12-13",
+  "city": "Mysuru",
+  "state": "Karnataka",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1,
+   42.2
+  ],
+  "url": "https://mysurumarathon.com/",
+  "organiser": "NEB Sports",
+  "evidence": "https://mysurumarathon.com/"
+ },
+ {
+  "name": "SKF Goa River Marathon",
+  "lastStart": "2026-12-13",
+  "city": "Vasco da Gama",
+  "state": "Goa",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1,
+   32.2,
+   42.2
+  ],
+  "url": "https://www.skfgoarivermarathon.com/",
+  "organiser": "Vasco Sports Club",
+  "evidence": "https://www.skfgoarivermarathon.com/"
+ },
+ {
+  "name": "Vasai-Virar Mayor's Marathon",
+  "lastStart": "2026-12-13",
+  "city": "Vasai-Virar",
+  "state": "Maharashtra",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1,
+   42.2
+  ],
+  "url": "https://www.vvmmm.in/",
+  "organiser": "Vasai-Virar City Municipal Corporation",
+  "evidence": "https://www.vvmmm.in/"
+ },
+ {
+  "name": "Dwarka Legends Half Marathon",
+  "lastStart": "2026-12-13",
+  "city": "Dwarka",
+  "state": "Delhi",
+  "terrain": "road",
+  "distancesKm": [
+   2,
+   5,
+   10,
+   21.1
+  ],
+  "url": "https://www.district.in/events/dwarka-legends-half-marathon-dec13-2026-buy-tickets",
+  "organiser": "Noble Foundation Trust",
+  "evidence": "https://www.district.in/events/dwarka-legends-half-marathon-dec13-2026-buy-tickets"
+ },
+ {
+  "name": "SBI Green Marathon S7 | Bhopal",
+  "lastStart": "2026-12-13",
+  "city": "Bhopal",
+  "state": "Madhya Pradesh",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1
+  ],
+  "url": "https://www.district.in/events/sbi-green-marathon-s7--bhopal-buy-tickets",
+  "organiser": "Entertainment Network India Limited - Radio Mirchi (Mumbai)",
+  "evidence": "https://www.district.in/events/sbi-green-marathon-s7--bhopal-buy-tickets"
+ },
+ {
+  "name": "SBI Green Marathon S7 | Guwahati",
+  "lastStart": "2026-12-13",
+  "city": "Guwahati",
+  "state": "Assam",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1
+  ],
+  "url": "https://www.district.in/events/sbi-green-marathon-s7--guwahati-buy-tickets",
+  "organiser": "Entertainment Network India Limited - Radio Mirchi (Mumbai)",
+  "evidence": "https://www.district.in/events/sbi-green-marathon-s7--guwahati-buy-tickets"
+ },
+ {
+  "name": "THE BORDER 2026 - JAISALMER TO LAUNGEWALA | 100 MILES | 100 KM | 50 KM",
+  "lastStart": "2026-12-19",
+  "city": "Jaisalmer",
+  "state": "Rajasthan",
+  "terrain": "road",
+  "distancesKm": [
+   50,
+   100,
+   160.9
+  ],
+  "url": "https://konfhub.com/the-border-2026",
+  "organiser": "The Hell Race",
+  "evidence": "https://konfhub.com/the-border-2026"
+ },
+ {
+  "name": "Goda Epic Trail Marathon",
+  "lastStart": "2026-12-20",
+  "city": "Nashik",
+  "state": "Maharashtra",
+  "terrain": "trail",
+  "distancesKm": [
+   5,
+   10,
+   15,
+   21,
+   46
+  ],
+  "url": "https://www.godavariexpedition.in/",
+  "organiser": "G5 Foundation",
+  "evidence": "https://www.godavariexpedition.in/"
+ },
+ {
+  "name": "Tata Steel World 25K Kolkata",
+  "lastStart": "2026-12-20",
+  "city": "Kolkata",
+  "state": "West Bengal",
+  "terrain": "road",
+  "distancesKm": [
+   25
+  ],
+  "url": "https://tsw25k.impact360.org.in/",
+  "organiser": "Procam International",
+  "evidence": "https://tsw25k.impact360.org.in/"
+ },
+ {
+  "name": "Times Internet Half Marathon | Bengaluru",
+  "lastStart": "2026-12-20",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "terrain": "road",
+  "distancesKm": [
+   3,
+   5,
+   10,
+   21
+  ],
+  "url": "https://www.district.in/events/times-internet-half-marathon--bangalore-buy-tickets",
+  "organiser": "Times Internet Limited",
+  "evidence": "https://www.district.in/events/times-internet-half-marathon--bangalore-buy-tickets"
+ },
+ {
+  "name": "Udupi Full Marathon",
+  "lastStart": "2026-12-20",
+  "city": "Udupi",
+  "state": "Karnataka",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1,
+   42.2
+  ],
+  "url": "https://www.udupimarathon.com",
+  "organiser": "NEB Sports",
+  "evidence": "https://www.udupimarathon.com"
+ },
+ {
+  "name": "Rotary Queen City Half Marathon",
+  "lastStart": "2026-12-20",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1
+  ],
+  "url": "https://bookmyrace.in/events/rotary-queen-city-half-marathon-2026",
+  "organiser": "Rotary Club of Bombay Queen City",
+  "evidence": "https://bookmyrace.in/events/rotary-queen-city-half-marathon-2026"
+ },
+ {
+  "name": "Thump Celebration Bengaluru Half Marathon and 10K",
+  "lastStart": "2026-12-20",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1,
+   32
+  ],
+  "url": "https://www.district.in/events/thump-celebration-bengaluru-12-marathon-and-10k-run-2026-dec19-2026-buy-tickets",
+  "organiser": "Life Is Calling Sports Management",
+  "evidence": "https://www.district.in/events/thump-celebration-bengaluru-12-marathon-and-10k-run-2026-dec19-2026-buy-tickets"
+ },
+ {
+  "name": "Athak Ultra Stadium Run",
+  "lastStart": "2026-12-20",
+  "city": "Lucknow",
+  "state": "Uttar Pradesh",
+  "terrain": "trail",
+  "distancesKm": [],
+  "url": "https://ultraracecalendar.com/events/5100/athak-ultra-stadium-run/",
+  "organiser": null,
+  "evidence": "https://ultraracecalendar.com/calendar/all/ultras/india/"
+ },
+ {
+  "name": "CapitalTrails Race Series",
+  "lastStart": "2026-12-20",
+  "city": "Haryana",
+  "state": "Haryana",
+  "terrain": "trail",
+  "distancesKm": [],
+  "url": "https://ultraracecalendar.com/events/5039/capitaltrails-race-series/",
+  "organiser": null,
+  "evidence": "https://ultraracecalendar.com/calendar/all/ultras/india/"
+ },
+ {
+  "name": "Healthon Half Marathon Kanpur",
+  "lastStart": "2026-12-20",
+  "city": "Kanpur",
+  "state": "Uttar Pradesh",
+  "terrain": "road",
+  "distancesKm": [
+   2,
+   5,
+   10,
+   21
+  ],
+  "url": "https://www.district.in/events/healthon-half-marathon-kanpur-buy-tickets",
+  "organiser": "JAGRAN PRAKASHAN LIMITED",
+  "evidence": "https://www.district.in/events/healthon-half-marathon-kanpur-buy-tickets"
+ },
+ {
+  "name": "SBI Green Marathon S7 | Hyderabad",
+  "lastStart": "2026-12-20",
+  "city": "Hyderabad",
+  "state": "Telangana",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1
+  ],
+  "url": "https://www.district.in/events/sbi-green-marathon-s7--hyderabad-buy-tickets",
+  "organiser": "Entertainment Network India Limited - Radio Mirchi (Mumbai)",
+  "evidence": "https://www.district.in/events/sbi-green-marathon-s7--hyderabad-buy-tickets"
+ },
+ {
+  "name": "Thump Celebration Bengaluru | Half Marathon and 10K Run",
+  "lastStart": "2026-12-20",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21,
+   32.2
+  ],
+  "url": "https://www.district.in/events/thump-celebration-bengaluru-12-marathon-and-10k-run-2026-dec19-2026-buy-tickets",
+  "organiser": "LIFE'S CALLING SPORTS MGMT PRIVATE LIMITED",
+  "evidence": "https://www.district.in/events/thump-celebration-bengaluru-12-marathon-and-10k-run-2026-dec19-2026-buy-tickets"
+ },
+ {
+  "name": "Garhwal Highline",
+  "lastStart": "2026-12-25",
+  "city": "Pauri Garhwal",
+  "state": "Uttarakhand",
+  "terrain": "trail",
+  "distancesKm": [
+   50,
+   100,
+   161,
+   220
+  ],
+  "url": "https://www.zenmountain.in/event/globeracers-garhwal-highline",
+  "organiser": "Globeracers",
+  "evidence": "https://www.zenmountain.in/event/globeracers-garhwal-highline"
+ },
+ {
+  "name": "Kaziranga Ultra Trails",
+  "lastStart": "2026-12-27",
+  "city": "Golaghat",
+  "state": "Assam",
+  "terrain": "road",
+  "distancesKm": [
+   10,
+   25,
+   50
+  ],
+  "url": "https://www.zenmountain.in/event/kaziranga-ultra-trails",
+  "organiser": "Adian Business Solutions",
+  "evidence": "https://www.zenmountain.in/event/kaziranga-ultra-trails"
+ },
+ {
+  "name": "Kaziranga Trail Ultra",
+  "lastStart": "2026-12-27",
+  "city": "Kaziranga",
+  "state": "Assam",
+  "terrain": "trail",
+  "distancesKm": [],
+  "url": "https://ultraracecalendar.com/events/11302/kaziranga-trail-ultra/",
+  "organiser": null,
+  "evidence": "https://ultraracecalendar.com/calendar/all/ultras/india/"
+ },
+ {
+  "name": "Freshworks Chennai Marathon",
+  "lastStart": "2027-01-03",
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "terrain": "road",
+  "distancesKm": [
+   10,
+   21.1,
+   32,
+   42.2
+  ],
+  "url": "https://thechennaimarathon.com/",
+  "organiser": "Chennai Runners",
+  "evidence": "https://thechennaimarathon.com/"
+ },
+ {
+  "name": "Aravali Trails Gurgaon",
+  "lastStart": "2027-01-03",
+  "city": "Gurugram",
+  "state": "Haryana",
+  "terrain": "trail",
+  "distancesKm": [],
+  "url": "https://www.trailfemmes.com/event-details-registration/aravali-trails-gurgaon-1",
+  "organiser": null,
+  "evidence": "https://www.trailfemmes.com/event-details-registration/aravali-trails-gurgaon-1"
+ },
+ {
+  "name": "Matheran Ultra",
+  "lastStart": "2027-01-09",
+  "city": "Raigad",
+  "state": "Maharashtra",
+  "terrain": "trail",
+  "distancesKm": [
+   10,
+   30,
+   50
+  ],
+  "url": "https://www.zenmountain.in/event/matheran-ultra",
+  "organiser": "Run Monks",
+  "evidence": "https://www.zenmountain.in/event/matheran-ultra"
+ },
+ {
+  "name": "Vagamon Ultrail",
+  "lastStart": "2027-01-10",
+  "city": "Idukki",
+  "state": "Kerala",
+  "terrain": "trail",
+  "distancesKm": [
+   10,
+   36,
+   60
+  ],
+  "url": "https://www.vagamonultrail.in/",
+  "organiser": "Soles of Cochin",
+  "evidence": "https://www.vagamonultrail.in/"
+ },
+ {
+  "name": "Ekal Run Kolkata",
+  "lastStart": "2027-01-10",
+  "city": "Kolkata",
+  "state": "West Bengal",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1
+  ],
+  "url": "https://bookmyrace.in/events/ekal-run-kolkata-2027",
+  "organiser": "FTS Yuva Kolkata",
+  "evidence": "https://bookmyrace.in/events/ekal-run-kolkata-2027"
+ },
+ {
+  "name": "BGRE Powai Run",
+  "lastStart": "2027-01-10",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "terrain": "road",
+  "distancesKm": [
+   4,
+   10
+  ],
+  "url": "https://www.district.in/events/bgre-powai-run-2027-buy-tickets",
+  "organiser": "ROTARY CLUB OF MUMBAI LAKERS CHARITIES TRUST",
+  "evidence": "https://www.district.in/events/bgre-powai-run-2027-buy-tickets"
+ },
+ {
+  "name": "I-Run Goa Marathon",
+  "lastStart": "2027-01-10",
+  "city": "Taleigao",
+  "state": "Goa",
+  "terrain": "road",
+  "distancesKm": [
+   2,
+   5,
+   10,
+   21,
+   32
+  ],
+  "url": "https://www.district.in/events/irun-goa-marathon-2027-jan9-2027-buy-tickets",
+  "organiser": "IRUNGOA MARATHON WELFARE FOUNDATION",
+  "evidence": "https://www.district.in/events/irun-goa-marathon-2027-jan9-2027-buy-tickets"
+ },
+ {
+  "name": "SBI Green Marathon S7 | Jaipur",
+  "lastStart": "2027-01-10",
+  "city": "Jaipur",
+  "state": "Rajasthan",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1
+  ],
+  "url": "https://www.district.in/events/sbi-green-marathon-s7--jaipur-buy-tickets",
+  "organiser": "Entertainment Network India Limited - Radio Mirchi (Mumbai)",
+  "evidence": "https://www.district.in/events/sbi-green-marathon-s7--jaipur-buy-tickets"
+ },
+ {
+  "name": "SBI Green Marathon S7 | Trivandrum",
+  "lastStart": "2027-01-10",
+  "city": "Trivandrum",
+  "state": "Kerala",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1
+  ],
+  "url": "https://www.district.in/events/sbi-green-marathon-s7--trivandrum-buy-tickets",
+  "organiser": "Entertainment Network India Limited - Radio Mirchi (Mumbai)",
+  "evidence": "https://www.district.in/events/sbi-green-marathon-s7--trivandrum-buy-tickets"
+ },
+ {
+  "name": "Tata Mumbai Marathon",
+  "lastStart": "2027-01-17",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "terrain": "road",
+  "distancesKm": [
+   10,
+   21.1,
+   42.2
+  ],
+  "url": "https://tatamumbaimarathon.procam.in/",
+  "organiser": "Procam International",
+  "evidence": "https://tatamumbaimarathon.procam.in/"
+ },
+ {
+  "name": "Climate Awareness Run India 2027 | Kochi",
+  "lastStart": "2027-01-17",
+  "city": "Kochi",
+  "state": "Kerala",
+  "terrain": "road",
+  "distancesKm": [
+   3,
+   5,
+   10
+  ],
+  "url": "https://www.district.in/events/climate-awareness-run-india-2027-kochi-jan16-2027-buy-tickets",
+  "organiser": "Balaji Ramkumar",
+  "evidence": "https://www.district.in/events/climate-awareness-run-india-2027-kochi-jan16-2027-buy-tickets"
+ },
+ {
+  "name": "Empire Heritage Walk | Run",
+  "lastStart": "2027-01-17",
+  "city": "Kasturba Road",
+  "state": "Karnataka",
+  "terrain": "road",
+  "distancesKm": [
+   3,
+   5,
+   10,
+   21
+  ],
+  "url": "https://www.district.in/events/empire-heritage-walk-run-pedal-2027-jan16-2027-buy-tickets",
+  "organiser": "Thayiya Madilu",
+  "evidence": "https://www.district.in/events/empire-heritage-walk-run-pedal-2027-jan16-2027-buy-tickets"
+ },
+ {
+  "name": "Healthon Half Marathon Dehradun",
+  "lastStart": "2027-01-17",
+  "city": "Dehradun",
+  "state": "Uttarakhand",
+  "terrain": "road",
+  "distancesKm": [
+   2,
+   5,
+   10,
+   21
+  ],
+  "url": "https://www.district.in/events/healthon-half-marathon-dehradun-jan10-2027-buy-tickets",
+  "organiser": "JAGRAN PRAKASHAN LIMITED",
+  "evidence": "https://www.district.in/events/healthon-half-marathon-dehradun-jan10-2027-buy-tickets"
+ },
+ {
+  "name": "India Republic Half Marathon",
+  "lastStart": "2027-01-17",
+  "city": "Pragati Vihar",
+  "state": "Delhi",
+  "terrain": "road",
+  "distancesKm": [
+   2,
+   5,
+   10,
+   21.1
+  ],
+  "url": "https://www.district.in/events/india-republic-half-marathon-jan17-2027-buy-tickets",
+  "organiser": "Noble Foundation Trust",
+  "evidence": "https://www.district.in/events/india-republic-half-marathon-jan17-2027-buy-tickets"
+ },
+ {
+  "name": "Trunk Road Marathon 2.0",
+  "lastStart": "2027-01-17",
+  "city": "Kolkata",
+  "state": "West Bengal",
+  "terrain": "road",
+  "distancesKm": [
+   3,
+   5,
+   10
+  ],
+  "url": "https://www.district.in/events/trunk-road-marathon-20-jan16-2027-buy-tickets",
+  "organiser": "RABINDRA PATH BHABAN ACADEMY",
+  "evidence": "https://www.district.in/events/trunk-road-marathon-20-jan16-2027-buy-tickets"
+ },
+ {
+  "name": "BURJ 100 Mountain Ultra Championship",
+  "lastStart": "2027-01-22",
+  "city": "Pune",
+  "state": "Maharashtra",
+  "terrain": "trail",
+  "distancesKm": [
+   10,
+   25,
+   50,
+   100,
+   161
+  ],
+  "url": "https://www.zenmountain.in/event/burj-mountain-trail-run",
+  "organiser": "The Jumping Gorilla",
+  "evidence": "https://www.zenmountain.in/event/burj-mountain-trail-run"
+ },
+ {
+  "name": "Munnar Marathon",
+  "lastStart": "2027-01-23",
+  "city": "Munnar",
+  "state": "Kerala",
+  "terrain": "road",
+  "distancesKm": [],
+  "url": "https://ultraracecalendar.com/events/3715/munnar-marathon/",
+  "organiser": null,
+  "evidence": "https://ultraracecalendar.com/calendar/all/ultras/india/"
+ },
+ {
+  "name": "Coorg Infinity Run",
+  "lastStart": "2027-01-24",
+  "city": "Coorg",
+  "state": "Karnataka",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1,
+   42.2
+  ],
+  "url": "https://idovent.com/",
+  "organiser": null,
+  "evidence": "https://idovent.com/"
+ },
+ {
+  "name": "Go Heritage Run Hampi",
+  "lastStart": "2027-01-24",
+  "city": "Hampi",
+  "state": "Karnataka",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1
+  ],
+  "url": "https://www.goheritagerun.com/",
+  "organiser": "Go Heritage Run",
+  "evidence": "https://www.goheritagerun.com/"
+ },
+ {
+  "name": "Deccan Ultra",
+  "lastStart": "2027-01-24",
+  "city": "Ahilyanagar",
+  "state": "Maharashtra",
+  "terrain": "trail",
+  "distancesKm": [],
+  "url": "https://ultraracecalendar.com/events/6730/deccan-ultra/",
+  "organiser": null,
+  "evidence": "https://ultraracecalendar.com/calendar/all/ultras/india/"
+ },
+ {
+  "name": "MIT-WPU Aarohan's Run for Peace Marathon",
+  "lastStart": "2027-01-24",
+  "city": "Pune",
+  "state": "Maharashtra",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10
+  ],
+  "url": "https://www.district.in/events/mitwpu-aarohans-run-for-peace-marathon-jan23-2027-buy-tickets",
+  "organiser": "PUSHKAR SANTOSH SARODE",
+  "evidence": "https://www.district.in/events/mitwpu-aarohans-run-for-peace-marathon-jan23-2027-buy-tickets"
+ },
+ {
+  "name": "Red Stone Ultra",
+  "lastStart": "2027-01-24",
+  "city": "Gurugram",
+  "state": "Haryana",
+  "terrain": "trail",
+  "distancesKm": [],
+  "url": "https://konfhub.com/red-stone-ultra-2027",
+  "organiser": "The Hell Race",
+  "evidence": "https://konfhub.com/red-stone-ultra-2027"
+ },
+ {
+  "name": "Telangana Half Marathon 2K27",
+  "lastStart": "2027-01-24",
+  "city": "Hyderabad",
+  "state": "Telangana",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1
+  ],
+  "url": "https://www.district.in/events/telangana-half-marathon-2k27-jan23-2027-buy-tickets",
+  "organiser": "KADIRI SHAMYAA",
+  "evidence": "https://www.district.in/events/telangana-half-marathon-2k27-jan23-2027-buy-tickets"
+ },
+ {
+  "name": "BMF Bengaluru Mountain Festival",
+  "lastStart": "2027-01-31",
+  "city": "Bengaluru Rural",
+  "state": "Karnataka",
+  "terrain": "trail",
+  "distancesKm": [
+   5,
+   10,
+   21
+  ],
+  "url": "https://www.zenmountain.in/event/bengaluru-mountain-festival",
+  "organiser": "BMF Trails",
+  "evidence": "https://www.zenmountain.in/event/bengaluru-mountain-festival"
+ },
+ {
+  "name": "Jawai Trail Run",
+  "lastStart": "2027-01-31",
+  "city": "Jawai, Pali",
+  "state": "Rajasthan",
+  "terrain": "trail",
+  "distancesKm": [
+   12,
+   25
+  ],
+  "url": "https://jawaitrailrun.com",
+  "organiser": "Sab Tera Sports",
+  "evidence": "https://jawaitrailrun.com"
+ },
+ {
+  "name": "The Unity Ultra Run",
+  "lastStart": "2027-01-31",
+  "city": "Bengaluru",
+  "state": "Bihar",
+  "terrain": "trail",
+  "distancesKm": [
+   3,
+   5,
+   10
+  ],
+  "url": "https://www.district.in/events/the-unity-ultra-run-jan31-2027-buy-tickets",
+  "organiser": "Rajesh Anandan",
+  "evidence": "https://www.district.in/events/the-unity-ultra-run-jan31-2027-buy-tickets"
+ },
+ {
+  "name": "Hindustan Marathon",
+  "lastStart": "2027-01-31",
+  "city": "New Delhi",
+  "state": "Delhi",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1
+  ],
+  "url": "https://bookmyrace.in/events/hindustan-marathon-12th-edition-2027",
+  "organiser": "Hindustan Marathon",
+  "evidence": "https://bookmyrace.in/events/hindustan-marathon-12th-edition-2027"
+ },
+ {
+  "name": "Green Noida Half Marathon 2.0",
+  "lastStart": "2027-01-31",
+  "city": "Noida",
+  "state": "Uttar Pradesh",
+  "terrain": "road",
+  "distancesKm": [
+   2,
+   5,
+   10.5,
+   21
+  ],
+  "url": "https://www.district.in/events/green-noida-half-marathon-20-oct9-2026-buy-tickets",
+  "organiser": "MAMTA",
+  "evidence": "https://www.district.in/events/green-noida-half-marathon-20-oct9-2026-buy-tickets"
+ },
+ {
+  "name": "Run2Cure Marathon",
+  "lastStart": "2027-01-31",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "terrain": "road",
+  "distancesKm": [
+   1,
+   3,
+   5,
+   10,
+   21
+  ],
+  "url": "https://www.district.in/events/run2cure-marathon-2027-jan31-2027-buy-tickets",
+  "organiser": "jvm charitable foundation",
+  "evidence": "https://www.district.in/events/run2cure-marathon-2027-jan31-2027-buy-tickets"
+ },
+ {
+  "name": "SBI Green Marathon S7 | Bengaluru",
+  "lastStart": "2027-01-31",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1
+  ],
+  "url": "https://www.district.in/events/sbi-green-marathon-s7--bengaluru-buy-tickets",
+  "organiser": "Entertainment Network India Limited - Radio Mirchi (Mumbai)",
+  "evidence": "https://www.district.in/events/sbi-green-marathon-s7--bengaluru-buy-tickets"
+ },
+ {
+  "name": "SBI Green Marathon S7 | Pune",
+  "lastStart": "2027-01-31",
+  "city": "Pune",
+  "state": "Maharashtra",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1
+  ],
+  "url": "https://www.district.in/events/sbi-green-marathon-s7--pune-buy-tickets",
+  "organiser": "Entertainment Network India Limited - Radio Mirchi (Mumbai)",
+  "evidence": "https://www.district.in/events/sbi-green-marathon-s7--pune-buy-tickets"
+ },
+ {
+  "name": "The Fort Ultra",
+  "lastStart": "2027-02-06",
+  "city": "Udaipur",
+  "state": "Rajasthan",
+  "terrain": "trail",
+  "distancesKm": [
+   50,
+   100,
+   161
+  ],
+  "url": "https://konfhub.com/thefortultra",
+  "organiser": null,
+  "evidence": "https://konfhub.com/thefortultra"
+ },
+ {
+  "name": "Kolkata Full Marathon",
+  "lastStart": "2027-02-07",
+  "city": "Kolkata",
+  "state": "West Bengal",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1,
+   42.2
+  ],
+  "url": "https://www.kolkatafullmarathon.com/",
+  "organiser": "NEB Sports",
+  "evidence": "https://www.kolkatafullmarathon.com/"
+ },
+ {
+  "name": "Dhanaulti Ultra",
+  "lastStart": "2027-02-07",
+  "city": "Dehradun",
+  "state": "Uttarakhand",
+  "terrain": "trail",
+  "distancesKm": [
+   10,
+   25,
+   50,
+   76
+  ],
+  "url": "https://bookmyrace.in/events/dhanaulti-ultra-dehradun-2027",
+  "organiser": "RunGreen",
+  "evidence": "https://bookmyrace.in/events/dhanaulti-ultra-dehradun-2027"
+ },
+ {
+  "name": "Indian Navy Half Marathon",
+  "lastStart": "2027-02-07",
+  "city": "New Delhi",
+  "state": "Delhi",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1
+  ],
+  "url": "https://bookmyrace.in/events/indian-navy-half-marathon-2027",
+  "organiser": "Indian Navy",
+  "evidence": "https://bookmyrace.in/events/indian-navy-half-marathon-2027"
+ },
+ {
+  "name": "Run-E-Awadh",
+  "lastStart": "2027-02-07",
+  "city": "Lucknow",
+  "state": "Uttar Pradesh",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10
+  ],
+  "url": "https://bookmyrace.in/events/run-the-spirit-of-awadh",
+  "organiser": null,
+  "evidence": "https://bookmyrace.in/events/run-the-spirit-of-awadh"
+ },
+ {
+  "name": "DentCare Muvattupuzha Marathon",
+  "lastStart": "2027-02-07",
+  "city": "Muvattupuzha",
+  "state": "Kerala",
+  "terrain": "road",
+  "distancesKm": [
+   42.2
+  ],
+  "url": "https://www.district.in/events/dentcare-muvattupuzha-marathon-2027-feb6-2027-buy-tickets",
+  "organiser": "MUVATTUPUZHA TOWN CLUB",
+  "evidence": "https://www.district.in/events/dentcare-muvattupuzha-marathon-2027-feb6-2027-buy-tickets"
+ },
+ {
+  "name": "Hare Krishna Run 2027 - 2nd Edition",
+  "lastStart": "2027-02-07",
+  "city": "Hyderabad",
+  "state": "Telangana",
+  "terrain": "road",
+  "distancesKm": [
+   3,
+   5,
+   10
+  ],
+  "url": "https://www.district.in/events/hare-krishna-run-2027-2nd-edition-feb6-2027-buy-tickets",
+  "organiser": "KADIRI SHAMYAA",
+  "evidence": "https://www.district.in/events/hare-krishna-run-2027-2nd-edition-feb6-2027-buy-tickets"
+ },
+ {
+  "name": "SBI Green Marathon S7 | Ahmedabad",
+  "lastStart": "2027-02-07",
+  "city": "Ahmedabad",
+  "state": "Gujarat",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1
+  ],
+  "url": "https://www.district.in/events/sbi-green-marathon-s7--ahmedabad-buy-tickets",
+  "organiser": "Entertainment Network India Limited - Radio Mirchi (Mumbai)",
+  "evidence": "https://www.district.in/events/sbi-green-marathon-s7--ahmedabad-buy-tickets"
+ },
+ {
+  "name": "Tata Electronics Guwahati International Marathon",
+  "lastStart": "2027-02-07",
+  "city": "Guwahati",
+  "state": "Assam",
+  "terrain": "road",
+  "distancesKm": [
+   1.5,
+   5,
+   10,
+   21,
+   42.2
+  ],
+  "url": "https://www.district.in/events/tata-electronics-guwahati-international-marathon-buy-tickets",
+  "organiser": "PMG SPORTS LLP",
+  "evidence": "https://www.district.in/events/tata-electronics-guwahati-international-marathon-buy-tickets"
+ },
+ {
+  "name": "Araku Valley Ultra Trail Run",
+  "lastStart": "2027-02-12",
+  "city": "Araku Valley",
+  "state": "Andhra Pradesh",
+  "terrain": "trail",
+  "distancesKm": [
+   60,
+   100,
+   161,
+   167
+  ],
+  "url": "https://arakuultrarun.com/",
+  "organiser": "Sports Authority of Andhra Pradesh",
+  "evidence": "https://arakuultrarun.com/"
+ },
+ {
+  "name": "Auroville Marathon",
+  "lastStart": "2027-02-14",
+  "city": "Auroville",
+  "state": "Tamil Nadu",
+  "terrain": "road",
+  "distancesKm": [
+   10,
+   21.1,
+   42.2
+  ],
+  "url": "https://www.aurovillemarathon.com/",
+  "organiser": null,
+  "evidence": "https://www.aurovillemarathon.com/"
+ },
+ {
+  "name": "AU Jaipur Marathon",
+  "lastStart": "2027-02-14",
+  "city": "Jaipur",
+  "state": "Rajasthan",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.097,
+   42.195,
+   42.2
+  ],
+  "url": "https://www.district.in/events/au-jaipur-marathon-2027-buy-tickets",
+  "organiser": null,
+  "evidence": "https://www.district.in/events/au-jaipur-marathon-2027-buy-tickets"
+ },
+ {
+  "name": "Federal Bank Kochi Marathon",
+  "lastStart": "2027-02-14",
+  "city": "Kochi",
+  "state": "Kerala",
+  "terrain": "road",
+  "distancesKm": [
+   3,
+   10,
+   21.1,
+   42.2
+  ],
+  "url": "https://www.district.in/events/federal-bank-kochi-marathon-2027-buy-tickets",
+  "organiser": "CLEOSPORTZ",
+  "evidence": "https://www.district.in/events/federal-bank-kochi-marathon-2027-buy-tickets"
+ },
+ {
+  "name": "Healthon Half Marathon Meerut",
+  "lastStart": "2027-02-14",
+  "city": "Meerut",
+  "state": "Uttar Pradesh",
+  "terrain": "road",
+  "distancesKm": [
+   2,
+   5,
+   10,
+   21
+  ],
+  "url": "https://www.district.in/events/healthon-half-marathon-meerut-jan10-2027-buy-tickets",
+  "organiser": "JAGRAN PRAKASHAN LIMITED",
+  "evidence": "https://www.district.in/events/healthon-half-marathon-meerut-jan10-2027-buy-tickets"
+ },
+ {
+  "name": "SBI Green Marathon S7 | Delhi",
+  "lastStart": "2027-02-14",
+  "city": "Delhi",
+  "state": "Delhi",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1
+  ],
+  "url": "https://www.district.in/events/sbi-green-marathon-s7--delhi-buy-tickets",
+  "organiser": "Entertainment Network India Limited - Radio Mirchi (Mumbai)",
+  "evidence": "https://www.district.in/events/sbi-green-marathon-s7--delhi-buy-tickets"
+ },
+ {
+  "name": "Times Internet Half Marathon | Mumbai",
+  "lastStart": "2027-02-14",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "terrain": "road",
+  "distancesKm": [
+   3,
+   5,
+   10,
+   21
+  ],
+  "url": "https://www.district.in/events/times-internet-half-marathon--mumbai-buy-tickets",
+  "organiser": "Times Internet Limited",
+  "evidence": "https://www.district.in/events/times-internet-half-marathon--mumbai-buy-tickets"
+ },
+ {
+  "name": "Tata Ultra Marathon",
+  "lastStart": "2027-02-21",
+  "city": "Lonavala",
+  "state": "Maharashtra",
+  "terrain": "trail",
+  "distancesKm": [
+   35,
+   50
+  ],
+  "url": "https://www.tataultramarathon.com/",
+  "organiser": null,
+  "evidence": "https://www.tataultramarathon.com/"
+ },
+ {
+  "name": "Accord Faridabad Half Marathon 5.O",
+  "lastStart": "2027-02-21",
+  "city": "Faridabad",
+  "state": "Haryana",
+  "terrain": "road",
+  "distancesKm": [
+   3,
+   5,
+   10,
+   21.1
+  ],
+  "url": "https://www.district.in/events/accord-faridabad-half-marathon-5o-feb20-2027-buy-tickets",
+  "organiser": "SCL HEALTHCARE PRIVATE LIMITED (Haryana - 1)",
+  "evidence": "https://www.district.in/events/accord-faridabad-half-marathon-5o-feb20-2027-buy-tickets"
+ },
+ {
+  "name": "IEM - UEM Kolkata Marathon",
+  "lastStart": "2027-02-21",
+  "city": "Bidhannagar",
+  "state": "West Bengal",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.0975,
+   42.195
+  ],
+  "url": "https://www.district.in/events/iem---uem-kolkata-marathon-2027-buy-tickets",
+  "organiser": "Institute of Engineering & Management Trust",
+  "evidence": "https://www.district.in/events/iem---uem-kolkata-marathon-2027-buy-tickets"
+ },
+ {
+  "name": "SBI Green Marathon S7 | Mumbai",
+  "lastStart": "2027-02-21",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1
+  ],
+  "url": "https://www.district.in/events/sbi-green-marathon-s7--mumbai-buy-tickets",
+  "organiser": "Entertainment Network India Limited - Radio Mirchi (Mumbai)",
+  "evidence": "https://www.district.in/events/sbi-green-marathon-s7--mumbai-buy-tickets"
+ },
+ {
+  "name": "Pangong Frozen Lake Marathon",
+  "lastStart": "2027-02-24",
+  "city": "Pangong Tso",
+  "state": "Ladakh",
+  "terrain": "trail",
+  "distancesKm": [
+   5,
+   10,
+   21.1,
+   42.2,
+   55
+  ],
+  "url": "https://pangongfrozenlakemarathon.com/",
+  "organiser": "Adventure Sports Foundation of Ladakh",
+  "evidence": "https://pangongfrozenlakemarathon.com/"
+ },
+ {
+  "name": "Cognizant New Delhi Marathon",
+  "lastStart": "2027-02-28",
+  "city": "New Delhi",
+  "state": "Delhi",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1,
+   42.2
+  ],
+  "url": "https://mysamay.in/e/cognizant-new-delhi-marathon-27",
+  "organiser": "NEB Sports",
+  "evidence": "https://mysamay.in/e/cognizant-new-delhi-marathon-27"
+ },
+ {
+  "name": "DHARAK: Dehradun Trails",
+  "lastStart": "2027-02-28",
+  "city": "Dehradun",
+  "state": "Uttarakhand",
+  "terrain": "trail",
+  "distancesKm": [
+   5,
+   12,
+   33
+  ],
+  "url": "https://dharak.sarmang.com/chapters/dehradun-trails.php",
+  "organiser": "Sarmang Society",
+  "evidence": "https://dharak.sarmang.com/chapters/dehradun-trails.php"
+ },
+ {
+  "name": "JBG Aravalli Ultra",
+  "lastStart": "2027-02-28",
+  "city": "Aravalli",
+  "state": "Gujarat",
+  "terrain": "trail",
+  "distancesKm": [],
+  "url": "https://ultraracecalendar.com/events/10595/jbg-aravalli-ultra/",
+  "organiser": null,
+  "evidence": "https://ultraracecalendar.com/calendar/all/ultras/india/"
+ },
+ {
+  "name": "SBI Green Marathon S7 | Chennai",
+  "lastStart": "2027-02-28",
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1
+  ],
+  "url": "https://www.district.in/events/sbi-green-marathon-s7--chennai-buy-tickets",
+  "organiser": "Entertainment Network India Limited - Radio Mirchi (Mumbai)",
+  "evidence": "https://www.district.in/events/sbi-green-marathon-s7--chennai-buy-tickets"
+ },
+ {
+  "name": "Bhatti Mines Ultra",
+  "lastStart": "2027-03-07",
+  "city": "Asola Bhatti",
+  "state": "Delhi",
+  "terrain": "trail",
+  "distancesKm": [
+   10,
+   25,
+   50
+  ],
+  "url": "https://www.trailfemmes.com/bhattiminesultra2025",
+  "organiser": "Trail Femmes",
+  "evidence": "https://www.trailfemmes.com/bhattiminesultra2025"
+ },
+ {
+  "name": "International Women's Day Run - Mana Hyderabad Half Marathon",
+  "lastStart": "2027-03-07",
+  "city": "Hyderabad",
+  "state": "Telangana",
+  "terrain": "road",
+  "distancesKm": [
+   3,
+   5,
+   10,
+   21
+  ],
+  "url": "https://www.district.in/events/international-womens-day-run-mana-hyderabad-half-marathon-2027-mar6-2027-buy-tickets",
+  "organiser": "Balaji Ramkumar",
+  "evidence": "https://www.district.in/events/international-womens-day-run-mana-hyderabad-half-marathon-2027-mar6-2027-buy-tickets"
+ },
+ {
+  "name": "Chase Delhi Half marathon",
+  "lastStart": "2027-03-14",
+  "city": "Dwarka",
+  "state": "Delhi",
+  "terrain": "road",
+  "distancesKm": [
+   2,
+   5,
+   10,
+   21.1
+  ],
+  "url": "https://www.district.in/events/chase-delhi-half-marathon-2027-mar14-2027-buy-tickets",
+  "organiser": "MAMTA",
+  "evidence": "https://www.district.in/events/chase-delhi-half-marathon-2027-mar14-2027-buy-tickets"
+ },
+ {
+  "name": "Velachery Women's Day Run",
+  "lastStart": "2027-03-14",
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "terrain": "road",
+  "distancesKm": [
+   3,
+   5,
+   10
+  ],
+  "url": "https://www.district.in/events/velachery-womens-day-run-mar13-2027-buy-tickets",
+  "organiser": "RAJESH P",
+  "evidence": "https://www.district.in/events/velachery-womens-day-run-mar13-2027-buy-tickets"
+ },
+ {
+  "name": "Ooty Ultra",
+  "lastStart": "2027-03-21",
+  "city": "Ooty",
+  "state": "Tamil Nadu",
+  "terrain": "trail",
+  "distancesKm": [
+   15,
+   30,
+   50,
+   60,
+   75,
+   90
+  ],
+  "url": "https://ootyultra.com/",
+  "organiser": "KaysFIT Academy",
+  "evidence": "https://ootyultra.com/"
+ },
+ {
+  "name": "World Women’s Day Run – Namma Chennai",
+  "lastStart": "2027-03-21",
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "terrain": "road",
+  "distancesKm": [
+   3,
+   5,
+   10
+  ],
+  "url": "https://www.district.in/events/world-womens-day-run-namma-chennai-2027-mar20-2027-buy-tickets",
+  "organiser": "Balaji Ramkumar",
+  "evidence": "https://www.district.in/events/world-womens-day-run-namma-chennai-2027-mar20-2027-buy-tickets"
+ },
+ {
+  "name": "WHITE SAND ULTRA 2027 | KUTCH, BHUJ",
+  "lastStart": "2027-03-27",
+  "city": "Bhuj",
+  "state": "Gujarat",
+  "terrain": "trail",
+  "distancesKm": [],
+  "url": "https://konfhub.com/white-sand-ultra-2027",
+  "organiser": "The Hell Race",
+  "evidence": "https://konfhub.com/white-sand-ultra-2027"
+ },
+ {
+  "name": "Times Internet Half Marathon | Delhi",
+  "lastStart": "2027-03-28",
+  "city": "Delhi",
+  "state": "Delhi",
+  "terrain": "road",
+  "distancesKm": [
+   3,
+   5,
+   10,
+   21
+  ],
+  "url": "https://www.district.in/events/times-internet-half-marathon--delhi-buy-tickets",
+  "organiser": "Times Internet Limited",
+  "evidence": "https://www.district.in/events/times-internet-half-marathon--delhi-buy-tickets"
+ },
+ {
+  "name": "The Ultra Beast",
+  "lastStart": "2027-04-09",
+  "city": "Jaisalmer",
+  "state": "Rajasthan",
+  "terrain": "trail",
+  "distancesKm": [
+   25,
+   50,
+   75,
+   100,
+   161
+  ],
+  "url": "https://www.zenmountain.in/event/the-ultra-beast",
+  "organiser": "Globeracers",
+  "evidence": "https://www.zenmountain.in/event/the-ultra-beast"
+ },
+ {
+  "name": "Silk Route Ultra Trail",
+  "lastStart": "2027-04-10",
+  "city": "Narkanda",
+  "state": "Himachal Pradesh",
+  "terrain": "trail",
+  "distancesKm": [
+   13,
+   30,
+   55,
+   102
+  ],
+  "url": "https://thehimalayanexpedition.in/the-silk-route-ultra-trail/",
+  "organiser": "The Himalayan Expedition",
+  "evidence": "https://thehimalayanexpedition.in/the-silk-route-ultra-trail/"
+ },
+ {
+  "name": "The - Silk Route Ultra Trail",
+  "lastStart": "2027-04-10",
+  "city": "Narkanda",
+  "state": "Himachal Pradesh",
+  "terrain": "trail",
+  "distancesKm": [],
+  "url": "https://ultraracecalendar.com/events/3628/the-silk-route-ultra-trail/",
+  "organiser": null,
+  "evidence": "https://ultraracecalendar.com/calendar/all/ultras/india/"
+ },
+ {
+  "name": "DHARAK: Nanda Sacred Trails",
+  "lastStart": "2027-04-11",
+  "city": "Lohajung",
+  "state": "Uttarakhand",
+  "terrain": "trail",
+  "distancesKm": [
+   20,
+   31,
+   41,
+   51
+  ],
+  "url": "https://dharak.sarmang.com/chapters/nanda/",
+  "organiser": "Sarmang Society",
+  "evidence": "https://dharak.sarmang.com/chapters/nanda/"
+ },
+ {
+  "name": "Mukteshwar Ultra by Ultrawarrior",
+  "lastStart": "2027-04-11",
+  "city": "Mukteshwar",
+  "state": "Uttarakhand",
+  "terrain": "trail",
+  "distancesKm": [],
+  "url": "https://ultraracecalendar.com/events/5873/mukteshwar-ultra-by-ultrawarrior/",
+  "organiser": null,
+  "evidence": "https://ultraracecalendar.com/calendar/all/ultras/india/"
+ },
+ {
+  "name": "Nanda Sacred Trails",
+  "lastStart": "2027-04-11",
+  "city": "Kuling",
+  "state": "Uttarakhand",
+  "terrain": "trail",
+  "distancesKm": [],
+  "url": "https://ultraracecalendar.com/events/7528/nanda-sacred-trails/",
+  "organiser": null,
+  "evidence": "https://ultraracecalendar.com/calendar/all/ultras/india/"
+ },
+ {
+  "name": "The Buddha Trails",
+  "lastStart": "2027-04-25",
+  "city": "Rimbick",
+  "state": "West Bengal",
+  "terrain": "trail",
+  "distancesKm": [
+   12,
+   30,
+   65
+  ],
+  "url": "https://thehellrace.com/the-hell-race/the-buddha-trails/",
+  "organiser": "The Hell Race",
+  "evidence": "https://thehellrace.com/the-hell-race/the-buddha-trails/"
+ },
+ {
+  "name": "TCS World 10K Bengaluru",
+  "lastStart": "2027-04-25",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "terrain": "road",
+  "distancesKm": [
+   10
+  ],
+  "url": "https://tcsworld10k.procam.in/",
+  "organiser": "Procam International",
+  "evidence": "https://tcsworld10k.procam.in/"
+ },
+ {
+  "name": "JBG Goechala Trail Ultra",
+  "lastStart": "2027-05-01",
+  "city": "West",
+  "state": "Sikkim",
+  "terrain": "trail",
+  "distancesKm": [],
+  "url": "https://ultraracecalendar.com/events/6224/jbg-goechala-trail-ultra/",
+  "organiser": null,
+  "evidence": "https://ultraracecalendar.com/calendar/all/ultras/india/"
+ },
+ {
+  "name": "Deathman: The Mountain Trail",
+  "lastStart": "2027-05-02",
+  "city": "Dehradun",
+  "state": "Uttarakhand",
+  "terrain": "trail",
+  "distancesKm": [
+   75
+  ],
+  "url": "https://bookmyrace.in/events/deathman-the-mountain-trail-2027-2nd-edition",
+  "organiser": "Ambhos",
+  "evidence": "https://bookmyrace.in/events/deathman-the-mountain-trail-2027-2nd-edition"
+ },
+ {
+  "name": "Patnitop Marathon",
+  "lastStart": "2027-05-30",
+  "city": "Pathankot",
+  "state": "Punjab",
+  "terrain": "road",
+  "distancesKm": [],
+  "url": "https://ultraracecalendar.com/events/6256/patnitop-marathon/",
+  "organiser": null,
+  "evidence": "https://ultraracecalendar.com/calendar/all/ultras/india/"
+ },
+ {
+  "name": "Bison Ultra",
+  "lastStart": "2027-06-06",
+  "city": "Yercaud",
+  "state": "Tamil Nadu",
+  "terrain": "trail",
+  "distancesKm": [
+   18,
+   35,
+   45,
+   60
+  ],
+  "url": "https://bisonultra.com",
+  "organiser": "KaysFIT Academy",
+  "evidence": "https://bisonultra.com"
+ },
+ {
+  "name": "Mana Pass Challenge",
+  "lastStart": "2027-06-10",
+  "city": "Mana",
+  "state": "Uttarakhand",
+  "terrain": "trail",
+  "distancesKm": [
+   25,
+   48
+  ],
+  "url": "https://manapasschallenge.sarmang.com/",
+  "organiser": "Sarmang Society",
+  "evidence": "https://manapasschallenge.sarmang.com/"
+ },
+ {
+  "name": "The Great Mawla Ghaati Ultra",
+  "lastStart": "2027-06-17",
+  "city": "Sahyadri, near Pune",
+  "state": "Maharashtra",
+  "terrain": "trail",
+  "distancesKm": [
+   10,
+   25,
+   50,
+   75,
+   100,
+   161,
+   322
+  ],
+  "url": "https://thejumpinggorilla.com/great-mawala-ghaati-ultra/",
+  "organiser": "The Jumping Gorilla",
+  "evidence": "https://thejumpinggorilla.com/great-mawala-ghaati-ultra/"
+ },
+ {
+  "name": "Great Himalayan Running Festival",
+  "lastStart": "2027-06-19",
+  "city": "Manali",
+  "state": "Himachal Pradesh",
+  "terrain": "trail",
+  "distancesKm": [
+   80,
+   217,
+   480
+  ],
+  "url": "https://thehellrace.com/the-hell-race/great-himalayan-running-festival/",
+  "organiser": "The Hell Race",
+  "evidence": "https://thehellrace.com/the-hell-race/great-himalayan-running-festival/"
+ },
+ {
+  "name": "Himalayan Xtreme Trail Running Fest",
+  "lastStart": "2027-07-03",
+  "city": "Himachal Pradesh",
+  "state": "Himachal Pradesh",
+  "terrain": "trail",
+  "distancesKm": [],
+  "url": "https://ultraracecalendar.com/events/6454/himalayan-xtreme-trail-running-fest/",
+  "organiser": null,
+  "evidence": "https://ultraracecalendar.com/calendar/all/ultras/india/"
+ },
+ {
+  "name": "Ladakh Umling La Challenge",
+  "lastStart": "2027-07-10",
+  "city": "Ladakh",
+  "state": "Ladakh",
+  "terrain": "road",
+  "distancesKm": [
+   10,
+   21,
+   42,
+   50,
+   70
+  ],
+  "url": "https://ladakhumlinglachallenge.sarmang.com/",
+  "organiser": "Sarmang Society",
+  "evidence": "https://ladakhumlinglachallenge.sarmang.com/"
+ },
+ {
+  "name": "Bir Billing Ultra",
+  "lastStart": "2027-07-17",
+  "city": "Bir",
+  "state": "Himachal Pradesh",
+  "terrain": "trail",
+  "distancesKm": [],
+  "url": "https://ultraracecalendar.com/events/7865/bir-billing-ultra/",
+  "organiser": null,
+  "evidence": "https://ultraracecalendar.com/calendar/all/ultras/india/"
+ },
+ {
+  "name": "Bangalore Ultra Marathon",
+  "lastStart": "2027-07-25",
+  "city": "Kempapura Agrahara",
+  "state": "Karnataka",
+  "terrain": "trail",
+  "distancesKm": [],
+  "url": "https://ultraracecalendar.com/events/6041/bangalore-ultra-marathon/",
+  "organiser": null,
+  "evidence": "https://ultraracecalendar.com/calendar/all/ultras/india/"
+ },
+ {
+  "name": "Rajdari Monsoon Ultra | Ultrawarrior",
+  "lastStart": "2027-08-01",
+  "city": "Uttar Pradesh",
+  "state": "Uttar Pradesh",
+  "terrain": "trail",
+  "distancesKm": [],
+  "url": "https://ultraracecalendar.com/events/7418/rajdari-monsoon-ultra-ultrawarrior/",
+  "organiser": null,
+  "evidence": "https://ultraracecalendar.com/calendar/all/ultras/india/"
+ },
+ {
+  "name": "Deathman: The Jungle Run",
+  "lastStart": "2027-08-14",
+  "city": "Rohtas",
+  "state": "Bihar",
+  "terrain": "trail",
+  "distancesKm": [
+   125
+  ],
+  "url": "https://bookmyrace.in/events/deathman-the-jungle-run-125-km-rohtas",
+  "organiser": "Ambhos",
+  "evidence": "https://bookmyrace.in/events/deathman-the-jungle-run-125-km-rohtas"
+ },
+ {
+  "name": "La Ultra: The High",
+  "lastStart": "2027-08-23",
+  "city": "Leh",
+  "state": "Ladakh",
+  "terrain": "road",
+  "distancesKm": [
+   111,
+   222,
+   333,
+   555
+  ],
+  "url": "https://laultra.in/",
+  "organiser": null,
+  "evidence": "https://laultra.in/"
+ },
+ {
+  "name": "Chennai Trail Ultra",
+  "lastStart": "2027-09-05",
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "terrain": "trail",
+  "distancesKm": [],
+  "url": "https://ultraracecalendar.com/events/4124/chennai-trail-ultra/",
+  "organiser": null,
+  "evidence": "https://ultraracecalendar.com/calendar/all/ultras/india/"
+ },
+ {
+  "name": "Ladakh Marathon",
+  "lastStart": "2027-09-09",
+  "city": "Leh",
+  "state": "Ladakh",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   11.2,
+   21.1,
+   42.2,
+   72,
+   122,
+   180
+  ],
+  "url": "https://ladakhmarathon.com/",
+  "organiser": null,
+  "evidence": "https://ladakhmarathon.com/"
+ },
+ {
+  "name": "Jumping Gorilla Mountain Trail National Championship",
+  "lastStart": "2027-09-25",
+  "city": "Sahyadri, near Pune",
+  "state": "Maharashtra",
+  "terrain": "trail",
+  "distancesKm": [
+   50,
+   100
+  ],
+  "url": "https://thejumpinggorilla.com/championship/",
+  "organiser": "The Jumping Gorilla",
+  "evidence": "https://thejumpinggorilla.com/championship/"
+ },
+ {
+  "name": "Trimbak Ultra",
+  "lastStart": "2027-11-27",
+  "city": "Trimbakeshwar",
+  "state": "Maharashtra",
+  "terrain": "trail",
+  "distancesKm": [
+   10,
+   25,
+   50,
+   75
+  ],
+  "url": "https://www.racesindia.com/races/trimbak-ultra/2027",
+  "organiser": "The Jumping Gorilla",
+  "evidence": "https://www.racesindia.com/races/trimbak-ultra/2027"
+ }
+]
