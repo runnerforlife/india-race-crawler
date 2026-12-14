@@ -58,7 +58,9 @@ h1{font-size:clamp(36px,5vw,56px);font-weight:800;text-wrap:balance;max-width:15
 .chip:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 .search{flex:1 1 220px;min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:16px Barlow,sans-serif}
 .views{margin-left:auto}
-.note{font-size:14px;color:var(--mut);margin:0 0 24px;max-width:90ch}
+.note{font-size:13px;color:var(--mut);margin:0 0 20px}
+.note a{color:inherit;text-underline-offset:3px;white-space:nowrap}
+.note a:hover{color:var(--ink)}
 .month{margin-bottom:44px}
 .month h2{font-size:30px;font-weight:800;padding-bottom:10px;border-bottom:2px solid var(--ink);margin-bottom:4px;display:flex;justify-content:space-between;align-items:baseline}
 .month h2 small{font:500 15px Barlow,sans-serif;color:var(--mut)}
@@ -333,16 +335,17 @@ footer{padding:24px max(5vw,16px) 40px;font-size:14px;color:var(--mut)}
 
 <main class="band">
   <div class="wrap">
-    <p class="note">Only races you can still enter are listed: races that have started or whose entries have closed drop off automatically. Where an organiser hasn't published a closing date we estimate one. Elevation, cut-offs, ITRA points and qualifiers appear only where the race's own pages state them. Race scores come from public signals checked by our weekly crawl and appear once a race has enough evidence (<a href="#faq">what the score means</a>). Always confirm on the race's website.</p>
+    <p class="note">Only races still open for entry. Confirm details on the race's own site. <a href="#faq">How we list and score races</a></p>
     <div id="list"></div>
   </div>
 </main>
 
 <section class="faq band" id="faq">
   <div class="wrap">
-    <h2>About the race score</h2>
-    <p>The race score is our reading of a race's public record, out of 100. It is not a rating by runners, and no organiser pays for it or supplies it.</p>
-    <details open><summary>What does a score like 78 mean?</summary><ul class="bands"><li><b>80–100</b><span><strong>Well established.</strong> Many editions, held on schedule, steady or growing fields, good runner reports, proper timing and medical cover.</span></li><li><b>60–79</b><span><strong>Solid.</strong> A good record with one or two gaps, such as a young race, a dip in finishers or some complaints.</span></li><li><b>40–59</b><span><strong>Mixed.</strong> Weak spots stand out: a recent date change, shrinking fields, mixed reports or missing basics.</span></li><li><b>0–39</b><span><strong>Weak.</strong> Clear warning signs in the public record. Read the details before you enter.</span></li></ul><p>The score says how good the evidence about a race looks, not how hard, fast or scenic the course is. A tough mountain ultra and a flat city 10K can both score 90.</p></details>
+    <h2>How it works</h2>
+    <p>Which races we list, where the details come from, and what the race score means.</p>
+    <details><summary>Which races are listed?</summary><p>Only races you can still enter. Races that have started, or whose entries have closed or sold out, drop off automatically. Where an organiser hasn't published a closing date we estimate one and say so on the race.</p><p>Elevation, cut-offs, ITRA points and qualifiers appear only where the race's own pages state them. Always confirm on the race's website before you book.</p></details>
+    <details open><summary>What does a race score like 78 mean?</summary><p>The race score is our reading of a race's public record, out of 100. It is not a rating by runners, and no organiser pays for it or supplies it. Scores come from public signals checked by our weekly crawl and appear once a race has enough evidence.</p><ul class="bands"><li><b>80–100</b><span><strong>Well established.</strong> Many editions, held on schedule, steady or growing fields, good runner reports, proper timing and medical cover.</span></li><li><b>60–79</b><span><strong>Solid.</strong> A good record with one or two gaps, such as a young race, a dip in finishers or some complaints.</span></li><li><b>40–59</b><span><strong>Mixed.</strong> Weak spots stand out: a recent date change, shrinking fields, mixed reports or missing basics.</span></li><li><b>0–39</b><span><strong>Weak.</strong> Clear warning signs in the public record. Read the details before you enter.</span></li></ul><p>The score says how good the evidence about a race looks, not how hard, fast or scenic the course is. A tough mountain ultra and a flat city 10K can both score 90.</p></details>
     <details><summary>What goes into it?</summary><ul><li><strong>Track record, up to 30:</strong> how many editions the race has run, and whether last year's edition happened on its announced date.</li><li><strong>Finishers, up to 25:</strong> finisher numbers from public results pages, and whether they are growing.</li><li><strong>What runners said, up to 25:</strong> public posts and comments from the last 12 months that name the race, counted as positive, mixed or negative and grouped by theme, with links to the originals.</li><li><strong>Credentials, up to 20:</strong> a certified course (AIMS or AFI) or ITRA or UTMB listing, chip timing, and medical cover stated by the race.</li></ul></details>
     <details><summary>How recent is it?</summary><p>We check every week. Only evidence from the last two editions counts, and runner reports from the last 12 months. Every item in a race's detail shows its date and links to where it came from.</p></details>
     <details><summary>Why do some races have no score?</summary><p>A race needs evidence in at least two of the four groups. New races and races with little published about them show "No score yet" until there is enough. Missing evidence never lowers a score: that group is left out and the rest are scaled to 100.</p></details>
