@@ -356,3 +356,24 @@ class Score(unittest.TestCase):
             self.assertEqual(ev.score["v"] is not None, True)
             cache = _j.loads((Path(d) / "signals.json").read_text())
             self.assertIn("ridge", "".join(cache))
+
+
+class CleanTest(unittest.TestCase):
+    def ev(self, name, start, url, source="organiser:x"):
+        from crawler.common import Event
+        return Event(name=name, start=start, url=url, source=source)
+
+    def test_generic_names_renamed_or_dropped(self):
+        from crawler import clean
+        out = clean.tidy([], [self.ev("Mountain Trail Run Series", "2027-09-18", "https://thejumpinggorilla.com/satmal-fortline-ultra/"),
+                              self.ev("Race Policy", "2027-07-10", "https://x.example/race-policies.php"),
+                              self.ev("Trail Races of India", "2027-07-20", "https://www.capitaltrails.in/trail-races-in-india/lalkot", "capitaltrails")])
+        self.assertEqual([e.name for e in out], ["Satmal Fortline Ultra"])
+
+    def test_hand_checked_record_from_same_site_wins(self):
+        from crawler import clean
+        hand = [self.ev("Bison Ultra", "2027-06-06", "https://bisonultra.com", "manual")]
+        out = clean.tidy(hand, [self.ev("Bison Ultra", "2027-03-21", "https://bisonultra.com/register.html"),
+                                self.ev("Pangong Frozen Lake Marathon", "2027-02-22", "https://pangongfrozenlakemarathon.com/"),
+                                self.ev("Pangong Ice Ultra", "2027-02-24", "https://pangongfrozenlakemarathon.com/pangong-ice-ultra/")])
+        self.assertEqual([e.name for e in out], ["Pangong Frozen Lake Marathon"])

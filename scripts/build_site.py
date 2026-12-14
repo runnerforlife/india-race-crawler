@@ -16,7 +16,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 from crawler.dedupe import dedupe  # noqa: E402
-from crawler import details, expected, score  # noqa: E402
+from crawler import clean, details, expected, score  # noqa: E402
 from scripts.update_page import to_event  # noqa: E402
 
 
@@ -29,8 +29,10 @@ def main(out: str = "public"):
     manual_path = ROOT / "data" / "manual.json"
     manual = json.loads(manual_path.read_text()) if manual_path.exists() else []
     crawled = json.loads((ROOT / "data" / "events.json").read_text())
-    events = [to_event(d, "manual") for d in manual] + [to_event(d, "crawler") for d in crawled]
-    merged = dedupe([e.finish(today) for e in events if e.start >= today])
+    hand = [to_event(d, "manual") for d in manual]
+    found = clean.tidy(hand, [to_event(d, "crawler") for d in crawled])
+    print(f"{len(crawled) - len(found)} crawled records dropped by clean.tidy")
+    merged = dedupe([e.finish(today) for e in hand + found if e.start >= today])
     template_text = (ROOT / "site" / "template.html").read_text()
     # Expected editions (annual races whose next date isn't announced) go in only once the page knows how
     # to show them as "usually <month>" rather than as a dated race: the template must read e.expected.
