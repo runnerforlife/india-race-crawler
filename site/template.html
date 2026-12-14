@@ -283,20 +283,22 @@ footer{padding:24px max(5vw,16px) 40px;font-size:14px;color:var(--mut)}
 .yrow{display:grid;grid-template-columns:64px repeat(31,minmax(0,1fr)) 40px;gap:3px;align-items:center;margin-bottom:3px}
 .yrow .ml{font:600 15px "Barlow Condensed",sans-serif;background:none;border:0;color:var(--ink);text-align:left;cursor:pointer;padding:0}
 .yrow .n{font:600 13px Barlow,sans-serif;color:var(--mut);text-align:right}
-.hc{height:26px;border-radius:4px;background:var(--soft);border:0;padding:0;position:relative;cursor:default;display:flex;flex-direction:column-reverse;overflow:hidden}
+.hc{height:26px;border-radius:4px;background:var(--soft);border:0;padding:0;position:relative;cursor:default;overflow:hidden;color:var(--card)}
 .hc.we{background:color-mix(in srgb,var(--soft) 60%,var(--line))}
 .hc.x{visibility:hidden}.hc.past{opacity:.35}
 .hc.has{cursor:pointer}
-.hc i{display:block;flex:1;max-height:9px;margin:1px 2px 0}
-.hc i.trail{background:var(--trail)}.hc i.road{background:var(--road)}
+.hc.trail{background:var(--trail)}.hc.road{background:var(--road)}
+.hc.mix{background:linear-gradient(to bottom,var(--trail) 0 var(--tp),var(--road) var(--tp) 100%)}
+.hc.has:hover{filter:brightness(1.12)}
 .hc.hot{box-shadow:inset 0 0 0 2px var(--acc)}
-.hc b{position:absolute;inset:0;display:grid;place-items:center;font:700 11px Barlow,sans-serif;color:#fff;text-shadow:0 0 3px rgba(0,0,0,.6)}
+.hc.has.hot{box-shadow:inset 0 0 0 2px var(--acc),inset 0 0 0 3px var(--card)}
+.hc b{position:absolute;inset:0;display:grid;place-items:center;font:700 12px/1 Barlow,sans-serif;color:inherit;font-variant-numeric:tabular-nums}
 .hc.sel{outline:2px solid var(--ink);outline-offset:1px}
 .yrow .ml.sel{text-decoration:underline;text-underline-offset:4px}
 .dhd{display:grid;grid-template-columns:64px repeat(31,minmax(0,1fr)) 40px;gap:3px;font-size:11px;color:var(--mut);text-align:center;margin-bottom:4px}
 .ykey{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--mut);margin-top:10px}.ykey i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
 @media(max-width:600px){#ftog{display:inline-flex;align-items:center;gap:6px}.bar:not(.open) .grp:not(.views),.bar:not(.open) #alertBtn{display:none}.bar .wrap{gap:8px 10px}.search{flex-basis:100%}.mini{flex-basis:200px}.wl .sn{display:none}.wk .wl{display:flex;align-items:baseline;gap:10px}}
-@media(max-width:760px){.ag{grid-template-columns:44px minmax(0,1fr) 20px;row-gap:6px}.ag .th,.ag .tags{display:none}.ag .cl{grid-column:2}.ag .ar{grid-row:1;grid-column:3}.wk{grid-template-columns:minmax(0,1fr)}.yrow,.dhd{grid-template-columns:40px repeat(31,minmax(0,1fr)) 24px;gap:1px}.hc{height:20px}}
+@media(max-width:760px){.ag{grid-template-columns:44px minmax(0,1fr) 20px;row-gap:6px}.ag .th,.ag .tags{display:none}.ag .cl{grid-column:2}.ag .ar{grid-row:1;grid-column:3}.wk{grid-template-columns:minmax(0,1fr)}.yrow,.dhd{grid-template-columns:40px repeat(31,minmax(0,1fr)) 24px;gap:1px}.hc{height:20px}.hc{border-radius:2px}.hc b{font-size:9px;letter-spacing:-.5px}.hc.hot,.hc.has.hot{box-shadow:none;outline:1.5px solid var(--acc);outline-offset:0;z-index:1}}
 @media(max-width:980px){.ev{grid-template-columns:140px 52px minmax(0,1fr)}.side{grid-column:3;flex-direction:row;flex-wrap:wrap;align-items:center;gap:12px}}
 @media(max-width:860px){.subgrid{grid-template-columns:minmax(0,1fr)}.months{grid-template-columns:repeat(6,minmax(0,1fr))}}
 @media(max-width:860px){.shin{grid-template-columns:minmax(0,1fr);padding:20px}}
@@ -776,15 +778,15 @@ const yearHtml=list=>{
   for(let i=0;i<12;i++){const m=new Date(today.getFullYear(),today.getMonth()+i,1),y=m.getFullYear(),mo=m.getMonth(),dim=new Date(y,mo+1,0).getDate(),mk=y*12+mo;
     const ms=list.filter(e=>e.s.getFullYear()===y&&e.s.getMonth()===mo);
     let cells='';for(let d=1;d<=31;d++){if(d>dim){cells+='<span class="hc x"></span>';continue}
-      const dt=new Date(y,mo,d),es=ms.filter(e=>e.s.getDate()===d),we=dt.getDay()===0||dt.getDay()===6,key='d'+(+dt);
-      cells+=`<button type="button" class="hc${we?' we':''}${dt<today?' past':''}${es.length?' has':''}${es.some(e=>e.st==='hot')?' hot':''}${st.ysel===key?' sel':''}" ${es.length?`data-ysel="${key}" title="${esc(fmt(dt)+': '+es.map(e=>e.name).join(', '))}"`:'tabindex="-1" disabled'}>${es.slice(0,3).map(e=>`<i class="${e.terrain}"></i>`).join('')}${es.length>3?`<b>${es.length}</b>`:''}</button>`}
+      const dt=new Date(y,mo,d),es=ms.filter(e=>e.s.getDate()===d),nt=es.filter(e=>e.terrain==='trail').length,we=dt.getDay()===0||dt.getDay()===6,key='d'+(+dt);
+      cells+=`<button type="button" class="hc${we?' we':''}${dt<today?' past':''}${es.length?' has '+(nt===es.length?'trail':nt?'mix':'road'):''}${es.some(e=>e.st==='hot')?' hot':''}${st.ysel===key?' sel':''}" ${es.length?`data-ysel="${key}" title="${esc(fmt(dt)+': '+es.map(e=>e.name).join(', '))}" aria-label="${esc(fmt(dt)+', '+es.length+' race'+(es.length>1?'s':''))}"`:'tabindex="-1" disabled'}${nt&&nt<es.length?` style="--tp:${Math.round(nt/es.length*100)}%"`:''}>${es.length>1?`<b>${es.length}</b>`:''}</button>`}
     rows+=`<div class="yrow"><button type="button" class="ml${st.ysel==='m'+mk?' sel':''}" data-ysel="m${mk}">${MON[mo]}${mo===0||i===0?' ’'+String(y).slice(2):''}</button>${cells}<span class="n">${ms.length||''}</span></div>`}
   const hd=`<div class="dhd"><span></span>${Array.from({length:31},(_,i)=>`<span>${(i+1)%5===0||i===0?i+1:''}</span>`).join('')}<span></span></div>`;
   let sel,title;
   if(st.ysel&&st.ysel[0]==='d'){const d=new Date(+st.ysel.slice(1));sel=list.filter(e=>+e.s===+d);title=DOW[d.getDay()]+' '+fmt(d)}
   else if(st.ysel&&st.ysel[0]==='m'){const k=+st.ysel.slice(1);sel=list.filter(e=>e.s.getFullYear()*12+e.s.getMonth()===k);title=MONL[k%12]+' '+Math.floor(k/12)}
   else{const lim=new Date(today.getTime()+30*DAY);sel=list.filter(e=>e.s<=lim);title='Next 30 days'}
-  return`<div class="yr"><div class="yh"><h2>The year ahead</h2><span>Tap a day or a month</span></div>${hd}${rows}<div class="ykey"><span><i style="background:var(--trail)"></i>Trail</span><span><i style="background:var(--road)"></i>Road</span><span><i style="box-shadow:inset 0 0 0 2px var(--acc)"></i>Entries closing in 2 weeks</span><span><i style="background:color-mix(in srgb,var(--soft) 60%,var(--line))"></i>Weekend</span></div></div><section class="vsec"><h2 class="vh">${esc(title)}<small>${sel.length} race${sel.length===1?'':'s'}${st.ysel?' · <a href="#" data-ysel="">Show next 30 days</a>':''}</small></h2>${sel.map(agRow).join('')||'<p class="empty">No races match.</p>'}</section>`};
+  return`<div class="yr"><div class="yh"><h2>The year ahead</h2><span>Tap a day or a month</span></div>${hd}${rows}<div class="ykey"><span><i style="background:var(--trail)"></i>Trail</span><span><i style="background:var(--road)"></i>Road</span><span><i style="box-shadow:inset 0 0 0 2px var(--acc)"></i>Entries closing in 2 weeks</span><span><i style="background:color-mix(in srgb,var(--soft) 60%,var(--line))"></i>Weekend</span><span>Number = races that day</span></div></div><section class="vsec"><h2 class="vh">${esc(title)}<small>${sel.length} race${sel.length===1?'':'s'}${st.ysel?' · <a href="#" data-ysel="">Show next 30 days</a>':''}</small></h2>${sel.map(agRow).join('')||'<p class="empty">No races match.</p>'}</section>`};
 const setBarH=()=>document.documentElement.style.setProperty('--barh',$('.bar').offsetHeight+'px');
 addEventListener('resize',setBarH);
 
