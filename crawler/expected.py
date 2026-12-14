@@ -83,6 +83,10 @@ def known_races(data_dir: Path) -> list[dict]:
         items = json.loads(p.read_text())
         items = items.get("races", []) if isinstance(items, dict) else items
         for r in items:
+            # annual.json entries count only once their last edition is checked against the race's own
+            # site or a news report (verified: <url>); the seed calendar had wrong dates (Satara: May vs 6 Sep)
+            if fname == "annual.json" and not r.get("verified"):
+                continue
             k = squash(r["name"])
             if k and (k not in out or r["lastStart"] > out[k]["lastStart"]):
                 out[k] = {**out.get(k, {}), **{key: v for key, v in r.items() if v not in (None, "", [])}}
