@@ -287,9 +287,12 @@ def find_state(text: str) -> str | None:
         return "Kerala"
     if "new delhi" in t or re.search(r"\bdelhi\b", t):
         return "Delhi"
-    for s in STATES:
-        if s.lower() in t:
-            return s
+    hits = [s for s in STATES if re.search(rf"\b{re.escape(s.lower())}\b", t)]  # "Atal Bihari" is not Bihar
+    for c, s in CITY_STATE.items():
+        if re.search(rf"\b{c}\b", t) and (not hits or s in hits):
+            return s  # a known city beats a state name found elsewhere in the address
+    if hits:
+        return hits[0]
     for c, s in CITY_STATE.items():
         if re.search(rf"\b{c}\b", t):
             return s

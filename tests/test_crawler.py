@@ -279,6 +279,13 @@ class Expected(unittest.TestCase):
         self.assertFalse(out[0].expected)
 
 
+class States(unittest.TestCase):
+    def test_state_name_inside_a_word(self):
+        from crawler.common import find_state
+        self.assertEqual(find_state("Atal Bihari Vajpayee Stadium, HSR Layout, Bengaluru"), "Karnataka")
+        self.assertEqual(find_state("Gandhi Maidan, Patna, Bihar"), "Bihar")
+
+
 class Robots(unittest.TestCase):
     def test_skip_list(self):
         f = Fetcher(delay=0)
