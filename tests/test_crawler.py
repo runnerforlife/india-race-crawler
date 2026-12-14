@@ -267,6 +267,7 @@ class Expected(unittest.TestCase):
         self.assertTrue(e.expected)
         self.assertEqual((e.start, e.regStatus, e.regClose), ("2027-11-21", "not_open", None))
         self.assertIn("late November", e.dateNote)
+        self.assertEqual(project("2026-03-01", TODAY).month, 3)  # stays in last year's month
         self.assertTrue(e.id.endswith("-expected"))
 
     def test_listed_race_wins_merge(self):

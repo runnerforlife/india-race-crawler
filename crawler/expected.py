@@ -49,6 +49,8 @@ def project(last: str, today: str) -> date | None:
             anniversary = first.replace(year=first.year + n, day=28)
         while (anniversary - d).days > 3:  # 52 weeks drifts a day earlier each year
             d += timedelta(weeks=1)
+        while d.month != first.month:  # keep last year's month (the site shows the month, not the day)
+            d += timedelta(weeks=1 if d < anniversary else -1)
     return d
 
 
@@ -102,7 +104,7 @@ def expected_editions(known: list[dict], listed: list, today: str, horizon_days:
             city=title_case(r.get("city")), state=r.get("state") or find_state(r.get("city") or ""),
             terrain=r.get("terrain"), distancesKm=r.get("distancesKm") or [], organiser=r.get("organiser"),
             regStatus="not_open", expected=True, sourceUrl=r.get("evidence"),
-            dateNote=f"Usually {part_of_month(nxt)} {month}; {nxt.year} date not announced yet "
+            dateNote=f"Date not finalised: usually {part_of_month(nxt)} {month}; {nxt.year} date not announced yet "
                      f"(last edition {_fmt(r['lastStart'])})",
         )
         ev.finish(today)

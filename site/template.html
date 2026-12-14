@@ -304,6 +304,10 @@ footer{padding:24px max(5vw,16px) 40px;font-size:14px;color:var(--mut)}
 @media(max-width:860px){.shin{grid-template-columns:minmax(0,1fr);padding:20px}}
 @media(max-width:600px){.head{grid-template-columns:minmax(0,1fr)}.ev{grid-template-columns:48px minmax(0,1fr)}.th{grid-column:1/-1}.side{grid-column:1/-1}.dt b{font-size:34px}.mo{padding-bottom:10px}.ticks{display:none}.views{margin-left:0}form{grid-template-columns:minmax(0,1fr)}.day{min-height:56px;padding:4px}.ce{font-size:0;height:8px;padding:0;margin-top:3px}.month h2,.calhead h2{font-size:26px}}
 @media(prefers-reduced-motion:no-preference){.ev{animation:in .25s ease both}@keyframes in{from{opacity:0;transform:translateY(4px)}}}
+/* expected editions: date not finalised */
+.mini.tba,.ag.tba{opacity:.78;border-style:dashed}
+.mini.tba .m,.ag.tba .cl b{color:var(--mut)}
+.wk.tba .wl b{color:var(--mut)}
 </style>
 </head>
 <body>
@@ -337,7 +341,7 @@ footer{padding:24px max(5vw,16px) 40px;font-size:14px;color:var(--mut)}
 
 <main class="band">
   <div class="wrap">
-    <p class="note">Only races still open for entry. Confirm details on the race's own site. <a href="#faq">How we list and score races</a></p>
+    <p class="note">Races open for entry, plus yearly races marked “Date not finalised” until their date is out. Confirm details on the race's own site. <a href="#faq">How we list and score races</a></p>
     <div id="list"></div>
   </div>
 </main>
@@ -346,7 +350,7 @@ footer{padding:24px max(5vw,16px) 40px;font-size:14px;color:var(--mut)}
   <div class="wrap">
     <h2>How it works</h2>
     <p>Which races we list, where the details come from, and what the race score means.</p>
-    <details><summary>Which races are listed?</summary><p>Only races you can still enter. Races that have started, or whose entries have closed or sold out, drop off automatically. Where an organiser hasn't published a closing date we estimate one and say so on the race.</p><p>Elevation, cut-offs, ITRA points and qualifiers appear only where the race's own pages state them. Always confirm on the race's website before you book.</p></details>
+    <details><summary>Which races are listed?</summary><p>Races you can still enter, plus yearly races whose next date isn't out yet: those sit in the month they were held last year, marked “Date not finalised”, until the organiser announces the date. Races that have started, or whose entries have closed or sold out, drop off automatically. Where an organiser hasn't published a closing date we estimate one and say so on the race.</p><p>Elevation, cut-offs, ITRA points and qualifiers appear only where the race's own pages state them. Always confirm on the race's website before you book.</p></details>
     <details open><summary>What does a race score like 78 mean?</summary><p>The race score is our reading of a race's public record, out of 100. It is not a rating by runners, and no organiser pays for it or supplies it. Scores come from public signals checked by our weekly crawl and appear once a race has enough evidence.</p><ul class="bands"><li><b>80–100</b><span><strong>Well established.</strong> Many editions, held on schedule, steady or growing fields, good runner reports, proper timing and medical cover.</span></li><li><b>60–79</b><span><strong>Solid.</strong> A good record with one or two gaps, such as a young race, a dip in finishers or some complaints.</span></li><li><b>40–59</b><span><strong>Mixed.</strong> Weak spots stand out: a recent date change, shrinking fields, mixed reports or missing basics.</span></li><li><b>0–39</b><span><strong>Weak.</strong> Clear warning signs in the public record. Read the details before you enter.</span></li></ul><p>The score says how good the evidence about a race looks, not how hard, fast or scenic the course is. A tough mountain ultra and a flat city 10K can both score 90.</p></details>
     <details><summary>What goes into it?</summary><ul><li><strong>Track record, up to 30:</strong> how many editions the race has run, and whether last year's edition happened on its announced date.</li><li><strong>Finishers, up to 25:</strong> finisher numbers from public results pages, and whether they are growing.</li><li><strong>What runners said, up to 25:</strong> public posts and comments from the last 12 months that name the race, counted as positive, mixed or negative and grouped by theme, with links to the originals.</li><li><strong>Credentials, up to 20:</strong> a certified course (AIMS or AFI) or ITRA or UTMB listing, chip timing, and medical cover stated by the race.</li></ul></details>
     <details><summary>How recent is it?</summary><p>We check every week. Only evidence from the last two editions counts, and runner reports from the last 12 months. Every item in a race's detail shows its date and links to where it came from.</p></details>
@@ -455,7 +459,7 @@ const events=[...seen.values()].map(e=>{
   if(!close)close=new Date(s.getTime()-EST[ter]*DAY);
   const left=Math.round((close-today)/DAY);
   const raceDay=+s===+today;
-  const st=raceDay?'today':e.regStatus==='sold_out'||left<0?'closed':left<=SOON?'hot':'open';
+  const st=e.expected?'tba':raceDay?'today':e.regStatus==='sold_out'||left<0?'closed':left<=SOON?'hot':'open';
   return{...e,name:tidy(e.name),organiser:e.organiser?tidy(e.organiser):e.organiser,terrain:ter,distancesKm:e.distancesKm||[],s,en,close,est,left,st};
 }).filter(e=>e.s>today&&e.st!=='closed'&&e.st!=='today').sort((a,b)=>a.s-b.s||a.name.localeCompare(b.name));
 
@@ -716,8 +720,8 @@ ${SG.filter(([k])=>s.groups[k]).map(([k,l,w])=>groupHtml(k,l,w,s.groups[k],e)).j
 <details class="how"><summary>How the score is worked out</summary><ul><li>Track record up to 30, finishers up to 25, runner reports up to 25, credentials up to 20.</li><li>Only evidence from the last two editions counts, and runner reports from the last 12 months. Every item links to where it came from.</li><li>A signal group with no evidence is left out and the rest are scaled to 100. A race needs at least two groups to get a score.</li><li>Runner reports are counted and summarised in our own words. Star ratings from other sites are never copied.</li><li>No organiser pays for or supplies any of this. It all comes from our weekly crawl of public pages.</li></ul></details>
 <div class="later"><b>Runners will take over.</b> Once 10 finishers of an edition rate the race, their rating replaces this score.</div>`};
 const detailHtml=e=>`<div class="shin"><div class="facts">${thumb(e)}<h3 id="raceT">${esc(e.name)}</h3>
-<dl class="kv"><dt>Date</dt><dd>${esc(fmtD(e.start))}${e.en>e.s?' to '+esc(fmtD(e.end)):''}</dd><dt>Place</dt><dd>${esc([e.city,e.state].filter(Boolean).join(', ')||'To be announced')}</dd>${e.organiser?`<dt>Organiser</dt><dd>${esc(e.organiser)}</dd>`:''}<dt>Terrain</dt><dd>${e.terrain==='trail'?'Trail':'Road'}</dd><dt>Distances</dt><dd>${esc(e.distancesKm.map(km).join(', ')||'Not published')}</dd><dt>Entries</dt><dd>${e.est?'Open, closing date not published':'Open until '+esc(fmtD(e.regClose))}</dd>${e.priceFromInr?`<dt>Entry from</dt><dd>₹${esc(Math.round(Number(e.priceFromInr)).toLocaleString('en-IN'))}</dd>`:''}</dl>
-${spec(e,true)}<div class="links" style="margin-top:16px"><a class="go" href="${esc(safeUrl(e.url))}" target="_blank" rel="noopener">Race website ↗</a>${e.regUrl&&e.regUrl!==e.url?`<a class="go alt" href="${esc(safeUrl(e.regUrl))}" target="_blank" rel="noopener">Register ↗</a>`:''}</div><button class="fol det-fol" type="button" data-id="${esc(e.id)}">${BELL}Remind me before entries close</button></div>
+<dl class="kv"><dt>Date</dt><dd>${e.expected?`<b>${TBA}</b><br>${esc(lastHeld(e))}, so likely ${esc(MONL[e.s.getMonth()]+' '+e.s.getFullYear())}`:esc(fmtD(e.start))+(e.en>e.s?' to '+esc(fmtD(e.end)):'')}</dd><dt>Place</dt><dd>${esc([e.city,e.state].filter(Boolean).join(', ')||'To be announced')}</dd>${e.organiser?`<dt>Organiser</dt><dd>${esc(e.organiser)}</dd>`:''}<dt>Terrain</dt><dd>${e.terrain==='trail'?'Trail':'Road'}</dd><dt>Distances</dt><dd>${esc(e.distancesKm.map(km).join(', ')||'Not published')}</dd><dt>Entries</dt><dd>${e.expected?'Not open yet':e.est?'Open, closing date not published':'Open until '+esc(fmtD(e.regClose))}</dd>${e.priceFromInr?`<dt>Entry from</dt><dd>₹${esc(Math.round(Number(e.priceFromInr)).toLocaleString('en-IN'))}</dd>`:''}</dl>
+${spec(e,true)}<div class="links" style="margin-top:16px"><a class="go" href="${esc(raceLink(e))}" target="_blank" rel="noopener">${e.expected&&!e.url?'Search for the race ↗':'Race website ↗'}</a>${e.regUrl&&e.regUrl!==e.url?`<a class="go alt" href="${esc(safeUrl(e.regUrl))}" target="_blank" rel="noopener">Register ↗</a>`:''}</div>${e.expected?'':`<button class="fol det-fol" type="button" data-id="${esc(e.id)}">${BELL}Remind me before entries close</button>`}</div>
 <div>${scoreHtml(e)}</div></div>`;
 const race=$('#race');
 const openRace=id=>{const e=events.find(x=>x.id===id);if(!e)return;$('#raceB').innerHTML=detailHtml(e);
@@ -757,47 +761,57 @@ const render=()=>{
 /* ---- view options preview: A agenda, B weekends, C grid, D year ---- */
 const DOW=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
 const loc=e=>[e.city,e.state].filter(Boolean).join(', ')||'Location to be announced';
+/* expected editions (e.expected): annual races whose next date isn't out yet, placed in last year's month */
+const TBA='Date not finalised';
+const lastHeld=e=>{const m=/last edition ([^)]+)\)/.exec(e.dateNote||'');return m?'Held '+m[1]+' last time':'Held in '+MONL[e.s.getMonth()]+' last year'};
+const raceLink=e=>e.url?safeUrl(e.url):'https://www.google.com/search?q='+encodeURIComponent(e.name+' '+e.s.getFullYear()+' '+(e.city||''));
 const closeTxt=e=>e.st==='hot'?(e.left===0?'Closes today':'Closes in '+e.left+' day'+(e.left>1?'s':'')):e.est?'Open':'Open to '+fmt(e.close);
 const closeSub=e=>e.est?'Close date not published':'Entries close '+fmt(e.close);
 const tagsH=(e,n)=>{const d=e.distancesKm,s=d.slice(0,n).map(x=>`<span class="tg">${esc(km(x))}</span>`).join('');return`<div class="tags">${s}${d.length>n?`<span class="tg">+${d.length-n}</span>`:''}</div>`};
-const agRow=e=>`<div class="ag ${e.terrain}${e.st==='hot'?' hot':''}" data-race="${esc(e.id)}" role="button" tabindex="0"><div class="d"><b>${e.s.getDate()}</b><span>${DOW[e.s.getDay()]}${e.en>e.s?'+':''}</span></div>${thumb(e)}<div><h3>${esc(e.name)}</h3><div class="m"><span class="t">${ICON[e.terrain]} ${e.terrain==='trail'?'Trail':'Road'}</span>· ${esc(loc(e))}${e.elevationGainM>0?' · '+esc(Math.round(e.elevationGainM).toLocaleString('en-IN'))+' m climb':''}</div></div>${tagsH(e,4)}<div class="cl"><b>${esc(closeTxt(e))}</b>${esc(e.st==='hot'?(e.est?'Estimate':fmt(e.close)):closeSub(e))}</div><span class="ar">›</span></div>`;
+const agRow=e=>`<div class="ag ${e.terrain}${e.expected?' tba':''}${e.st==='hot'?' hot':''}" data-race="${esc(e.id)}" role="button" tabindex="0"><div class="d">${e.expected?`<b>–</b><span>${MON[e.s.getMonth()]}</span>`:`<b>${e.s.getDate()}</b><span>${DOW[e.s.getDay()]}${e.en>e.s?'+':''}</span>`}</div>${thumb(e)}<div><h3>${esc(e.name)}</h3><div class="m"><span class="t">${ICON[e.terrain]} ${e.terrain==='trail'?'Trail':'Road'}</span>· ${esc(loc(e))}${e.elevationGainM>0?' · '+esc(Math.round(e.elevationGainM).toLocaleString('en-IN'))+' m climb':''}</div></div>${tagsH(e,4)}<div class="cl">${e.expected?`<b>${TBA}</b>${esc(lastHeld(e))}`:`<b>${esc(closeTxt(e))}</b>${esc(e.st==='hot'?(e.est?'Estimate':fmt(e.close)):closeSub(e))}`}</div><span class="ar">›</span></div>`;
 const byMonth=list=>{const g=new Map();list.forEach(e=>{const k=e.s.getFullYear()*12+e.s.getMonth();if(!g.has(k))g.set(k,[]);g.get(k).push(e)});return g};
 const mh=(k,n)=>`<h2 class="vh" id="m${k}">${MONL[k%12]} ${Math.floor(k/12)}<small>${n} race${n>1?'s':''}</small></h2>`;
-const mini=e=>`<article class="mini ${e.terrain}${e.st==='hot'?' hot':''}" data-race="${esc(e.id)}" tabindex="0" role="button" aria-label="${esc(e.name)}, race detail">${thumb(e)}<div class="b"><h3>${esc(e.name)}</h3><div class="m">${DOW[e.s.getDay()]} ${e.s.getDate()}${e.en>e.s?(e.en.getMonth()===e.s.getMonth()?'–'+e.en.getDate():' '+MON[e.s.getMonth()]+' – '+e.en.getDate())+' '+MON[e.en.getMonth()]:' '+MON[e.s.getMonth()]} · ${esc(loc(e))}</div><div class="k"><span class="t">${esc(e.distancesKm.map(km).slice(0,4).join(' · ')||(e.terrain==='trail'?'Trail':'Road'))}</span></div></div><div class="ft"><span><b>${esc(e.st==='hot'?(e.left?'Closes in '+e.left+' day'+(e.left>1?'s':''):'Last day to enter'):e.est?'Entries open':'Entries close '+fmt(e.close))}</b>${esc(e.est?'Close date not published':e.st==='hot'?fmt(e.close):'')}</span><a href="${esc(safeUrl(e.url))}" target="_blank" rel="noopener">Website ↗</a></div></article>`;
+const mini=e=>`<article class="mini ${e.terrain}${e.expected?' tba':''}${e.st==='hot'?' hot':''}" data-race="${esc(e.id)}" tabindex="0" role="button" aria-label="${esc(e.name)}, race detail">${thumb(e)}<div class="b"><h3>${esc(e.name)}</h3><div class="m">${e.expected?TBA:`${DOW[e.s.getDay()]} ${e.s.getDate()}${e.en>e.s?(e.en.getMonth()===e.s.getMonth()?'–'+e.en.getDate():' '+MON[e.s.getMonth()]+' – '+e.en.getDate())+' '+MON[e.en.getMonth()]:' '+MON[e.s.getMonth()]}`} · ${esc(loc(e))}</div><div class="k"><span class="t">${esc(e.distancesKm.map(km).slice(0,4).join(' · ')||(e.terrain==='trail'?'Trail':'Road'))}</span></div></div><div class="ft">${e.expected?`<span><b>Entries not open yet</b>${esc(lastHeld(e))}</span><a href="${esc(raceLink(e))}" target="_blank" rel="noopener">${e.url?'Website':'Search'} ↗</a>`:`<span><b>${esc(e.st==='hot'?(e.left?'Closes in '+e.left+' day'+(e.left>1?'s':''):'Last day to enter'):e.est?'Entries open':'Entries close '+fmt(e.close))}</b>${esc(e.est?'Close date not published':e.st==='hot'?fmt(e.close):'')}</span><a href="${esc(safeUrl(e.url))}" target="_blank" rel="noopener">Website ↗</a>`}</div></article>`;
 const weekendsHtml=list=>{
-  const wk=new Map();
-  list.forEach(e=>{const m=new Date(e.s);m.setDate(m.getDate()-((m.getDay()+6)%7));const k=+m;if(!wk.has(k))wk.set(k,[]);wk.get(k).push(e)});
-  let lastM=-1,out='';
-  [...wk].forEach(([k,es])=>{const sat=new Date(k+5*DAY),sun=new Date(k+6*DAY);const mk=sat.getFullYear()*12+sat.getMonth();
-    if(mk!==lastM){if(lastM>=0)out+='</section>';const n=list.filter(e=>{const m=new Date(e.s);m.setDate(m.getDate()-((m.getDay()+6)%7)+5);return m.getFullYear()*12+m.getMonth()===mk}).length;out+=`<section class="vsec">${mh(mk,n)}`;lastM=mk}
-    const wd=es.filter(e=>e.s.getDay()%6!==0).length;
-    out+=`<div class="wk"><div class="wl"><b>${sat.getDate()}–${sun.getDate()} ${MON[sun.getMonth()]}</b><span>${es.length} race${es.length>1?'s':''}${wd?' · '+wd+' midweek':''}</span><div class="sn" hidden><button type="button" data-sn="-1" aria-label="Earlier races this weekend">‹</button><button type="button" data-sn="1" aria-label="More races this weekend">›</button></div></div><div class="strip">${es.map(mini).join('')}</div></div>`});
-  return out+(out?'</section>':'')};
+  const wk=new Map(),tba=new Map(),satM=k=>{const sat=new Date(k+5*DAY);return sat.getFullYear()*12+sat.getMonth()};
+  list.forEach(e=>{if(e.expected){const k=e.s.getFullYear()*12+e.s.getMonth();if(!tba.has(k))tba.set(k,[]);tba.get(k).push(e);return}
+    const m=new Date(e.s);m.setDate(m.getDate()-((m.getDay()+6)%7));const k=+m;if(!wk.has(k))wk.set(k,[]);wk.get(k).push(e)});
+  const keys=[...new Set([...[...wk.keys()].map(satM),...tba.keys()])].sort((a,b)=>a-b);
+  const sn='<div class="sn" hidden><button type="button" data-sn="-1" aria-label="Earlier races">‹</button><button type="button" data-sn="1" aria-label="More races">›</button></div>';
+  let out='';
+  keys.forEach(mk=>{const weeks=[...wk].filter(([k])=>satM(k)===mk),tb=tba.get(mk)||[];
+    out+=`<section class="vsec">${mh(mk,weeks.reduce((a,[,es])=>a+es.length,0)+tb.length)}`;
+    weeks.forEach(([k,es])=>{const sat=new Date(k+5*DAY),sun=new Date(k+6*DAY),wd=es.filter(e=>e.s.getDay()%6!==0).length;
+      out+=`<div class="wk"><div class="wl"><b>${sat.getDate()}–${sun.getDate()} ${MON[sun.getMonth()]}</b><span>${es.length} race${es.length>1?'s':''}${wd?' · '+wd+' midweek':''}</span>${sn}</div><div class="strip">${es.map(mini).join('')}</div></div>`});
+    if(tb.length)out+=`<div class="wk tba"><div class="wl"><b>${TBA}</b><span>${tb.length} race${tb.length>1?'s':''} held in ${MONL[mk%12]} last year</span>${sn}</div><div class="strip">${tb.map(mini).join('')}</div></div>`;
+    out+='</section>'});
+  return out};
 const yearHtml=list=>{
   let rows='';
   for(let i=0;i<12;i++){const m=new Date(today.getFullYear(),today.getMonth()+i,1),y=m.getFullYear(),mo=m.getMonth(),dim=new Date(y,mo+1,0).getDate(),mk=y*12+mo;
     const ms=list.filter(e=>e.s.getFullYear()===y&&e.s.getMonth()===mo);
     let cells='';for(let d=1;d<=31;d++){if(d>dim){cells+='<span class="hc x"></span>';continue}
-      const dt=new Date(y,mo,d),es=ms.filter(e=>e.s.getDate()===d),nt=es.filter(e=>e.terrain==='trail').length,we=dt.getDay()===0||dt.getDay()===6,key='d'+(+dt);
+      const dt=new Date(y,mo,d),es=ms.filter(e=>!e.expected&&e.s.getDate()===d),nt=es.filter(e=>e.terrain==='trail').length,we=dt.getDay()===0||dt.getDay()===6,key='d'+(+dt);
       cells+=`<button type="button" class="hc${we?' we':''}${dt<today?' past':''}${es.length?' has '+(nt===es.length?'trail':nt?'mix':'road'):''}${es.some(e=>e.st==='hot')?' hot':''}${st.ysel===key?' sel':''}" ${es.length?`data-ysel="${key}" title="${esc(fmt(dt)+': '+es.map(e=>e.name).join(', '))}" aria-label="${esc(fmt(dt)+', '+es.length+' race'+(es.length>1?'s':''))}"`:'tabindex="-1" disabled'}${nt&&nt<es.length?` style="--tp:${Math.round(nt/es.length*100)}%"`:''}>${es.length?`<b>${es.length}</b>`:''}</button>`}
     rows+=`<div class="yrow"><button type="button" class="ml${st.ysel==='m'+mk?' sel':''}" data-ysel="m${mk}">${MON[mo]}${mo===0||i===0?' ’'+String(y).slice(2):''}</button>${cells}<span class="n">${ms.length||''}</span></div>`}
   const hd=`<div class="dhd"><span></span>${Array.from({length:31},(_,i)=>`<span>${(i+1)%5===0||i===0?i+1:''}</span>`).join('')}<span></span></div>`;
   let sel,title;
-  if(st.ysel&&st.ysel[0]==='d'){const d=new Date(+st.ysel.slice(1));sel=list.filter(e=>+e.s===+d);title=DOW[d.getDay()]+' '+fmt(d)}
+  if(st.ysel&&st.ysel[0]==='d'){const d=new Date(+st.ysel.slice(1));sel=list.filter(e=>!e.expected&&+e.s===+d);title=DOW[d.getDay()]+' '+fmt(d)}
   else if(st.ysel&&st.ysel[0]==='m'){const k=+st.ysel.slice(1);sel=list.filter(e=>e.s.getFullYear()*12+e.s.getMonth()===k);title=MONL[k%12]+' '+Math.floor(k/12)}
-  else{const lim=new Date(today.getTime()+30*DAY);sel=list.filter(e=>e.s<=lim);title='Next 30 days'}
-  return`<div class="yr"><div class="yh"><h2>The year ahead</h2><span>Tap a day or a month</span></div>${hd}${rows}<div class="ykey"><span><i style="background:var(--trail)"></i>Trail</span><span><i style="background:var(--road)"></i>Road</span><span><i style="box-shadow:inset 0 0 0 2px var(--acc)"></i>Entries closing in 2 weeks</span><span><i style="background:color-mix(in srgb,var(--soft) 60%,var(--line))"></i>Weekend</span><span>Number = races that day</span></div></div><section class="vsec"><h2 class="vh">${esc(title)}<small>${sel.length} race${sel.length===1?'':'s'}${st.ysel?' · <a href="#" data-ysel="">Show next 30 days</a>':''}</small></h2>${sel.map(agRow).join('')||'<p class="empty">No races match.</p>'}</section>`};
+  else{const lim=new Date(today.getTime()+30*DAY);sel=list.filter(e=>!e.expected&&e.s<=lim);title='Next 30 days'}
+  return`<div class="yr"><div class="yh"><h2>The year ahead</h2><span>Tap a day or a month</span></div>${hd}${rows}<div class="ykey"><span><i style="background:var(--trail)"></i>Trail</span><span><i style="background:var(--road)"></i>Road</span><span><i style="box-shadow:inset 0 0 0 2px var(--acc)"></i>Entries closing in 2 weeks</span><span><i style="background:color-mix(in srgb,var(--soft) 60%,var(--line))"></i>Weekend</span><span>Number = races that day</span><span>Month total includes races whose date isn't finalised</span></div></div><section class="vsec"><h2 class="vh">${esc(title)}<small>${sel.length} race${sel.length===1?'':'s'}${st.ysel?' · <a href="#" data-ysel="">Show next 30 days</a>':''}</small></h2>${sel.map(agRow).join('')||'<p class="empty">No races match.</p>'}</section>`};
 const setBarH=()=>document.documentElement.style.setProperty('--barh',$('.bar').offsetHeight+'px');
 addEventListener('resize',setBarH);
 
 /* banner: tally and month tiles */
 const trailN=events.filter(e=>e.terrain==='trail').length;
-$('#tally').innerHTML=`<div>${events.length}<small>races open for entry</small></div><div>${trailN}<small>trail</small></div><div>${events.length-trailN}<small>road</small></div><div class="hot">${events.filter(e=>e.st==='hot').length}<small>closing in 2 weeks</small></div>`;
+const tbaN=events.filter(e=>e.expected).length,openN=events.length-tbaN;
+$('#tally').innerHTML=`<div>${openN}<small>races open for entry</small></div><div>${tbaN}<small>dates not finalised</small></div><div>${trailN}<small>trail</small></div><div>${events.length-trailN}<small>road</small></div><div class="hot">${events.filter(e=>e.st==='hot').length}<small>closing in 2 weeks</small></div>`;
 const months=[];for(let i=0;i<12;i++)months.push(new Date(today.getFullYear(),today.getMonth()+i,1));
 $('#months').innerHTML=months.map((m,i)=>{
   const es=events.filter(e=>e.s.getFullYear()===m.getFullYear()&&e.s.getMonth()===m.getMonth());
   const dim=new Date(m.getFullYear(),m.getMonth()+1,0).getDate();
-  const ticks=es.map(e=>`<span class="tk ${e.terrain}${e.st==='hot'?' hot':''}" style="left:${((e.s.getDate()-1)/dim*92).toFixed(1)}%;height:${8+Math.min(14,Math.max(0,...e.distancesKm)/12)}px"></span>`).join('');
+  const ticks=es.filter(e=>!e.expected).map(e=>`<span class="tk ${e.terrain}${e.st==='hot'?' hot':''}" style="left:${((e.s.getDate()-1)/dim*92).toFixed(1)}%;height:${8+Math.min(14,Math.max(0,...e.distancesKm)/12)}px"></span>`).join('');
   return`<button class="mo" type="button" data-k="${m.getFullYear()*12+m.getMonth()}"><div class="ml">${MON[m.getMonth()]}${m.getMonth()===0||i===0?' '+m.getFullYear():''}</div><div class="mc">${es.length||'·'}</div><div class="ticks">${ticks}</div></button>`;
 }).join('');
 $('#months').addEventListener('click',ev=>{
