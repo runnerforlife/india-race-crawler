@@ -47,6 +47,12 @@ jobs:
           git add data/
           git diff --cached --quiet || git commit -m "Crawl $(date -u +%Y-%m-%d)"
           # Push with the job token explicitly: on the self-hosted Mac, git otherwise asks for a password.
-          git push "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" HEAD:main
+          # Others may push while the crawl runs (it takes ~25 min): rebase onto the latest main, then push.
+          URL="https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git"
+          for i in 1 2 3 4; do
+            git pull --rebase -X theirs "$URL" main && git push "$URL" HEAD:main && exit 0
+            sleep $((i * 5))
+          done
+          exit 1
         env:
           GH_TOKEN: ${{ github.token }}
