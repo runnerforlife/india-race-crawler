@@ -1,24 +1,70 @@
 {
- "ranAt": "2026-12-06T09:00:18+00:00",
- "recordsFound": 67,
- "upcomingRaces": 64,
- "withConfirmedRegClose": 19,
- "onMoreThanOneSource": 1,
+ "ranAt": "2026-12-14T17:40:37+00:00",
+ "recordsFound": 154,
+ "upcomingRaces": 116,
+ "withConfirmedRegClose": 28,
+ "onMoreThanOneSource": 13,
  "perSource": {
   "zenmountain": 0,
-  "district": 42,
+  "district": 35,
+  "bookmyrace": 12,
+  "capitaltrails": 31,
   "ultraracecalendar": 20,
-  "organisers": 5
+  "organisers": 56
  },
  "secondsPerSource": {
   "zenmountain": 2,
-  "district": 326,
-  "ultraracecalendar": 4,
-  "organisers": 452
+  "district": 228,
+  "bookmyrace": 36,
+  "capitaltrails": 160,
+  "ultraracecalendar": 3,
+  "organisers": 789
  },
  "skipped": {
   "https://cdn.district.in/sitemap/event-detail-pages.xml": "disallowed by robots.txt",
-  "https://thehimalayanexpedition.in/": "disallowed by robots.txt"
+  "https://thehimalayanexpedition.in/": "disallowed by robots.txt",
+  "https://thedeccanultra.com/": "disallowed by robots.txt",
+  "https://media.konfhub.com/741e0283-7ecd-4f25-8f19-12346c4f484b/thumbnail/poster_thumbnail.png": "disallowed by robots.txt",
+  "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M60M597B5MZBPA95Z3YR3CCT.png": "disallowed by robots.txt",
+  "https://static.wixstatic.com/media/d5d8e4_c076dc07ecf64e88a537d168a711764a~mv2.jpg/v1/fill/w_720,h_554,al_c,q_85/d5d8e4_c076dc07ecf64e88a537d168a711764a~mv2.jpg": "disallowed by robots.txt",
+  "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M7PSN0AHXQV203ZS1X3GS1J0.png": "disallowed by robots.txt",
+  "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M60M2WMGRYH8MS29QSNNXXGQ.png": "disallowed by robots.txt",
+  "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M60M0DYWRBP7PFYFNXDAJ9NZ.png": "disallowed by robots.txt",
+  "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M6TFS1KBXT49EJW3DBHRT689.jpg": "disallowed by robots.txt",
+  "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M6G1DG13SDWWH1S2C3QA9T9R.jpeg": "disallowed by robots.txt",
+  "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M20YPNPJR4KZRZ26JYDQVVJC.jpg": "disallowed by robots.txt",
+  "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M7SR4RQKF2KQDMBRV85QC9ER.jpg": "disallowed by robots.txt",
+  "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M6G61M9351BRCGWEXEBSRGF0.jpg": "disallowed by robots.txt",
+  "https://media.konfhub.com/bf96cd06-1756-4b1d-b248-325be3d4e8da/thumbnail/poster_thumbnail.png": "disallowed by robots.txt",
+  "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01KV0AVN72YE6HAR4QATK6PFMX.jpeg": "disallowed by robots.txt",
+  "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M4G3ZQS126TQAYB4NCVNJSGZ.jpg": "disallowed by robots.txt",
+  "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M7SXRQV1ZHK1T2B29NM0E6G6.jpeg": "disallowed by robots.txt",
+  "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M60KYB4V0VFPY5PD1S140EAJ.png": "disallowed by robots.txt",
+  "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M60KVBSNP33EKT85Q6W52Q3H.png": "disallowed by robots.txt",
+  "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M7Q041PZ5HP243J2QDPTRCF9.jpg": "disallowed by robots.txt",
+  "https://media.konfhub.com/e9b59224-2f12-4593-9f26-cc82ceb98234/thumbnail/poster_thumbnail.png": "disallowed by robots.txt",
+  "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M7S9BTT9W8W6H43NSK9MSNMR.jpg": "disallowed by robots.txt",
+  "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01KZDH6TKTV1ET5KMSZ0AMTACE.jpeg": "disallowed by robots.txt",
+  "indiarunning.com": "robots.txt blocks AI and data crawlers (ClaudeBot, GPTBot, CCBot, Diffbot) and /api; treated as an opt-out",
+  "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M60KRDC70YXSG6E7KZMB83NT.png": "disallowed by robots.txt",
+  "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M92RJ221V7E3ZTWAF7FYZHEZ.jpeg": "disallowed by robots.txt",
+  "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M77QCGGEZN57SNJK1A6RX9P3.jpg": "disallowed by robots.txt",
+  "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M39C183EDHF0WSJXS84SEQAG.jpeg": "disallowed by robots.txt",
+  "https://cdn.district.in/events/cd-media/image/upload/v1771691515/bezaj47tyfdzzkj6egyf.jpg": "disallowed by robots.txt",
+  "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M60KNKGDY7JH2RQ225AV4E96.png": "disallowed by robots.txt",
+  "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01KY22Y5YRD7ZC8GBPT60VW6QK.png": "disallowed by robots.txt",
+  "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M8BKYJPC4Q6TZYSG4MV2C118.jpg": "disallowed by robots.txt",
+  "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M4SZDGN5HJZB88B0KXCYH4AY.jpeg": "disallowed by robots.txt",
+  "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M60JZYDRGKS6N59HKP20DP9J.png": "disallowed by robots.txt",
+  "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M60KKBYB52FVZYBJ8KY10K61.png": "disallowed by robots.txt",
+  "https://static.wixstatic.com/media/d5d8e4_dcac516641c84ab6a7cc271a4fbc50d7~mv2.png/v1/fill/w_2500,h_876,al_c/d5d8e4_dcac516641c84ab6a7cc271a4fbc50d7~mv2.png": "disallowed by robots.txt",
+  "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M0HCTF8E9DKSM4BCVKJ12FCB.jpg": "disallowed by robots.txt",
+  "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M8DWY7BNDDFES6JGY74Q1G4T.jpeg": "disallowed by robots.txt",
+  "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M8R10CEGEE7MMRBH45BF43VR.png": "disallowed by robots.txt",
+  "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M88ZWXB6ZYC91HQ8HBCS615V.png": "disallowed by robots.txt",
+  "https://media.konfhub.com/7f88959e-63b9-4613-814a-70ce74b21883/thumbnail/poster_thumbnail.png": "disallowed by robots.txt",
+  "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01KY2390RNTD70177A7QA8K4GC.png": "disallowed by robots.txt",
+  "https://media.konfhub.com/6a4c5216-8899-4035-a71b-4aa67cf6fbd2/thumbnail/poster_thumbnail.png": "disallowed by robots.txt"
  },
  "errors": [
   {
@@ -50,8 +96,61 @@
    "source": "organiser:vedantadelhihalfmarathon.procam.in",
    "url": "https://vedantadelhihalfmarathon.procam.in/initiatives/aa-rang-de-dilli",
    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "organiser:www.goheritagerun.com",
+   "url": "https://www.goheritagerun.com/cdn-cgi/l/email-protection",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "organiser:www.tataultramarathon.com",
+   "url": "https://www.tataultramarathon.com/",
+   "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.tataultramarathon.com'. (_ssl.c:1129)>"
+  },
+  {
+   "source": "organiser:thechennaimarathon.com",
+   "url": "https://thechennaimarathon.com/www.abbottwmm.com",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "organiser:thechennaimarathon.com",
+   "url": "https://thechennaimarathon.com/www.abbottwmmglobalrunclub.com",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "organiser:www.vvmmm.in",
+   "url": "https://www.vvmmm.in/",
+   "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+   "source": "thumbs",
+   "url": "https://ladakhumlinglachallenge.sarmang.com/assets/img/hero/UmlingLa2026-502.jpg",
+   "error": "HTTPError: HTTP Error 404: Not Found"
   }
  ],
- "errorCount": 6,
- "reviewCandidates": 41
+ "errorCount": 12,
+ "reviewCandidates": 32,
+ "knownAnnualRaces": 144,
+ "thumbs": {
+  "made": 18,
+  "reused": 0,
+  "sharedSkipped": 6,
+  "withThumb": 18
+ },
+ "details": {
+  "pagesRead": 108,
+  "elevationGainM": 45,
+  "cutoffs": 10,
+  "itraPoints": 4,
+  "utmbIndex": 8,
+  "qualifiers": 7,
+  "courseCert": 5
+ },
+ "scores": {
+  "pagesRead": 103,
+  "redditSearches": 0,
+  "resultsMatched": 0,
+  "scored": 14,
+  "redditConfigured": false
+ }
 }

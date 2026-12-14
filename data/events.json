@@ -1,143 +1,5 @@
 [
  {
-  "name": "Dwarka Legends Half Marathon",
-  "start": "2026-12-13",
-  "source": "district",
-  "url": "https://www.district.in/events/dwarka-legends-half-marathon-dec13-2026-buy-tickets",
-  "organiser": "Noble Foundation Trust",
-  "end": null,
-  "city": "Dwarka",
-  "state": "Delhi",
-  "terrain": "road",
-  "distancesKm": [
-   2,
-   5,
-   10,
-   21.1
-  ],
-  "regClose": "2026-12-12",
-  "regCloseConfirmed": true,
-  "regCloseBasis": "offer_availability_ends",
-  "regUrl": "https://www.district.in/events/dwarka-legends-half-marathon-dec13-2026-buy-tickets",
-  "priceFromInr": 699.0,
-  "regStatus": "open",
-  "perDistanceClose": [
-   {
-    "name": "21.1 KM – Legends Run | Timed Run",
-    "saleEnd": "2026-12-12",
-    "priceInr": 1599
-   },
-   {
-    "name": "10 KM – Empower Run | Timed Run",
-    "saleEnd": "2026-12-12",
-    "priceInr": 1299
-   },
-   {
-    "name": "5 KM – Fitness Run | Timed Run",
-    "saleEnd": "2026-12-12",
-    "priceInr": 999
-   },
-   {
-    "name": "2 KM - Fun Run | Non-Timed Run",
-    "saleEnd": "2026-12-12",
-    "priceInr": 699
-   }
-  ],
-  "sourceUrl": "https://www.district.in/events/dwarka-legends-half-marathon-dec13-2026-buy-tickets",
-  "sources": [
-   "district"
-  ],
-  "id": "dwarka-legends-half-marathon-2026"
- },
- {
-  "name": "SBI Green Marathon S7 | Bhopal",
-  "start": "2026-12-13",
-  "source": "district",
-  "url": "https://www.district.in/events/sbi-green-marathon-s7--bhopal-buy-tickets",
-  "organiser": "Entertainment Network India Limited - Radio Mirchi (Mumbai)",
-  "end": null,
-  "city": "Bhopal",
-  "state": "Madhya Pradesh",
-  "terrain": "road",
-  "distancesKm": [
-   5,
-   10,
-   21.1
-  ],
-  "regClose": "2026-12-12",
-  "regCloseConfirmed": false,
-  "regCloseBasis": "sale_end_after_race_day_capped",
-  "regUrl": "https://www.district.in/events/sbi-green-marathon-s7--bhopal-buy-tickets",
-  "priceFromInr": 826.0,
-  "regStatus": "open",
-  "perDistanceClose": [
-   {
-    "name": "Half Marathon",
-    "saleEnd": "2026-12-13",
-    "priceInr": 1416
-   },
-   {
-    "name": "5K Marathon",
-    "saleEnd": "2026-12-13",
-    "priceInr": 826
-   },
-   {
-    "name": "10K Marathon",
-    "saleEnd": "2026-12-13",
-    "priceInr": 1062
-   }
-  ],
-  "sourceUrl": "https://www.district.in/events/sbi-green-marathon-s7--bhopal-buy-tickets",
-  "sources": [
-   "district"
-  ],
-  "id": "sbi-green-marathon-s7-bhopal-2026"
- },
- {
-  "name": "SBI Green Marathon S7 | Guwahati",
-  "start": "2026-12-13",
-  "source": "district",
-  "url": "https://www.district.in/events/sbi-green-marathon-s7--guwahati-buy-tickets",
-  "organiser": "Entertainment Network India Limited - Radio Mirchi (Mumbai)",
-  "end": null,
-  "city": "Guwahati",
-  "state": "Assam",
-  "terrain": "road",
-  "distancesKm": [
-   5,
-   10,
-   21.1
-  ],
-  "regClose": "2026-12-12",
-  "regCloseConfirmed": false,
-  "regCloseBasis": "sale_end_after_race_day_capped",
-  "regUrl": "https://www.district.in/events/sbi-green-marathon-s7--guwahati-buy-tickets",
-  "priceFromInr": 826.0,
-  "regStatus": "open",
-  "perDistanceClose": [
-   {
-    "name": "Half Marathon",
-    "saleEnd": "2026-12-13",
-    "priceInr": 1416
-   },
-   {
-    "name": "5K Marathon",
-    "saleEnd": "2026-12-13",
-    "priceInr": 826
-   },
-   {
-    "name": "10K Marathon",
-    "saleEnd": "2026-12-13",
-    "priceInr": 1062
-   }
-  ],
-  "sourceUrl": "https://www.district.in/events/sbi-green-marathon-s7--guwahati-buy-tickets",
-  "sources": [
-   "district"
-  ],
-  "id": "sbi-green-marathon-s7-guwahati-2026"
- },
- {
   "name": "THE BORDER 2026 - JAISALMER TO LAUNGEWALA | 100 MILES | 100 KM | 50 KM",
   "start": "2026-12-19",
   "source": "konfhub",
@@ -163,7 +25,11 @@
   "sources": [
    "konfhub"
   ],
-  "id": "the-border-2026-jaisalmer-to-laungewala-100-miles-100-km-50-km-2026"
+  "id": "the-border-2026-jaisalmer-to-laungewala-100-miles-100-km-50-km-2026",
+  "thumb": null,
+  "thumbCredit": null,
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "Athak Ultra Stadium Run",
@@ -187,7 +53,31 @@
   "sources": [
    "ultraracecalendar"
   ],
-  "id": "athak-ultra-stadium-run-2026"
+  "id": "athak-ultra-stadium-run-2026",
+  "thumb": null,
+  "thumbCredit": null,
+  "utmbIndex": "yes",
+  "qualifiers": [
+   "utmb"
+  ],
+  "detailsFrom": "https://ultraracecalendar.com/events/5100/athak-ultra-stadium-run/",
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "credentials": {
+     "f": 0.4,
+     "items": [
+      {
+       "t": "UTMB Index race",
+       "u": "https://ultraracecalendar.com/events/5100/athak-ultra-stadium-run/"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "CapitalTrails Race Series",
@@ -211,57 +101,105 @@
   "sources": [
    "ultraracecalendar"
   ],
-  "id": "capitaltrails-race-series-2026"
+  "id": "capitaltrails-race-series-2026",
+  "thumb": null,
+  "thumbCredit": null,
+  "elevationGainM": 438,
+  "detailsFrom": "https://ultraracecalendar.com/events/5039/capitaltrails-race-series/",
+  "expected": false,
+  "dateNote": null
  },
  {
-  "name": "Healthon Half Marathon Kanpur",
+  "name": "Goda Epic Trail Marathon",
   "start": "2026-12-20",
-  "source": "district",
-  "url": "https://www.district.in/events/healthon-half-marathon-kanpur-buy-tickets",
-  "organiser": "JAGRAN PRAKASHAN LIMITED",
+  "source": "capitaltrails",
+  "url": "https://www.capitaltrails.in/trail-races-in-india/goda-epic-trail-marathon",
+  "organiser": null,
   "end": null,
-  "city": "Kanpur",
-  "state": "Uttar Pradesh",
-  "terrain": "road",
+  "city": "Nashik",
+  "state": "Maharashtra",
+  "terrain": "trail",
   "distancesKm": [
-   2,
-   5,
+   3,
    10,
+   15,
    21
   ],
-  "regClose": "2026-12-19",
+  "regClose": null,
   "regCloseConfirmed": false,
-  "regCloseBasis": "sale_end_after_race_day_capped",
-  "regUrl": "https://www.district.in/events/healthon-half-marathon-kanpur-buy-tickets",
-  "priceFromInr": 300.0,
-  "regStatus": "open",
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://www.capitaltrails.in/trail-races-in-india/goda-epic-trail-marathon",
+  "sources": [
+   "capitaltrails"
+  ],
+  "id": "goda-epic-trail-marathon-2026",
+  "thumb": null,
+  "thumbCredit": null,
+  "elevationGainM": 400,
+  "detailsFrom": "https://www.capitaltrails.in/trail-races-in-india/goda-epic-trail-marathon",
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Rotary Queen City Half Marathon",
+  "start": "2026-12-20",
+  "source": "bookmyrace",
+  "url": "https://bookmyrace.in/events/rotary-queen-city-half-marathon-2026",
+  "organiser": "Rotary Club of Bombay Queen City",
+  "end": null,
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "terrain": "road",
+  "distancesKm": [
+   21.1
+  ],
+  "regClose": "2026-12-12",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "offer_availability_ends",
+  "regUrl": "https://registrations.indiarunning.com/rotaryqueencityhalfmarathon2026-38601",
+  "priceFromInr": null,
+  "regStatus": "sold_out",
   "perDistanceClose": [
    {
-    "name": "21 KM",
-    "saleEnd": "2026-12-20",
-    "priceInr": 1000
-   },
-   {
-    "name": "10 KM",
-    "saleEnd": "2026-12-20",
-    "priceInr": 700
-   },
-   {
-    "name": "5 KM",
-    "saleEnd": "2026-12-20",
-    "priceInr": 500
-   },
-   {
-    "name": "2 KM",
-    "saleEnd": "2026-12-20",
-    "priceInr": 300
+    "name": "Rotary Queen City Half Marathon 2026 registration",
+    "saleEnd": "2026-12-12",
+    "priceInr": null
    }
   ],
-  "sourceUrl": "https://www.district.in/events/healthon-half-marathon-kanpur-buy-tickets",
+  "sourceUrl": "https://bookmyrace.in/events/rotary-queen-city-half-marathon-2026",
   "sources": [
-   "district"
+   "bookmyrace"
   ],
-  "id": "healthon-half-marathon-kanpur-2026"
+  "id": "rotary-queen-city-half-marathon-2026",
+  "thumb": "thumbs/rotary-queen-city-half-marathon-2026.webp",
+  "thumbCredit": "https://bookmyrace.in/events/rotary-queen-city-half-marathon-2026",
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "credentials": {
+     "f": 0.6,
+     "items": [
+      {
+       "t": "Chip timing",
+       "u": "https://bookmyrace.in/events/rotary-queen-city-half-marathon-2026",
+       "d": "2026-12-14"
+      },
+      {
+       "t": "Medical cover stated: medical support",
+       "u": "https://bookmyrace.in/events/rotary-queen-city-half-marathon-2026",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "SBI Green Marathon S7 | Hyderabad",
@@ -305,72 +243,86 @@
   "sources": [
    "district"
   ],
-  "id": "sbi-green-marathon-s7-hyderabad-2026"
- },
- {
-  "name": "Thump Celebration Bengaluru | Half Marathon and 10K Run",
-  "start": "2026-12-20",
-  "source": "district",
-  "url": "https://www.district.in/events/thump-celebration-bengaluru-12-marathon-and-10k-run-2026-dec19-2026-buy-tickets",
-  "organiser": "LIFE'S CALLING SPORTS MGMT PRIVATE LIMITED",
-  "end": null,
-  "city": "Bengaluru",
-  "state": "Karnataka",
-  "terrain": "road",
-  "distancesKm": [
-   5,
-   10,
-   21,
-   32.2
-  ],
-  "regClose": "2026-12-19",
-  "regCloseConfirmed": true,
-  "regCloseBasis": "offer_availability_ends",
-  "regUrl": "https://www.district.in/events/thump-celebration-bengaluru-12-marathon-and-10k-run-2026-dec19-2026-buy-tickets",
-  "priceFromInr": 826.0,
-  "regStatus": "open",
-  "perDistanceClose": [
-   {
-    "name": "Entry Ticket | 5K Fun Run",
-    "saleEnd": "2026-12-19",
-    "priceInr": 826
-   },
-   {
-    "name": "Entry Ticket | 10K Timed Run",
-    "saleEnd": "2026-12-19",
-    "priceInr": 1770
-   },
-   {
-    "name": "Entry Ticket | 20 Miles | 32K",
-    "saleEnd": "2026-12-19",
-    "priceInr": 2124
-   },
-   {
-    "name": "Entry Ticket | 5K × 4 Team Relay",
-    "saleEnd": "2026-12-19",
-    "priceInr": 5900
-   },
-   {
-    "name": "Entry Ticket | Half Marathon |  21K",
-    "saleEnd": "2026-12-19",
-    "priceInr": 2006
+  "id": "sbi-green-marathon-s7-hyderabad-2026",
+  "thumb": null,
+  "thumbCredit": null,
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "record": {
+     "f": 0.85,
+     "items": [
+      {
+       "t": "7th edition",
+       "u": "https://www.district.in/events/sbi-green-marathon-s7--hyderabad-buy-tickets",
+       "d": "2026-12-14"
+      }
+     ]
+    }
    }
-  ],
-  "sourceUrl": "https://www.district.in/events/thump-celebration-bengaluru-12-marathon-and-10k-run-2026-dec19-2026-buy-tickets",
-  "sources": [
-   "district"
-  ],
-  "id": "thump-celebration-bengaluru-half-marathon-and-10k-run-2026"
+  },
+  "expected": false,
+  "dateNote": null
  },
  {
-  "name": "Kaziranga Trail Ultra",
-  "start": "2026-12-27",
-  "source": "ultraracecalendar",
-  "url": "https://ultraracecalendar.com/events/11302/kaziranga-trail-ultra/",
+  "name": "Tsw25k",
+  "start": "2026-12-20",
+  "source": "organiser:tsw25k.impact360.org.in",
+  "url": "https://tsw25k.impact360.org.in/",
   "organiser": null,
   "end": null,
-  "city": "Kaziranga",
-  "state": "Assam",
+  "city": "Kolkata",
+  "state": "West Bengal",
+  "terrain": "road",
+  "distancesKm": [
+   2.5,
+   5,
+   10,
+   25
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://tsw25k.impact360.org.in/",
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://tsw25k.impact360.org.in/",
+  "sources": [
+   "organiser:tsw25k.impact360.org.in"
+  ],
+  "id": "tsw25k-2026",
+  "thumb": null,
+  "thumbCredit": null,
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "record": {
+     "f": 1.0,
+     "items": [
+      {
+       "t": "11th edition, first held in 2014",
+       "u": "https://tsw25k.impact360.org.in/",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Trail Races of India",
+  "start": "2026-12-25",
+  "source": "capitaltrails",
+  "url": "https://www.capitaltrails.in/trail-races-in-india/himalayan-adventure-challenge",
+  "organiser": null,
+  "end": null,
+  "city": null,
+  "state": "Uttarakhand",
   "terrain": "trail",
   "distancesKm": [],
   "regClose": null,
@@ -380,11 +332,65 @@
   "priceFromInr": null,
   "regStatus": "unknown",
   "perDistanceClose": [],
-  "sourceUrl": "https://ultraracecalendar.com/calendar/all/ultras/india/",
+  "sourceUrl": "https://www.capitaltrails.in/trail-races-in-india/himalayan-adventure-challenge",
   "sources": [
-   "ultraracecalendar"
+   "capitaltrails"
   ],
-  "id": "kaziranga-trail-ultra-2026"
+  "id": "trail-races-of-india-2026",
+  "thumb": null,
+  "thumbCredit": null,
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "record": {
+     "f": 1.0,
+     "items": [
+      {
+       "t": "11th edition",
+       "u": "https://www.capitaltrails.in/trail-races-in-india/himalayan-adventure-challenge",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Kaziranga Trail Ultra",
+  "start": "2026-12-27",
+  "source": "capitaltrails",
+  "url": "https://www.capitaltrails.in/trail-races-in-india/kaziranga-trail-ultra",
+  "organiser": null,
+  "end": null,
+  "city": "Kaziranga",
+  "state": "Assam",
+  "terrain": "trail",
+  "distancesKm": [
+   25,
+   50
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://www.capitaltrails.in/trail-races-in-india/kaziranga-trail-ultra",
+  "sources": [
+   "ultraracecalendar",
+   "capitaltrails"
+  ],
+  "id": "kaziranga-trail-ultra-2026",
+  "thumb": null,
+  "thumbCredit": null,
+  "elevationGainM": 238,
+  "detailsFrom": "https://www.capitaltrails.in/trail-races-in-india/kaziranga-trail-ultra",
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "Aravali Trails Gurgaon",
@@ -414,19 +420,104 @@
   "sources": [
    "organiser:www.trailfemmes.com"
   ],
-  "id": "aravali-trails-gurgaon-2027"
+  "id": "aravali-trails-gurgaon-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "expected": false,
+  "dateNote": null
  },
  {
-  "name": "Vagamon Ultrail",
+  "name": "Freshworks Chennai Marathon",
+  "start": "2027-01-03",
+  "source": "bookmyrace",
+  "url": "https://bookmyrace.in/events/freshworks-chennai-marathon-2027",
+  "organiser": "Chennai Runners",
+  "end": null,
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.097,
+   32.186,
+   42.195
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://myprofile.thechennaimarathon.com/",
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [
+   {
+    "name": "Freshworks Chennai Marathon 2027 registration",
+    "saleEnd": null,
+    "priceInr": null
+   }
+  ],
+  "sourceUrl": "https://bookmyrace.in/events/freshworks-chennai-marathon-2027",
+  "sources": [
+   "bookmyrace",
+   "organiser:thechennaimarathon.com"
+  ],
+  "id": "freshworks-chennai-marathon-2027",
+  "thumb": "thumbs/freshworks-chennai-marathon-2027.webp",
+  "thumbCredit": "https://bookmyrace.in/events/freshworks-chennai-marathon-2027",
+  "courseCert": "AIMS",
+  "detailsFrom": "https://thechennaimarathon.com/",
+  "score": {
+   "v": 100,
+   "checked": "2026-12-14",
+   "groups": {
+    "record": {
+     "f": 1.0,
+     "items": [
+      {
+       "t": "15th edition, first held in 2018",
+       "u": "https://bookmyrace.in/events/freshworks-chennai-marathon-2027",
+       "d": "2026-12-14"
+      }
+     ]
+    },
+    "credentials": {
+     "f": 1.0,
+     "items": [
+      {
+       "t": "AIMS-certified course",
+       "u": "https://thechennaimarathon.com/"
+      },
+      {
+       "t": "Chip timing by Race Result",
+       "u": "https://bookmyrace.in/events/freshworks-chennai-marathon-2027",
+       "d": "2026-12-14"
+      },
+      {
+       "t": "Medical cover stated: medical staff, medical support, medical team",
+       "u": "https://bookmyrace.in/events/freshworks-chennai-marathon-2027",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Matheran Ultra",
   "start": "2027-01-09",
-  "source": "ultraracecalendar",
-  "url": "https://ultraracecalendar.com/events/4158/vagamon-ultrail/",
+  "source": "capitaltrails",
+  "url": "https://www.capitaltrails.in/trail-races-in-india/matheran-ultra",
   "organiser": null,
   "end": null,
-  "city": "Vagamon",
-  "state": "Kerala",
+  "city": null,
+  "state": "Maharashtra",
   "terrain": "trail",
-  "distancesKm": [],
+  "distancesKm": [
+   30,
+   50
+  ],
   "regClose": null,
   "regCloseConfirmed": false,
   "regCloseBasis": "none",
@@ -434,11 +525,77 @@
   "priceFromInr": null,
   "regStatus": "unknown",
   "perDistanceClose": [],
-  "sourceUrl": "https://ultraracecalendar.com/calendar/all/ultras/india/",
+  "sourceUrl": "https://www.capitaltrails.in/trail-races-in-india/matheran-ultra",
   "sources": [
-   "ultraracecalendar"
+   "capitaltrails"
   ],
-  "id": "vagamon-ultrail-2027"
+  "id": "matheran-ultra-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "elevationGainM": 2650,
+  "detailsFrom": "https://www.capitaltrails.in/trail-races-in-india/matheran-ultra",
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "The Vagamon ULtrail",
+  "start": "2027-01-09",
+  "source": "organiser:www.vagamonultrail.in",
+  "url": "https://www.vagamonultrail.in/",
+  "organiser": null,
+  "end": null,
+  "city": "Kochi",
+  "state": "Kerala",
+  "terrain": "trail",
+  "distancesKm": [
+   30
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://www.vagamonultrail.in/",
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://www.vagamonultrail.in/",
+  "sources": [
+   "organiser:www.vagamonultrail.in",
+   "ultraracecalendar",
+   "capitaltrails"
+  ],
+  "id": "the-vagamon-ultrail-2027",
+  "thumb": "thumbs/the-vagamon-ultrail-2027.webp",
+  "thumbCredit": "https://www.vagamonultrail.in/",
+  "elevationGainM": 951,
+  "itraPoints": 1,
+  "detailsFrom": "https://www.capitaltrails.in/trail-races-in-india/vagamon-ultrail",
+  "score": {
+   "v": 76,
+   "checked": "2026-12-14",
+   "groups": {
+    "record": {
+     "f": 1.0,
+     "items": [
+      {
+       "t": "14th edition, first held in 2014",
+       "u": "https://www.vagamonultrail.in/",
+       "d": "2026-12-14"
+      }
+     ]
+    },
+    "credentials": {
+     "f": 0.4,
+     "items": [
+      {
+       "t": "ITRA-listed, 1 ITRA point",
+       "u": "https://www.capitaltrails.in/trail-races-in-india/vagamon-ultrail"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "BGRE Powai Run",
@@ -476,73 +633,178 @@
   "sources": [
    "district"
   ],
-  "id": "bgre-powai-run-2027"
+  "id": "bgre-powai-run-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "credentials": {
+     "f": 0.3,
+     "items": [
+      {
+       "t": "Medical cover stated: ambulance, medical support",
+       "u": "https://www.district.in/events/bgre-powai-run-2027-buy-tickets",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
  },
  {
-  "name": "I-Run Goa Marathon",
+  "name": "Ekal Run Kolkata",
   "start": "2027-01-10",
-  "source": "district",
-  "url": "https://www.district.in/events/irun-goa-marathon-2027-jan9-2027-buy-tickets",
-  "organiser": "IRUNGOA MARATHON WELFARE FOUNDATION",
+  "source": "bookmyrace",
+  "url": "https://bookmyrace.in/events/ekal-run-kolkata-2027",
+  "organiser": "FTS Yuva Kolkata",
   "end": null,
-  "city": "Taleigao",
-  "state": "Goa",
+  "city": "Kolkata",
+  "state": "West Bengal",
   "terrain": "road",
   "distancesKm": [
-   2,
+   3,
    5,
    10,
-   21,
-   32
+   21.1
   ],
-  "regClose": "2027-01-09",
+  "regClose": "2026-12-31",
   "regCloseConfirmed": true,
   "regCloseBasis": "offer_availability_ends",
-  "regUrl": "https://www.district.in/events/irun-goa-marathon-2027-jan9-2027-buy-tickets",
-  "priceFromInr": 799.0,
+  "regUrl": "https://registrations.indiarunning.com/ekal_run_52496",
+  "priceFromInr": null,
   "regStatus": "open",
   "perDistanceClose": [
    {
-    "name": "32K Run | Timed Entry Pass",
-    "saleEnd": "2027-01-09",
-    "priceInr": 2200
-   },
-   {
-    "name": "21K Run | Timed Entry Pass",
-    "saleEnd": "2027-01-09",
-    "priceInr": 1900
-   },
-   {
-    "name": "10K Run | Timed Entry Pass",
-    "saleEnd": "2027-01-09",
-    "priceInr": 1600
-   },
-   {
-    "name": "5K Run | Timed Entry Pass",
-    "saleEnd": "2027-01-09",
-    "priceInr": 1350
-   },
-   {
-    "name": "5K Fun Run | Non-Timed Entry Pass",
-    "saleEnd": "2027-01-09",
-    "priceInr": 999
-   },
-   {
-    "name": "I-Run & Rave | 5K Entry Pass",
-    "saleEnd": "2027-01-09",
-    "priceInr": 999
-   },
-   {
-    "name": "2K Run | Entry Pass",
-    "saleEnd": "2027-01-09",
-    "priceInr": 799
+    "name": "Ekal Run Kolkata 2027 registration",
+    "saleEnd": "2026-12-31",
+    "priceInr": null
    }
   ],
-  "sourceUrl": "https://www.district.in/events/irun-goa-marathon-2027-jan9-2027-buy-tickets",
+  "sourceUrl": "https://bookmyrace.in/events/ekal-run-kolkata-2027",
   "sources": [
-   "district"
+   "bookmyrace"
   ],
-  "id": "i-run-goa-marathon-2027"
+  "id": "ekal-run-kolkata-2027",
+  "thumb": "thumbs/ekal-run-kolkata-2027.webp",
+  "thumbCredit": "https://bookmyrace.in/events/ekal-run-kolkata-2027",
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "credentials": {
+     "f": 0.6,
+     "items": [
+      {
+       "t": "Chip timing",
+       "u": "https://bookmyrace.in/events/ekal-run-kolkata-2027",
+       "d": "2026-12-14"
+      },
+      {
+       "t": "Medical cover stated: medical support",
+       "u": "https://bookmyrace.in/events/ekal-run-kolkata-2027",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "NAINITAL ULTRA | ULTRAWARRIOR",
+  "start": "2027-01-10",
+  "source": "bookmyrace",
+  "url": "https://bookmyrace.in/events/copy-of-nainital-trail-ultra-ultrawarrior-2026",
+  "organiser": "RUNGREEN",
+  "end": null,
+  "city": "Nainital",
+  "state": "Uttarakhand",
+  "terrain": "trail",
+  "distancesKm": [
+   10,
+   30,
+   50
+  ],
+  "regClose": "2026-12-31",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "offer_availability_ends",
+  "regUrl": "https://bookmyrace.in/events/copy-of-nainital-trail-ultra-ultrawarrior-2026/checkout?ticket_type_id=72",
+  "priceFromInr": 2500.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "50 KM - Ultra Challenge",
+    "saleEnd": "2026-12-31",
+    "priceInr": "5500.00"
+   },
+   {
+    "name": "30 KM - Trail Challenge",
+    "saleEnd": "2026-12-31",
+    "priceInr": "3500.00"
+   },
+   {
+    "name": "10 KM Nature Run Walk",
+    "saleEnd": "2026-12-31",
+    "priceInr": "2500.00"
+   }
+  ],
+  "sourceUrl": "https://bookmyrace.in/events/copy-of-nainital-trail-ultra-ultrawarrior-2026",
+  "sources": [
+   "bookmyrace"
+  ],
+  "id": "nainital-ultra-ultrawarrior-2027",
+  "thumb": "thumbs/nainital-ultra-ultrawarrior-2027.webp",
+  "thumbCredit": "https://bookmyrace.in/events/copy-of-nainital-trail-ultra-ultrawarrior-2026",
+  "elevationGainM": 3080,
+  "cutoffs": [
+   {
+    "km": 30,
+    "hours": 6.0
+   },
+   {
+    "km": 50,
+    "hours": 10.0
+   }
+  ],
+  "detailsFrom": "https://bookmyrace.in/events/copy-of-nainital-trail-ultra-ultrawarrior-2026",
+  "score": {
+   "v": 75,
+   "checked": "2026-12-14",
+   "groups": {
+    "record": {
+     "f": 0.85,
+     "items": [
+      {
+       "t": "7th edition",
+       "u": "https://bookmyrace.in/events/copy-of-nainital-trail-ultra-ultrawarrior-2026",
+       "d": "2026-12-14"
+      }
+     ]
+    },
+    "credentials": {
+     "f": 0.6,
+     "items": [
+      {
+       "t": "Chip timing",
+       "u": "https://bookmyrace.in/events/copy-of-nainital-trail-ultra-ultrawarrior-2026",
+       "d": "2026-12-14"
+      },
+      {
+       "t": "Medical cover stated: medical support",
+       "u": "https://bookmyrace.in/events/copy-of-nainital-trail-ultra-ultrawarrior-2026",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "SBI Green Marathon S7 | Jaipur",
@@ -586,7 +848,27 @@
   "sources": [
    "district"
   ],
-  "id": "sbi-green-marathon-s7-jaipur-2027"
+  "id": "sbi-green-marathon-s7-jaipur-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "record": {
+     "f": 0.85,
+     "items": [
+      {
+       "t": "7th edition",
+       "u": "https://www.district.in/events/sbi-green-marathon-s7--jaipur-buy-tickets",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "SBI Green Marathon S7 | Trivandrum",
@@ -630,7 +912,27 @@
   "sources": [
    "district"
   ],
-  "id": "sbi-green-marathon-s7-trivandrum-2027"
+  "id": "sbi-green-marathon-s7-trivandrum-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "record": {
+     "f": 0.85,
+     "items": [
+      {
+       "t": "7th edition",
+       "u": "https://www.district.in/events/sbi-green-marathon-s7--trivandrum-buy-tickets",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "Climate Awareness Run India 2027 | Kochi",
@@ -674,7 +976,27 @@
   "sources": [
    "district"
   ],
-  "id": "climate-awareness-run-india-2027-kochi-2027"
+  "id": "climate-awareness-run-india-2027-kochi-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "credentials": {
+     "f": 0.3,
+     "items": [
+      {
+       "t": "Chip timing",
+       "u": "https://www.district.in/events/climate-awareness-run-india-2027-kochi-jan16-2027-buy-tickets",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "Empire Heritage Walk | Run",
@@ -729,7 +1051,27 @@
   "sources": [
    "district"
   ],
-  "id": "empire-heritage-walk-run-2027"
+  "id": "empire-heritage-walk-run-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "credentials": {
+     "f": 0.3,
+     "items": [
+      {
+       "t": "Medical cover stated: ambulance",
+       "u": "https://www.district.in/events/empire-heritage-walk-run-pedal-2027-jan16-2027-buy-tickets",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "Healthon Half Marathon Dehradun",
@@ -779,7 +1121,27 @@
   "sources": [
    "district"
   ],
-  "id": "healthon-half-marathon-dehradun-2027"
+  "id": "healthon-half-marathon-dehradun-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "credentials": {
+     "f": 0.3,
+     "items": [
+      {
+       "t": "Medical cover stated: ambulance, medical support",
+       "u": "https://www.district.in/events/healthon-half-marathon-dehradun-jan10-2027-buy-tickets",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "India Republic Half Marathon",
@@ -829,7 +1191,175 @@
   "sources": [
    "district"
   ],
-  "id": "india-republic-half-marathon-2027"
+  "id": "india-republic-half-marathon-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "credentials": {
+     "f": 0.3,
+     "items": [
+      {
+       "t": "Chip timing",
+       "u": "https://www.district.in/events/india-republic-half-marathon-jan17-2027-buy-tickets",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Sirmaur Ultra Run",
+  "start": "2027-01-17",
+  "source": "capitaltrails",
+  "url": "https://www.capitaltrails.in/trail-races-in-india/sirmaur-ultra-run",
+  "organiser": null,
+  "end": null,
+  "city": null,
+  "state": "Himachal Pradesh",
+  "terrain": "trail",
+  "distancesKm": [
+   8,
+   15,
+   37,
+   55
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://www.capitaltrails.in/trail-races-in-india/sirmaur-ultra-run",
+  "sources": [
+   "capitaltrails"
+  ],
+  "id": "sirmaur-ultra-run-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "elevationGainM": 1130,
+  "detailsFrom": "https://www.capitaltrails.in/trail-races-in-india/sirmaur-ultra-run",
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Tata Mumbai Marathon",
+  "start": "2027-01-17",
+  "source": "bookmyrace",
+  "url": "https://bookmyrace.in/events/tata-mumbai-marathon-2027",
+  "organiser": "Procam International",
+  "end": null,
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "terrain": "road",
+  "distancesKm": [
+   42.2
+  ],
+  "regClose": "2026-11-05",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "offer_availability_ends",
+  "regUrl": "https://registrations.procam.in/portal/#/login?eventName=tmm27&eventYear=2027",
+  "priceFromInr": null,
+  "regStatus": "sold_out",
+  "perDistanceClose": [
+   {
+    "name": "Tata Mumbai Marathon 2027 registration",
+    "saleEnd": "2026-11-05",
+    "priceInr": null
+   }
+  ],
+  "sourceUrl": "https://bookmyrace.in/events/tata-mumbai-marathon-2027",
+  "sources": [
+   "bookmyrace"
+  ],
+  "id": "tata-mumbai-marathon-2027",
+  "thumb": "thumbs/tata-mumbai-marathon-2027.webp",
+  "thumbCredit": "https://bookmyrace.in/events/tata-mumbai-marathon-2027",
+  "score": {
+   "v": 72,
+   "checked": "2026-12-14",
+   "groups": {
+    "record": {
+     "f": 1.0,
+     "items": [
+      {
+       "t": "22nd edition, first held in 2004",
+       "u": "https://tatamumbaimarathon.procam.in/news-media/latest-news/over-69-000-runners-confirm-participation-for-the-tata-mumbai-marathon-2026",
+       "d": "2026-01-08"
+      }
+     ]
+    },
+    "reports": {
+     "f": 0.64,
+     "n": 4,
+     "pos": 2,
+     "mix": 2,
+     "neg": 0,
+     "themes": [
+      {
+       "t": "Course and scenery: mentioned, views mixed",
+       "n": 4
+      },
+      {
+       "t": "Aid stations: raised as a problem",
+       "n": 2
+      },
+      {
+       "t": "Organisation: praised",
+       "n": 2
+      },
+      {
+       "t": "Timing and results: praised",
+       "n": 2
+      }
+     ],
+     "links": [
+      {
+       "t": "TMM 2026: runners' musings",
+       "u": "https://shyamgopan.com/2026/01/30/tmm-2026-musings/",
+       "d": "2026-01-30",
+       "src": "Outrigger"
+      },
+      {
+       "t": "My Tata Mumbai Marathon 2026 journey",
+       "u": "https://healthtech-fitness.blogspot.com/2026/01/how-preparation-patience-and-precision.html",
+       "d": "2026-01-22",
+       "src": "Runner's blog"
+      },
+      {
+       "t": "My dream run at TMM 2026",
+       "u": "https://karinarpandya.blogspot.com/2026/01/running-with-purpose-my-dream-run-at.html",
+       "d": "2026-01-19",
+       "src": "Runner's blog"
+      },
+      {
+       "t": "TMM 2026 race report",
+       "u": "https://geeksonfeetv3.pages.dev/race-reports/tmm-26-racereport-karthik/",
+       "d": "2026-01-18",
+       "src": "Geeks on Feet"
+      }
+     ]
+    },
+    "credentials": {
+     "f": 0.4,
+     "items": [
+      {
+       "t": "World Athletics Gold Label road race",
+       "u": "https://tatamumbaimarathon.procam.in/news-media/latest-news/over-69-000-runners-confirm-participation-for-the-tata-mumbai-marathon-2026",
+       "d": "2026-01-08"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "Trunk Road Marathon 2.0",
@@ -873,7 +1403,62 @@
   "sources": [
    "district"
   ],
-  "id": "trunk-road-marathon-2-0-2027"
+  "id": "trunk-road-marathon-2-0-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "record": {
+     "f": 0.3,
+     "items": [
+      {
+       "t": "2nd edition",
+       "u": "https://www.district.in/events/trunk-road-marathon-20-jan16-2027-buy-tickets",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Jumping Gorilla Mountain Ultra Running Championship",
+  "start": "2027-01-22",
+  "source": "capitaltrails",
+  "url": "https://www.capitaltrails.in/trail-races-in-india/burj---jumping-gorilla-championships",
+  "organiser": null,
+  "end": null,
+  "city": "Pune",
+  "state": "Maharashtra",
+  "terrain": "trail",
+  "distancesKm": [
+   10,
+   25,
+   50,
+   100
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://www.capitaltrails.in/trail-races-in-india/burj---jumping-gorilla-championships",
+  "sources": [
+   "capitaltrails"
+  ],
+  "id": "jumping-gorilla-mountain-ultra-running-championship-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "elevationGainM": 9855,
+  "detailsFrom": "https://www.capitaltrails.in/trail-races-in-india/burj---jumping-gorilla-championships",
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "Munnar Marathon",
@@ -897,19 +1482,82 @@
   "sources": [
    "ultraracecalendar"
   ],
-  "id": "munnar-marathon-2027"
+  "id": "munnar-marathon-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "utmbIndex": "yes",
+  "detailsFrom": "https://ultraracecalendar.com/calendar/all/ultras/india/",
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "credentials": {
+     "f": 0.4,
+     "items": [
+      {
+       "t": "UTMB Index race",
+       "u": "https://ultraracecalendar.com/calendar/all/ultras/india/"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Coorg Infinity Run",
+  "start": "2027-01-24",
+  "source": "organiser:idovent.com",
+  "url": "https://idovent.com/",
+  "organiser": null,
+  "end": null,
+  "city": null,
+  "state": "Karnataka",
+  "terrain": "road",
+  "distancesKm": [
+   3,
+   5,
+   10,
+   42.2
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://idovent.com/",
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://idovent.com/",
+  "sources": [
+   "organiser:idovent.com"
+  ],
+  "id": "coorg-infinity-run-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "Deccan Ultra",
   "start": "2027-01-24",
-  "source": "ultraracecalendar",
-  "url": "https://ultraracecalendar.com/events/6730/deccan-ultra/",
+  "source": "capitaltrails",
+  "url": "https://www.capitaltrails.in/trail-races-in-india/deccan-ultra",
   "organiser": null,
   "end": null,
   "city": "Ahilyanagar",
   "state": "Maharashtra",
   "terrain": "trail",
-  "distancesKm": [],
+  "distancesKm": [
+   8,
+   15,
+   21,
+   31,
+   55,
+   80,
+   115,
+   161
+  ],
   "regClose": null,
   "regCloseConfirmed": false,
   "regCloseBasis": "none",
@@ -917,11 +1565,97 @@
   "priceFromInr": null,
   "regStatus": "unknown",
   "perDistanceClose": [],
-  "sourceUrl": "https://ultraracecalendar.com/calendar/all/ultras/india/",
+  "sourceUrl": "https://www.capitaltrails.in/trail-races-in-india/deccan-ultra",
   "sources": [
-   "ultraracecalendar"
+   "ultraracecalendar",
+   "capitaltrails"
   ],
-  "id": "deccan-ultra-2027"
+  "id": "deccan-ultra-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "elevationGainM": 4383,
+  "detailsFrom": "https://www.capitaltrails.in/trail-races-in-india/deccan-ultra",
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Go Heritage Run – Hampi",
+  "start": "2027-01-24",
+  "source": "organiser:www.goheritagerun.com",
+  "url": "https://www.goheritagerun.com/",
+  "organiser": "Go Heritage Runs",
+  "end": null,
+  "city": "Hampi",
+  "state": "Karnataka",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://www.ifinish.in/running/GHRH_2027?referralcode=website",
+  "priceFromInr": 900.0,
+  "regStatus": "unknown",
+  "perDistanceClose": [
+   {
+    "name": "5K Fun Run",
+    "saleEnd": null,
+    "priceInr": "900"
+   },
+   {
+    "name": "10K Fun Run",
+    "saleEnd": null,
+    "priceInr": "1350"
+   },
+   {
+    "name": "21K Half Marathon",
+    "saleEnd": null,
+    "priceInr": "1650"
+   }
+  ],
+  "sourceUrl": "https://www.goheritagerun.com/",
+  "sources": [
+   "organiser:www.goheritagerun.com"
+  ],
+  "id": "go-heritage-run-hampi-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "score": {
+   "v": 81,
+   "checked": "2026-12-14",
+   "groups": {
+    "record": {
+     "f": 0.95,
+     "items": [
+      {
+       "t": "9th edition, first held in 2014",
+       "u": "https://www.goheritagerun.com/",
+       "d": "2026-12-14"
+      }
+     ]
+    },
+    "credentials": {
+     "f": 0.6,
+     "items": [
+      {
+       "t": "Chip timing by iFinish",
+       "u": "https://www.goheritagerun.com/",
+       "d": "2026-12-14"
+      },
+      {
+       "t": "Medical cover stated: medical support",
+       "u": "https://www.goheritagerun.com/",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "MIT-WPU Aarohan's Run for Peace Marathon",
@@ -959,7 +1693,11 @@
   "sources": [
    "district"
   ],
-  "id": "mit-wpu-aarohan-s-run-for-peace-marathon-2027"
+  "id": "mit-wpu-aarohan-s-run-for-peace-marathon-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "Red Stone Ultra",
@@ -983,7 +1721,45 @@
   "sources": [
    "konfhub"
   ],
-  "id": "red-stone-ultra-2027"
+  "id": "red-stone-ultra-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Red Stone Ultra",
+  "start": "2027-01-24",
+  "source": "capitaltrails",
+  "url": "https://www.capitaltrails.in/trail-races-in-india/red-stone-ultra",
+  "organiser": null,
+  "end": null,
+  "city": "Gurugram",
+  "state": "Delhi",
+  "terrain": "trail",
+  "distancesKm": [
+   16,
+   30,
+   50
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://www.capitaltrails.in/trail-races-in-india/red-stone-ultra",
+  "sources": [
+   "capitaltrails"
+  ],
+  "id": "red-stone-ultra-2027-2",
+  "thumb": null,
+  "thumbCredit": null,
+  "elevationGainM": 743,
+  "detailsFrom": "https://www.capitaltrails.in/trail-races-in-india/red-stone-ultra",
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "Telangana Half Marathon 2K27",
@@ -1032,7 +1808,37 @@
   "sources": [
    "district"
   ],
-  "id": "telangana-half-marathon-2k27-2027"
+  "id": "telangana-half-marathon-2k27-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "score": {
+   "v": 30,
+   "checked": "2026-12-14",
+   "groups": {
+    "record": {
+     "f": 0.3,
+     "items": [
+      {
+       "t": "2nd edition",
+       "u": "https://www.district.in/events/telangana-half-marathon-2k27-jan23-2027-buy-tickets",
+       "d": "2026-12-14"
+      }
+     ]
+    },
+    "credentials": {
+     "f": 0.3,
+     "items": [
+      {
+       "t": "Medical cover stated: medical support",
+       "u": "https://www.district.in/events/telangana-half-marathon-2k27-jan23-2027-buy-tickets",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "Green Noida Half Marathon 2.0",
@@ -1082,7 +1888,158 @@
   "sources": [
    "district"
   ],
-  "id": "green-noida-half-marathon-2-0-2027"
+  "id": "green-noida-half-marathon-2-0-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "score": {
+   "v": 30,
+   "checked": "2026-12-14",
+   "groups": {
+    "record": {
+     "f": 0.3,
+     "items": [
+      {
+       "t": "2nd edition",
+       "u": "https://www.district.in/events/green-noida-half-marathon-20-oct9-2026-buy-tickets",
+       "d": "2026-12-14"
+      }
+     ]
+    },
+    "credentials": {
+     "f": 0.3,
+     "items": [
+      {
+       "t": "Medical cover stated: physiotherapy support",
+       "u": "https://www.district.in/events/green-noida-half-marathon-20-oct9-2026-buy-tickets",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Hindustan Marathon 12th Edition",
+  "start": "2027-01-31",
+  "source": "bookmyrace",
+  "url": "https://bookmyrace.in/events/hindustan-marathon-12th-edition-2027",
+  "organiser": "Hindustan Marathon",
+  "end": null,
+  "city": "New Delhi",
+  "state": "Delhi",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1
+  ],
+  "regClose": "2026-12-30",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "offer_availability_ends",
+  "regUrl": "https://registrations.indiarunning.com/hindustan_marathon_12th_edition_24063",
+  "priceFromInr": null,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "Hindustan Marathon 12th Edition 2027 registration",
+    "saleEnd": "2026-12-30",
+    "priceInr": null
+   }
+  ],
+  "sourceUrl": "https://bookmyrace.in/events/hindustan-marathon-12th-edition-2027",
+  "sources": [
+   "bookmyrace"
+  ],
+  "id": "hindustan-marathon-12th-edition-2027",
+  "thumb": "thumbs/hindustan-marathon-12th-edition-2027.webp",
+  "thumbCredit": "https://bookmyrace.in/events/hindustan-marathon-12th-edition-2027",
+  "score": {
+   "v": 84,
+   "checked": "2026-12-14",
+   "groups": {
+    "record": {
+     "f": 1.0,
+     "items": [
+      {
+       "t": "12th edition",
+       "u": "https://bookmyrace.in/events/hindustan-marathon-12th-edition-2027",
+       "d": "2026-12-14"
+      }
+     ]
+    },
+    "credentials": {
+     "f": 0.6,
+     "items": [
+      {
+       "t": "Chip timing",
+       "u": "https://bookmyrace.in/events/hindustan-marathon-12th-edition-2027",
+       "d": "2026-12-14"
+      },
+      {
+       "t": "Medical cover stated: medical support",
+       "u": "https://bookmyrace.in/events/hindustan-marathon-12th-edition-2027",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Jawai Trail Run",
+  "start": "2027-01-31",
+  "source": "organiser:jawaitrailrun.com",
+  "url": "https://jawaitrailrun.com/",
+  "organiser": null,
+  "end": null,
+  "city": "Ahmedabad",
+  "state": "Rajasthan",
+  "terrain": "trail",
+  "distancesKm": [
+   12,
+   20,
+   25,
+   35,
+   50,
+   110,
+   150,
+   165,
+   300,
+   400
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://jawaitrailrun.com/",
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://jawaitrailrun.com/",
+  "sources": [
+   "organiser:jawaitrailrun.com",
+   "capitaltrails"
+  ],
+  "id": "jawai-trail-run-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "elevationGainM": 260,
+  "cutoffs": [
+   {
+    "km": 12,
+    "hours": 2.0
+   },
+   {
+    "km": 25,
+    "hours": 5.0
+   }
+  ],
+  "detailsFrom": "https://jawaitrailrun.com/",
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "Run2Cure Marathon",
@@ -1118,7 +2075,37 @@
   "sources": [
    "district"
   ],
-  "id": "run2cure-marathon-2027"
+  "id": "run2cure-marathon-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "score": {
+   "v": 59,
+   "checked": "2026-12-14",
+   "groups": {
+    "record": {
+     "f": 0.78,
+     "items": [
+      {
+       "t": "6th edition",
+       "u": "https://www.district.in/events/run2cure-marathon-2027-jan31-2027-buy-tickets",
+       "d": "2026-12-14"
+      }
+     ]
+    },
+    "credentials": {
+     "f": 0.3,
+     "items": [
+      {
+       "t": "Medical cover stated: ambulance, medical support",
+       "u": "https://www.district.in/events/run2cure-marathon-2027-jan31-2027-buy-tickets",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "SBI Green Marathon S7 | Bengaluru",
@@ -1162,7 +2149,27 @@
   "sources": [
    "district"
   ],
-  "id": "sbi-green-marathon-s7-bengaluru-2027"
+  "id": "sbi-green-marathon-s7-bengaluru-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "record": {
+     "f": 0.85,
+     "items": [
+      {
+       "t": "7th edition",
+       "u": "https://www.district.in/events/sbi-green-marathon-s7--bengaluru-buy-tickets",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "SBI Green Marathon S7 | Pune",
@@ -1206,7 +2213,27 @@
   "sources": [
    "district"
   ],
-  "id": "sbi-green-marathon-s7-pune-2027"
+  "id": "sbi-green-marathon-s7-pune-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "record": {
+     "f": 0.85,
+     "items": [
+      {
+       "t": "7th edition",
+       "u": "https://www.district.in/events/sbi-green-marathon-s7--pune-buy-tickets",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "The Unity Ultra Run",
@@ -1260,7 +2287,55 @@
   "sources": [
    "district"
   ],
-  "id": "the-unity-ultra-run-2027"
+  "id": "the-unity-ultra-run-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "credentials": {
+     "f": 0.3,
+     "items": [
+      {
+       "t": "Medical cover stated: ambulance, medical team",
+       "u": "https://www.district.in/events/the-unity-ultra-run-jan31-2027-buy-tickets",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "The Fort Ultra",
+  "start": "2027-02-06",
+  "source": "organiser:konfhub.com",
+  "url": "https://konfhub.com/thefortultra",
+  "organiser": "The MaruStorm Squad",
+  "end": "2027-02-07",
+  "city": "Udaipur",
+  "state": "Rajasthan",
+  "terrain": "trail",
+  "distancesKm": [],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://konfhub.com/thefortultra",
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://konfhub.com/thefortultra",
+  "sources": [
+   "organiser:konfhub.com"
+  ],
+  "id": "the-fort-ultra-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "DentCare Muvattupuzha Marathon",
@@ -1292,7 +2367,102 @@
   "sources": [
    "district"
   ],
-  "id": "dentcare-muvattupuzha-marathon-2027"
+  "id": "dentcare-muvattupuzha-marathon-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "credentials": {
+     "f": 0.3,
+     "items": [
+      {
+       "t": "Medical cover stated: medical support",
+       "u": "https://www.district.in/events/dentcare-muvattupuzha-marathon-2027-feb6-2027-buy-tickets",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Dhanaulti Ultra – Dehradun",
+  "start": "2027-02-07",
+  "source": "bookmyrace",
+  "url": "https://bookmyrace.in/events/dhanaulti-ultra-dehradun-2027",
+  "organiser": "RUNGREEN",
+  "end": "2027-02-08",
+  "city": "Dehradun",
+  "state": "Uttarakhand",
+  "terrain": "trail",
+  "distancesKm": [
+   10,
+   25,
+   50,
+   76
+  ],
+  "regClose": "2027-01-15",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "offer_availability_ends",
+  "regUrl": "https://bookmyrace.in/events/dhanaulti-ultra-dehradun-2027/checkout?ticket_type_id=66",
+  "priceFromInr": 2500.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "76 KM - Dhanaulti Ultra RUN",
+    "saleEnd": "2027-01-15",
+    "priceInr": "5500.00"
+   },
+   {
+    "name": "50 KM - ULTRA",
+    "saleEnd": "2027-01-15",
+    "priceInr": "4500.00"
+   },
+   {
+    "name": "25 km Mountain Run",
+    "saleEnd": "2027-01-15",
+    "priceInr": "3300.00"
+   },
+   {
+    "name": "10 km - Fun Run",
+    "saleEnd": "2027-01-15",
+    "priceInr": "2500.00"
+   }
+  ],
+  "sourceUrl": "https://bookmyrace.in/events/dhanaulti-ultra-dehradun-2027",
+  "sources": [
+   "bookmyrace"
+  ],
+  "id": "dhanaulti-ultra-dehradun-2027",
+  "thumb": "thumbs/dhanaulti-ultra-dehradun-2027.webp",
+  "thumbCredit": "https://bookmyrace.in/events/dhanaulti-ultra-dehradun-2027",
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "credentials": {
+     "f": 0.6,
+     "items": [
+      {
+       "t": "Chip timing",
+       "u": "https://bookmyrace.in/events/dhanaulti-ultra-dehradun-2027",
+       "d": "2026-12-14"
+      },
+      {
+       "t": "Medical cover stated: medical support",
+       "u": "https://bookmyrace.in/events/dhanaulti-ultra-dehradun-2027",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "Hare Krishna Run 2027 - 2nd Edition",
@@ -1341,7 +2511,153 @@
   "sources": [
    "district"
   ],
-  "id": "hare-krishna-run-2027-2nd-edition-2027"
+  "id": "hare-krishna-run-2027-2nd-edition-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "record": {
+     "f": 0.3,
+     "items": [
+      {
+       "t": "2nd edition",
+       "u": "https://www.district.in/events/hare-krishna-run-2027-2nd-edition-feb6-2027-buy-tickets",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Indian Navy Half Marathon",
+  "start": "2027-02-07",
+  "source": "bookmyrace",
+  "url": "https://bookmyrace.in/events/indian-navy-half-marathon-2027",
+  "organiser": "Indian Navy",
+  "end": null,
+  "city": "New Delhi",
+  "state": "Delhi",
+  "terrain": "road",
+  "distancesKm": [
+   21.1
+  ],
+  "regClose": "2027-01-26",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "offer_availability_ends",
+  "regUrl": "https://registrations.indiarunning.com/indiannavyhalfmarathon2027-21281",
+  "priceFromInr": 675.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "Indian Navy Half Marathon 2027 registration",
+    "saleEnd": "2027-01-26",
+    "priceInr": "675.00"
+   }
+  ],
+  "sourceUrl": "https://bookmyrace.in/events/indian-navy-half-marathon-2027",
+  "sources": [
+   "bookmyrace"
+  ],
+  "id": "indian-navy-half-marathon-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "credentials": {
+     "f": 0.6,
+     "items": [
+      {
+       "t": "Chip timing",
+       "u": "https://bookmyrace.in/events/indian-navy-half-marathon-2027",
+       "d": "2026-12-14"
+      },
+      {
+       "t": "Medical cover stated: medical support",
+       "u": "https://bookmyrace.in/events/indian-navy-half-marathon-2027",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "RUN-E-AWADH",
+  "start": "2027-02-07",
+  "source": "bookmyrace",
+  "url": "https://bookmyrace.in/events/run-the-spirit-of-awadh",
+  "organiser": "VISHANI FINANCIAL ADVISORS PRIVATE LIMITED",
+  "end": null,
+  "city": "Lucknow",
+  "state": "Uttar Pradesh",
+  "terrain": "road",
+  "distancesKm": [
+   2,
+   5,
+   10
+  ],
+  "regClose": "2027-01-31",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "offer_availability_ends",
+  "regUrl": "https://bookmyrace.in/events/run-the-spirit-of-awadh/checkout?ticket_type_id=59",
+  "priceFromInr": 699.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "10 KM Timed Run – RUN-E-AWADH 2027",
+    "saleEnd": "2027-01-31",
+    "priceInr": "1399.00"
+   },
+   {
+    "name": "5KM RUN -  RUN - E - AWADH 2027",
+    "saleEnd": "2027-01-31",
+    "priceInr": "999.00"
+   },
+   {
+    "name": "2KM FUN RUN -  RUN - E - AWADH 2027",
+    "saleEnd": "2027-01-31",
+    "priceInr": "699.00"
+   }
+  ],
+  "sourceUrl": "https://bookmyrace.in/events/run-the-spirit-of-awadh",
+  "sources": [
+   "bookmyrace"
+  ],
+  "id": "run-e-awadh-2027",
+  "thumb": "thumbs/run-e-awadh-2027.webp",
+  "thumbCredit": "https://bookmyrace.in/events/run-the-spirit-of-awadh",
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "credentials": {
+     "f": 0.6,
+     "items": [
+      {
+       "t": "Chip timing",
+       "u": "https://bookmyrace.in/events/run-the-spirit-of-awadh",
+       "d": "2026-12-14"
+      },
+      {
+       "t": "Medical cover stated: ambulance, medical support",
+       "u": "https://bookmyrace.in/events/run-the-spirit-of-awadh",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "SBI Green Marathon S7 | Ahmedabad",
@@ -1385,7 +2701,27 @@
   "sources": [
    "district"
   ],
-  "id": "sbi-green-marathon-s7-ahmedabad-2027"
+  "id": "sbi-green-marathon-s7-ahmedabad-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "record": {
+     "f": 0.85,
+     "items": [
+      {
+       "t": "7th edition",
+       "u": "https://www.district.in/events/sbi-green-marathon-s7--ahmedabad-buy-tickets",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "Tata Electronics Guwahati International Marathon",
@@ -1402,6 +2738,7 @@
    5,
    10,
    21,
+   42,
    42.2
   ],
   "regClose": "2027-02-06",
@@ -1412,12 +2749,12 @@
   "regStatus": "open",
   "perDistanceClose": [
    {
-    "name": "Phase 4 | Full Marathon",
+    "name": "Phase 4 | Tata Electronics Silicon Run - 42km",
     "saleEnd": "2027-02-07",
     "priceInr": 2007
    },
    {
-    "name": "TOPCEM Mazboot Run - 21 Km",
+    "name": "Phase 4 | TOPCEM Mazboot Run - 21 Km",
     "saleEnd": "2027-02-07",
     "priceInr": 1510
    },
@@ -1427,7 +2764,7 @@
     "priceInr": 1298
    },
    {
-    "name": "Phase 4 | 5 KM Run",
+    "name": "Phase 4 |Tata Electronics Circuit Run - 5km",
     "saleEnd": "2027-02-07",
     "priceInr": 991
    },
@@ -1456,7 +2793,111 @@
   "sources": [
    "district"
   ],
-  "id": "tata-electronics-guwahati-international-marathon-2027"
+  "id": "tata-electronics-guwahati-international-marathon-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "credentials": {
+     "f": 0.3,
+     "items": [
+      {
+       "t": "Medical cover stated: medical support",
+       "u": "https://www.district.in/events/tata-electronics-guwahati-international-marathon-buy-tickets",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "ARAKU ULTRA",
+  "start": "2027-02-12",
+  "source": "organiser:kheldwar.com",
+  "url": "https://kheldwar.com/event/araku-ultra",
+  "organiser": "Sports Authority of Andhra Pradesh",
+  "end": "2027-02-14",
+  "city": "Alluri Sitharama Raju",
+  "state": "Andhra Pradesh",
+  "terrain": "trail",
+  "distancesKm": [],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://arakuultrarun.com/registration",
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [
+   {
+    "name": null,
+    "saleEnd": null,
+    "priceInr": null
+   }
+  ],
+  "sourceUrl": "https://kheldwar.com/event/araku-ultra",
+  "sources": [
+   "organiser:kheldwar.com",
+   "capitaltrails"
+  ],
+  "id": "araku-ultra-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "courseCert": "AIMS",
+  "detailsFrom": "https://kheldwar.com/event/araku-ultra",
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "credentials": {
+     "f": 0.4,
+     "items": [
+      {
+       "t": "AIMS-certified course",
+       "u": "https://kheldwar.com/event/araku-ultra"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Auroville Marathon",
+  "start": "2027-02-13",
+  "source": "organiser:www.aurovillemarathon.com",
+  "url": "https://www.aurovillemarathon.com/bibs-distribution/",
+  "organiser": null,
+  "end": null,
+  "city": null,
+  "state": null,
+  "terrain": "road",
+  "distancesKm": [
+   10,
+   21.1,
+   42.2
+  ],
+  "regClose": "2026-12-31",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "page_text",
+  "regUrl": "https://www.aurovillemarathon.com/bibs-distribution/",
+  "priceFromInr": null,
+  "regStatus": "open",
+  "perDistanceClose": [],
+  "sourceUrl": "https://www.aurovillemarathon.com/bibs-distribution/",
+  "sources": [
+   "organiser:www.aurovillemarathon.com"
+  ],
+  "id": "auroville-marathon-2027",
+  "thumb": "thumbs/auroville-marathon-2027.webp",
+  "thumbCredit": "https://www.aurovillemarathon.com/bibs-distribution/",
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "AU Jaipur Marathon",
@@ -1527,7 +2968,37 @@
   "sources": [
    "district"
   ],
-  "id": "au-jaipur-marathon-2027"
+  "id": "au-jaipur-marathon-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "score": {
+   "v": 72,
+   "checked": "2026-12-14",
+   "groups": {
+    "record": {
+     "f": 1.0,
+     "items": [
+      {
+       "t": "18th edition",
+       "u": "https://www.townscript.com/e/au-jaipur-marathon-2026-17th-edition-440010",
+       "d": "2026-02-01"
+      }
+     ]
+    },
+    "credentials": {
+     "f": 0.3,
+     "items": [
+      {
+       "t": "Medical cover stated: medical teams, ambulances",
+       "u": "https://www.au.bank.in/pdfs/press-release/2026/Press%20Release%20AU%20Jaipur%20Marathon%202026%20Over%201%20lakh%20runners%20take%20off%20with%20the%20flag-off%20by%20Chief%20Minister%20Bhajanlal%20Sharma.pdf",
+       "d": "2026-12-07"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "Federal Bank Kochi Marathon",
@@ -1577,7 +3048,27 @@
   "sources": [
    "district"
   ],
-  "id": "federal-bank-kochi-marathon-2027"
+  "id": "federal-bank-kochi-marathon-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "credentials": {
+     "f": 0.3,
+     "items": [
+      {
+       "t": "Medical cover stated: ambulance, medical support",
+       "u": "https://www.district.in/events/federal-bank-kochi-marathon-2027-buy-tickets",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "Healthon Half Marathon Meerut",
@@ -1627,7 +3118,96 @@
   "sources": [
    "district"
   ],
-  "id": "healthon-half-marathon-meerut-2027"
+  "id": "healthon-half-marathon-meerut-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "credentials": {
+     "f": 0.3,
+     "items": [
+      {
+       "t": "Medical cover stated: ambulance, medical support",
+       "u": "https://www.district.in/events/healthon-half-marathon-meerut-jan10-2027-buy-tickets",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Mumbai Green Marathon",
+  "start": "2027-02-14",
+  "source": "district",
+  "url": "https://www.district.in/events/mumbai-green-marathon-mar28-2026-buy-tickets",
+  "organiser": "Omega Events",
+  "end": null,
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21
+  ],
+  "regClose": "2027-02-13",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "offer_availability_ends",
+  "regUrl": "https://www.district.in/events/mumbai-green-marathon-mar28-2026-buy-tickets",
+  "priceFromInr": 950.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "5 KM Timed Run",
+    "saleEnd": "2027-02-13",
+    "priceInr": 950
+   },
+   {
+    "name": "10 KM Timed Run",
+    "saleEnd": "2027-02-13",
+    "priceInr": 950
+   },
+   {
+    "name": "21 KM Timed Run",
+    "saleEnd": "2027-02-13",
+    "priceInr": 950
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/mumbai-green-marathon-mar28-2026-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "mumbai-green-marathon-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "credentials": {
+     "f": 0.6,
+     "items": [
+      {
+       "t": "Chip timing",
+       "u": "https://www.district.in/events/mumbai-green-marathon-mar28-2026-buy-tickets",
+       "d": "2026-12-14"
+      },
+      {
+       "t": "Medical cover stated: medical support",
+       "u": "https://www.district.in/events/mumbai-green-marathon-mar28-2026-buy-tickets",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "SBI Green Marathon S7 | Delhi",
@@ -1671,7 +3251,27 @@
   "sources": [
    "district"
   ],
-  "id": "sbi-green-marathon-s7-delhi-2027"
+  "id": "sbi-green-marathon-s7-delhi-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "record": {
+     "f": 0.85,
+     "items": [
+      {
+       "t": "7th edition",
+       "u": "https://www.district.in/events/sbi-green-marathon-s7--delhi-buy-tickets",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "Times Internet Half Marathon | Mumbai",
@@ -1690,33 +3290,62 @@
    21
   ],
   "regClose": "2027-02-13",
-  "regCloseConfirmed": true,
-  "regCloseBasis": "offer_availability_ends",
+  "regCloseConfirmed": false,
+  "regCloseBasis": "sale_end_after_race_day_capped",
   "regUrl": "https://www.district.in/events/times-internet-half-marathon--mumbai-buy-tickets",
   "priceFromInr": 1799.0,
   "regStatus": "open",
   "perDistanceClose": [
    {
-    "name": "5 KM Timed Run",
-    "saleEnd": "2027-02-13",
-    "priceInr": 950
+    "name": "General 3K",
+    "saleEnd": "2027-02-14",
+    "priceInr": 1799
    },
    {
-    "name": "10 KM Timed Run",
-    "saleEnd": "2027-02-13",
-    "priceInr": 950
+    "name": "Premium Pass 3K",
+    "saleEnd": "2027-02-14",
+    "priceInr": 5500
    },
    {
-    "name": "21 KM Timed Run",
-    "saleEnd": "2027-02-13",
-    "priceInr": 950
+    "name": "General 5K",
+    "saleEnd": "2027-02-14",
+    "priceInr": 2199
+   },
+   {
+    "name": "Premium Pass 5K",
+    "saleEnd": "2027-02-14",
+    "priceInr": 6999
+   },
+   {
+    "name": "General 10K",
+    "saleEnd": "2027-02-14",
+    "priceInr": 2499
+   },
+   {
+    "name": "Premium Pass 10K",
+    "saleEnd": "2027-02-14",
+    "priceInr": 8499
+   },
+   {
+    "name": "General 21K",
+    "saleEnd": "2027-02-14",
+    "priceInr": 2999
+   },
+   {
+    "name": "Premium Pass 21K",
+    "saleEnd": "2027-02-14",
+    "priceInr": 9999
    }
   ],
   "sourceUrl": "https://www.district.in/events/times-internet-half-marathon--mumbai-buy-tickets",
   "sources": [
    "district"
   ],
-  "id": "times-internet-half-marathon-mumbai-2027"
+  "id": "times-internet-half-marathon-mumbai-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "Accord Faridabad Half Marathon 5.O",
@@ -1766,7 +3395,11 @@
   "sources": [
    "district"
   ],
-  "id": "accord-faridabad-half-marathon-5-o-2027"
+  "id": "accord-faridabad-half-marathon-5-o-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "IEM - UEM Kolkata Marathon",
@@ -1780,7 +3413,6 @@
   "terrain": "road",
   "distancesKm": [
    5,
-   10,
    21.0975,
    42.195
   ],
@@ -1788,35 +3420,61 @@
   "regCloseConfirmed": false,
   "regCloseBasis": "sale_end_after_race_day_capped",
   "regUrl": "https://www.district.in/events/iem---uem-kolkata-marathon-2027-buy-tickets",
-  "priceFromInr": 600.0,
+  "priceFromInr": 700.0,
   "regStatus": "open",
   "perDistanceClose": [
    {
-    "name": "Early Bird | Full Marathon (42.195 KM)",
+    "name": "Full Marathon (42.195 KM)",
+    "saleEnd": "2027-02-21",
+    "priceInr": 1500
+   },
+   {
+    "name": "Half Marathon (21.0975 KM)",
     "saleEnd": "2027-02-21",
     "priceInr": 1300
    },
    {
-    "name": "Early Bird | Half Marathon (21.0975 KM)",
+    "name": "5 KM Run",
     "saleEnd": "2027-02-21",
-    "priceInr": 1100
-   },
-   {
-    "name": "Early Bird | 10 KM Run",
-    "saleEnd": "2027-02-21",
-    "priceInr": 800
-   },
-   {
-    "name": "Early Bird | 5 KM Run",
-    "saleEnd": "2027-02-21",
-    "priceInr": 600
+    "priceInr": 700
    }
   ],
   "sourceUrl": "https://www.district.in/events/iem---uem-kolkata-marathon-2027-buy-tickets",
   "sources": [
    "district"
   ],
-  "id": "iem-uem-kolkata-marathon-2027"
+  "id": "iem-uem-kolkata-marathon-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "courseCert": "AIMS",
+  "detailsFrom": "https://www.district.in/events/iem---uem-kolkata-marathon-2027-buy-tickets",
+  "score": {
+   "v": 76,
+   "checked": "2026-12-14",
+   "groups": {
+    "record": {
+     "f": 1.0,
+     "items": [
+      {
+       "t": "10th edition",
+       "u": "https://www.district.in/events/iem---uem-kolkata-marathon-2027-buy-tickets",
+       "d": "2026-12-14"
+      }
+     ]
+    },
+    "credentials": {
+     "f": 0.4,
+     "items": [
+      {
+       "t": "AIMS-certified course",
+       "u": "https://www.district.in/events/iem---uem-kolkata-marathon-2027-buy-tickets"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "SBI Green Marathon S7 | Mumbai",
@@ -1860,7 +3518,393 @@
   "sources": [
    "district"
   ],
-  "id": "sbi-green-marathon-s7-mumbai-2027"
+  "id": "sbi-green-marathon-s7-mumbai-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "record": {
+     "f": 0.85,
+     "items": [
+      {
+       "t": "7th edition",
+       "u": "https://www.district.in/events/sbi-green-marathon-s7--mumbai-buy-tickets",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Pangong Frozen Lake Marathon",
+  "start": "2027-02-22",
+  "source": "organiser:pangongfrozenlakemarathon.com",
+  "url": "https://pangongfrozenlakemarathon.com/",
+  "organiser": null,
+  "end": null,
+  "city": null,
+  "state": "Ladakh",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1,
+   42.2,
+   55
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://pangongfrozenlakemarathon.com/",
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://pangongfrozenlakemarathon.com/",
+  "sources": [
+   "organiser:pangongfrozenlakemarathon.com"
+  ],
+  "id": "pangong-frozen-lake-marathon-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "qualifiers": [
+   "boston"
+  ],
+  "detailsFrom": "https://www.pangongfrozenlakemarathon.com/wp-content/uploads/2024/09/Pangongfrozenlake_SafetyGuidelines-.pdf",
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Full Marathon",
+  "start": "2027-02-24",
+  "source": "organiser:pangongfrozenlakemarathon.com",
+  "url": "https://pangongfrozenlakemarathon.com/full-marathon/",
+  "organiser": null,
+  "end": null,
+  "city": null,
+  "state": "Ladakh",
+  "terrain": "trail",
+  "distancesKm": [
+   5,
+   21.1,
+   42.195
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://pangongfrozenlakemarathon.com/full-marathon/",
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://pangongfrozenlakemarathon.com/full-marathon/",
+  "sources": [
+   "organiser:pangongfrozenlakemarathon.com"
+  ],
+  "id": "full-marathon-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "qualifiers": [
+   "boston"
+  ],
+  "detailsFrom": "https://www.pangongfrozenlakemarathon.com/wp-content/uploads/2024/09/Pangongfrozenlake_SafetyGuidelines-.pdf",
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "credentials": {
+     "f": 0.3,
+     "items": [
+      {
+       "t": "Medical cover stated: ambulance, medical support, medical team",
+       "u": "https://pangongfrozenlakemarathon.com/full-marathon/",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Pangong Ice Ultra",
+  "start": "2027-02-24",
+  "source": "organiser:pangongfrozenlakemarathon.com",
+  "url": "https://pangongfrozenlakemarathon.com/pangong-ice-ultra/",
+  "organiser": null,
+  "end": null,
+  "city": null,
+  "state": "Ladakh",
+  "terrain": "trail",
+  "distancesKm": [
+   5,
+   21.1,
+   42.2,
+   55
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://pangongfrozenlakemarathon.com/pangong-ice-ultra/",
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://pangongfrozenlakemarathon.com/pangong-ice-ultra/",
+  "sources": [
+   "organiser:pangongfrozenlakemarathon.com"
+  ],
+  "id": "pangong-ice-ultra-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "qualifiers": [
+   "boston"
+  ],
+  "detailsFrom": "https://www.pangongfrozenlakemarathon.com/wp-content/uploads/2024/09/Pangongfrozenlake_SafetyGuidelines-.pdf",
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "credentials": {
+     "f": 0.3,
+     "items": [
+      {
+       "t": "Medical cover stated: ambulance, medical support, medical team",
+       "u": "https://pangongfrozenlakemarathon.com/pangong-ice-ultra/",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Amateaur Run",
+  "start": "2027-02-25",
+  "source": "organiser:pangongfrozenlakemarathon.com",
+  "url": "https://pangongfrozenlakemarathon.com/amateaur-run/",
+  "organiser": null,
+  "end": null,
+  "city": null,
+  "state": "Ladakh",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1,
+   42.2
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://pangongfrozenlakemarathon.com/amateaur-run/",
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://pangongfrozenlakemarathon.com/amateaur-run/",
+  "sources": [
+   "organiser:pangongfrozenlakemarathon.com"
+  ],
+  "id": "amateaur-run-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "qualifiers": [
+   "boston"
+  ],
+  "detailsFrom": "https://www.pangongfrozenlakemarathon.com/wp-content/uploads/2024/09/Pangongfrozenlake_SafetyGuidelines-.pdf",
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "credentials": {
+     "f": 0.3,
+     "items": [
+      {
+       "t": "Medical cover stated: ambulance, medical support, medical team",
+       "u": "https://pangongfrozenlakemarathon.com/amateaur-run/",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Half Marathon",
+  "start": "2027-02-25",
+  "source": "organiser:pangongfrozenlakemarathon.com",
+  "url": "https://pangongfrozenlakemarathon.com/half-marathon/",
+  "organiser": null,
+  "end": null,
+  "city": null,
+  "state": "Ladakh",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   21.1,
+   21.9,
+   42.2
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://pangongfrozenlakemarathon.com/half-marathon/",
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://pangongfrozenlakemarathon.com/half-marathon/",
+  "sources": [
+   "organiser:pangongfrozenlakemarathon.com"
+  ],
+  "id": "half-marathon-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "qualifiers": [
+   "boston"
+  ],
+  "detailsFrom": "https://www.pangongfrozenlakemarathon.com/wp-content/uploads/2024/09/Pangongfrozenlake_SafetyGuidelines-.pdf",
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "credentials": {
+     "f": 0.3,
+     "items": [
+      {
+       "t": "Medical cover stated: ambulance, medical support, medical team",
+       "u": "https://pangongfrozenlakemarathon.com/half-marathon/",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Run for Fun",
+  "start": "2027-02-25",
+  "source": "organiser:pangongfrozenlakemarathon.com",
+  "url": "https://pangongfrozenlakemarathon.com/run-for-fun/",
+  "organiser": null,
+  "end": null,
+  "city": null,
+  "state": "Ladakh",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   21.1,
+   42.2
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://pangongfrozenlakemarathon.com/run-for-fun/",
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://pangongfrozenlakemarathon.com/run-for-fun/",
+  "sources": [
+   "organiser:pangongfrozenlakemarathon.com"
+  ],
+  "id": "run-for-fun-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "qualifiers": [
+   "boston"
+  ],
+  "detailsFrom": "https://www.pangongfrozenlakemarathon.com/wp-content/uploads/2024/09/Pangongfrozenlake_SafetyGuidelines-.pdf",
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "credentials": {
+     "f": 0.3,
+     "items": [
+      {
+       "t": "Medical cover stated: ambulance, medical support, medical team",
+       "u": "https://pangongfrozenlakemarathon.com/run-for-fun/",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Dharak",
+  "start": "2027-02-28",
+  "source": "organiser:dharak.sarmang.com",
+  "url": "https://dharak.sarmang.com/chapters/dehradun-trails.php",
+  "organiser": null,
+  "end": null,
+  "city": "Dehradun",
+  "state": "Uttarakhand",
+  "terrain": "trail",
+  "distancesKm": [
+   5,
+   12,
+   33
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://dharak.sarmang.com/chapters/dehradun-trails.php",
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://dharak.sarmang.com/chapters/dehradun-trails.php",
+  "sources": [
+   "organiser:dharak.sarmang.com",
+   "capitaltrails"
+  ],
+  "id": "dharak-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "elevationGainM": 3000,
+  "cutoffs": [
+   {
+    "km": 5,
+    "hours": 1.5
+   },
+   {
+    "km": 12,
+    "hours": 3.0
+   },
+   {
+    "km": 33,
+    "hours": 8.0
+   }
+  ],
+  "detailsFrom": "https://dharak.sarmang.com/chapters/dehradun-trails.php",
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "credentials": {
+     "f": 0.3,
+     "items": [
+      {
+       "t": "Medical cover stated: medical support",
+       "u": "https://dharak.sarmang.com/chapters/dehradun-trails.php",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "JBG Aravalli Ultra",
@@ -1884,7 +3928,28 @@
   "sources": [
    "ultraracecalendar"
   ],
-  "id": "jbg-aravalli-ultra-2027"
+  "id": "jbg-aravalli-ultra-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "utmbIndex": "yes",
+  "detailsFrom": "https://ultraracecalendar.com/calendar/all/ultras/india/",
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "credentials": {
+     "f": 0.4,
+     "items": [
+      {
+       "t": "UTMB Index race",
+       "u": "https://ultraracecalendar.com/calendar/all/ultras/india/"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "SBI Green Marathon S7 | Chennai",
@@ -1928,31 +3993,100 @@
   "sources": [
    "district"
   ],
-  "id": "sbi-green-marathon-s7-chennai-2027"
+  "id": "sbi-green-marathon-s7-chennai-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "record": {
+     "f": 0.85,
+     "items": [
+      {
+       "t": "7th edition",
+       "u": "https://www.district.in/events/sbi-green-marathon-s7--chennai-buy-tickets",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "Bhatti Mines Ultra",
   "start": "2027-03-07",
-  "source": "ultraracecalendar",
-  "url": "https://ultraracecalendar.com/events/11305/bhatti-mines-ultra/",
+  "source": "organiser:www.trailfemmes.com",
+  "url": "https://www.trailfemmes.com/bhatti-mines-ultra-2027",
   "organiser": null,
   "end": null,
   "city": "Faridabad",
-  "state": "Haryana",
+  "state": "Delhi",
   "terrain": "trail",
-  "distancesKm": [],
+  "distancesKm": [
+   5,
+   10,
+   21.1,
+   25,
+   50
+  ],
   "regClose": null,
   "regCloseConfirmed": false,
   "regCloseBasis": "none",
-  "regUrl": null,
+  "regUrl": "https://www.trailfemmes.com/bhatti-mines-ultra-2027",
   "priceFromInr": null,
   "regStatus": "unknown",
   "perDistanceClose": [],
-  "sourceUrl": "https://ultraracecalendar.com/calendar/all/ultras/india/",
+  "sourceUrl": "https://www.trailfemmes.com/bhatti-mines-ultra-2027",
   "sources": [
-   "ultraracecalendar"
+   "organiser:www.trailfemmes.com",
+   "ultraracecalendar",
+   "capitaltrails"
   ],
-  "id": "bhatti-mines-ultra-2027"
+  "id": "bhatti-mines-ultra-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "elevationGainM": 453,
+  "cutoffs": [
+   {
+    "km": null,
+    "hours": 2.5
+   },
+   {
+    "km": null,
+    "hours": 4.5
+   },
+   {
+    "km": null,
+    "hours": 10.0
+   }
+  ],
+  "detailsFrom": "https://www.trailfemmes.com/bhatti-mines-ultra-2027",
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "credentials": {
+     "f": 0.6,
+     "items": [
+      {
+       "t": "Chip timing",
+       "u": "https://www.trailfemmes.com/bhatti-mines-ultra-2027",
+       "d": "2026-12-14"
+      },
+      {
+       "t": "Medical cover stated: medical support",
+       "u": "https://www.trailfemmes.com/bhatti-mines-ultra-2027",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "International Women's Day Run - Mana Hyderabad Half Marathon",
@@ -2002,7 +4136,32 @@
   "sources": [
    "district"
   ],
-  "id": "international-women-s-day-run-mana-hyderabad-half-marathon-2027"
+  "id": "international-women-s-day-run-mana-hyderabad-half-marathon-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "credentials": {
+     "f": 0.6,
+     "items": [
+      {
+       "t": "Chip timing",
+       "u": "https://www.district.in/events/international-womens-day-run-mana-hyderabad-half-marathon-2027-mar6-2027-buy-tickets",
+       "d": "2026-12-14"
+      },
+      {
+       "t": "Medical cover stated: medical support",
+       "u": "https://www.district.in/events/international-womens-day-run-mana-hyderabad-half-marathon-2027-mar6-2027-buy-tickets",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "Chase Delhi Half marathon",
@@ -2052,7 +4211,92 @@
   "sources": [
    "district"
   ],
-  "id": "chase-delhi-half-marathon-2027"
+  "id": "chase-delhi-half-marathon-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "cutoffs": [
+   {
+    "km": null,
+    "hours": 1.0
+   },
+   {
+    "km": null,
+    "hours": 3.0
+   }
+  ],
+  "detailsFrom": "https://www.district.in/events/chase-delhi-half-marathon-2027-mar14-2027-buy-tickets",
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "credentials": {
+     "f": 0.3,
+     "items": [
+      {
+       "t": "Medical cover stated: medical assistance, physiotherapy support",
+       "u": "https://www.district.in/events/chase-delhi-half-marathon-2027-mar14-2027-buy-tickets",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Trail Races of India",
+  "start": "2027-03-14",
+  "source": "capitaltrails",
+  "url": "https://www.capitaltrails.in/trail-races-in-india/panikot",
+  "organiser": null,
+  "end": null,
+  "city": null,
+  "state": "Delhi",
+  "terrain": "trail",
+  "distancesKm": [
+   11,
+   22
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://www.capitaltrails.in/trail-races-in-india/panikot",
+  "sources": [
+   "capitaltrails"
+  ],
+  "id": "trail-races-of-india-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "elevationGainM": 450,
+  "detailsFrom": "https://www.capitaltrails.in/trail-races-in-india/panikot",
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "record": {
+     "f": 1.0,
+     "items": [
+      {
+       "t": "11th edition",
+       "u": "https://www.capitaltrails.in/trail-races-in-india/himalayan-adventure-challenge",
+       "d": "2026-12-14"
+      },
+      {
+       "t": "2026 edition ran on its announced date, 25 Dec 2026",
+       "u": "https://www.capitaltrails.in/trail-races-in-india/panikot",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "Velachery Women's Day Run",
@@ -2121,31 +4365,279 @@
   "sources": [
    "district"
   ],
-  "id": "velachery-women-s-day-run-2027"
+  "id": "velachery-women-s-day-run-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "credentials": {
+     "f": 0.3,
+     "items": [
+      {
+       "t": "Medical cover stated: ambulance",
+       "u": "https://www.district.in/events/velachery-womens-day-run-mar13-2027-buy-tickets",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
  },
  {
-  "name": "Ootyultra",
+  "name": "Western Ghats Running Foundation",
+  "start": "2027-03-20",
+  "source": "organiser:www.wgrf.in",
+  "url": "https://www.wgrf.in/westernghtasultramarathon",
+  "organiser": null,
+  "end": null,
+  "city": "Pune",
+  "state": "Maharashtra",
+  "terrain": "trail",
+  "distancesKm": [
+   10,
+   25,
+   50,
+   56
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://www.wgrf.in/westernghtasultramarathon",
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://www.wgrf.in/westernghtasultramarathon",
+  "sources": [
+   "organiser:www.wgrf.in"
+  ],
+  "id": "western-ghats-running-foundation-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "elevationGainM": 850,
+  "detailsFrom": "https://www.wgrf.in/westernghtasultramarathon",
+  "score": {
+   "v": 42,
+   "checked": "2026-12-14",
+   "groups": {
+    "record": {
+     "f": 0.3,
+     "items": [
+      {
+       "t": "2nd edition",
+       "u": "https://www.wgrf.in/westernghtasultramarathon",
+       "d": "2026-12-14"
+      }
+     ]
+    },
+    "credentials": {
+     "f": 0.6,
+     "items": [
+      {
+       "t": "Chip timing",
+       "u": "https://www.wgrf.in/westernghtasultramarathon",
+       "d": "2026-12-14"
+      },
+      {
+       "t": "Medical cover stated: physiotherapy support",
+       "u": "https://www.wgrf.in/westernghtasultramarathon",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Bison Ultra",
   "start": "2027-03-21",
-  "source": "ultraracecalendar",
-  "url": "https://ultraracecalendar.com/events/2458/ootyultra/",
+  "source": "organiser:bisonultra.com",
+  "url": "https://bisonultra.com/register.html",
+  "organiser": null,
+  "end": null,
+  "city": null,
+  "state": null,
+  "terrain": "trail",
+  "distancesKm": [
+   18,
+   36,
+   45,
+   60
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://bisonultra.com/register.html",
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://bisonultra.com/register.html",
+  "sources": [
+   "organiser:bisonultra.com"
+  ],
+  "id": "bison-ultra-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "elevationGainM": 2100,
+  "detailsFrom": "https://bisonultra.com",
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "record": {
+     "f": 0.95,
+     "items": [
+      {
+       "t": "9th edition",
+       "u": "https://bisonultra.com/register.html",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "OOTYULTRA Powered by Tea Board India",
+  "start": "2027-03-21",
+  "source": "organiser:ootyultra.com",
+  "url": "https://ootyultra.com/",
   "organiser": null,
   "end": null,
   "city": "Ooty",
   "state": "Tamil Nadu",
   "terrain": "trail",
-  "distancesKm": [],
+  "distancesKm": [
+   15,
+   30,
+   50,
+   60,
+   75,
+   90
+  ],
   "regClose": null,
   "regCloseConfirmed": false,
   "regCloseBasis": "none",
-  "regUrl": null,
+  "regUrl": "https://ootyultra.com/",
   "priceFromInr": null,
   "regStatus": "unknown",
   "perDistanceClose": [],
-  "sourceUrl": "https://ultraracecalendar.com/calendar/all/ultras/india/",
+  "sourceUrl": "https://ootyultra.com/",
   "sources": [
+   "organiser:ootyultra.com",
    "ultraracecalendar"
   ],
-  "id": "ootyultra-2027"
+  "id": "ootyultra-powered-by-tea-board-india-2027",
+  "thumb": "thumbs/ootyultra-powered-by-tea-board-india-2027.webp",
+  "thumbCredit": "https://ootyultra.com/",
+  "elevationGainM": 2853,
+  "cutoffs": [
+   {
+    "km": null,
+    "hours": 5.5
+   },
+   {
+    "km": null,
+    "hours": 9.5
+   },
+   {
+    "km": null,
+    "hours": 10.5
+   },
+   {
+    "km": null,
+    "hours": 12.0
+   }
+  ],
+  "detailsFrom": "https://ootyultra.com/",
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "record": {
+     "f": 1.0,
+     "items": [
+      {
+       "t": "10th edition",
+       "u": "https://ootyultra.com/",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Race Day Info Box 5km Run: Reporting Time: 6:00 AM Flag Off…",
+  "start": "2027-03-21",
+  "source": "bookmyrace",
+  "url": "https://bookmyrace.in/events/lakshya-run-for-a-circular-1st-edition",
+  "organiser": null,
+  "end": null,
+  "city": null,
+  "state": "Delhi",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   50
+  ],
+  "regClose": "2027-03-20",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "platform_deadline",
+  "regUrl": "https://bookmyrace.in/events/lakshya-run-for-a-circular-1st-edition",
+  "priceFromInr": null,
+  "regStatus": "open",
+  "perDistanceClose": [],
+  "sourceUrl": "https://bookmyrace.in/events/lakshya-run-for-a-circular-1st-edition",
+  "sources": [
+   "bookmyrace"
+  ],
+  "id": "race-day-info-box-5km-run-reporting-time-6-00-am-flag-off-2027",
+  "thumb": "thumbs/race-day-info-box-5km-run-reporting-time-6-00-am-flag-off-2027.webp",
+  "thumbCredit": "https://bookmyrace.in/events/lakshya-run-for-a-circular-1st-edition",
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "record": {
+     "f": null,
+     "items": [
+      {
+       "t": "First edition",
+       "u": "https://bookmyrace.in/events/lakshya-run-for-a-circular-1st-edition",
+       "d": "2026-12-14",
+       "no": true
+      }
+     ]
+    },
+    "credentials": {
+     "f": 0.6,
+     "items": [
+      {
+       "t": "Chip timing",
+       "u": "https://bookmyrace.in/events/lakshya-run-for-a-circular-1st-edition",
+       "d": "2026-12-14"
+      },
+      {
+       "t": "Medical cover stated: medical support",
+       "u": "https://bookmyrace.in/events/lakshya-run-for-a-circular-1st-edition",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "World Women’s Day Run – Namma Chennai",
@@ -2199,7 +4691,11 @@
   "sources": [
    "district"
   ],
-  "id": "world-women-s-day-run-namma-chennai-2027"
+  "id": "world-women-s-day-run-namma-chennai-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "WHITE SAND ULTRA 2027 | KUTCH, BHUJ",
@@ -2223,7 +4719,11 @@
   "sources": [
    "konfhub"
   ],
-  "id": "white-sand-ultra-2027-kutch-bhuj-2027"
+  "id": "white-sand-ultra-2027-kutch-bhuj-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "Times Internet Half Marathon | Delhi",
@@ -2293,7 +4793,46 @@
   "sources": [
    "district"
   ],
-  "id": "times-internet-half-marathon-delhi-2027"
+  "id": "times-internet-half-marathon-delhi-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Silk Route Ultra Trail",
+  "start": "2027-04-10",
+  "source": "capitaltrails",
+  "url": "https://www.capitaltrails.in/trail-races-in-india/silk-route-ultra-trail",
+  "organiser": null,
+  "end": null,
+  "city": null,
+  "state": "Delhi",
+  "terrain": "trail",
+  "distancesKm": [
+   13,
+   30,
+   55,
+   102
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://www.capitaltrails.in/trail-races-in-india/silk-route-ultra-trail",
+  "sources": [
+   "capitaltrails"
+  ],
+  "id": "silk-route-ultra-trail-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "elevationGainM": 11240,
+  "detailsFrom": "https://www.capitaltrails.in/trail-races-in-india/silk-route-ultra-trail",
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "The - Silk Route Ultra Trail",
@@ -2317,7 +4856,65 @@
   "sources": [
    "ultraracecalendar"
   ],
-  "id": "the-silk-route-ultra-trail-2027"
+  "id": "the-silk-route-ultra-trail-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "elevationGainM": 6691,
+  "utmbIndex": "yes",
+  "detailsFrom": "https://ultraracecalendar.com/events/3628/the-silk-route-ultra-trail/",
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "credentials": {
+     "f": 0.4,
+     "items": [
+      {
+       "t": "UTMB Index race",
+       "u": "https://ultraracecalendar.com/events/3628/the-silk-route-ultra-trail/"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "DHARAK: Nanda Sacred Trails",
+  "start": "2027-04-11",
+  "source": "capitaltrails",
+  "url": "https://www.capitaltrails.in/trail-races-in-india/dharak%3A-nanda-sacred-trails",
+  "organiser": null,
+  "end": null,
+  "city": "Kuling",
+  "state": "Uttarakhand",
+  "terrain": "trail",
+  "distancesKm": [
+   20,
+   31,
+   41,
+   51
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://www.capitaltrails.in/trail-races-in-india/dharak%3A-nanda-sacred-trails",
+  "sources": [
+   "ultraracecalendar",
+   "capitaltrails"
+  ],
+  "id": "dharak-nanda-sacred-trails-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "elevationGainM": 2670,
+  "detailsFrom": "https://www.capitaltrails.in/trail-races-in-india/dharak%3A-nanda-sacred-trails",
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "Mukteshwar Ultra by Ultrawarrior",
@@ -2341,31 +4938,55 @@
   "sources": [
    "ultraracecalendar"
   ],
-  "id": "mukteshwar-ultra-by-ultrawarrior-2027"
+  "id": "mukteshwar-ultra-by-ultrawarrior-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "elevationGainM": 1200,
+  "detailsFrom": "https://ultraracecalendar.com/events/5873/mukteshwar-ultra-by-ultrawarrior/",
+  "expected": false,
+  "dateNote": null
  },
  {
-  "name": "Nanda Sacred Trails",
-  "start": "2027-04-11",
-  "source": "ultraracecalendar",
-  "url": "https://ultraracecalendar.com/events/7528/nanda-sacred-trails/",
-  "organiser": null,
+  "name": "The Buddha Trails",
+  "start": "2027-04-25",
+  "source": "konfhub",
+  "url": "https://konfhub.com/the-buddha-trails-2027",
+  "organiser": "The Hell Race",
   "end": null,
-  "city": "Kuling",
-  "state": "Uttarakhand",
+  "city": "Rimbick",
+  "state": "West Bengal",
   "terrain": "trail",
-  "distancesKm": [],
+  "distancesKm": [
+   12,
+   30,
+   65
+  ],
   "regClose": null,
   "regCloseConfirmed": false,
   "regCloseBasis": "none",
-  "regUrl": null,
+  "regUrl": "https://konfhub.com/the-buddha-trails-2027",
   "priceFromInr": null,
   "regStatus": "unknown",
   "perDistanceClose": [],
-  "sourceUrl": "https://ultraracecalendar.com/calendar/all/ultras/india/",
+  "sourceUrl": "https://konfhub.com/the-buddha-trails-2027",
   "sources": [
-   "ultraracecalendar"
+   "konfhub",
+   "organiser:thehellrace.com",
+   "capitaltrails"
   ],
-  "id": "nanda-sacred-trails-2027"
+  "id": "the-buddha-trails-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "elevationGainM": 3310,
+  "cutoffs": [
+   {
+    "km": 12,
+    "hours": 15.0
+   }
+  ],
+  "detailsFrom": "https://thehellrace.com/the-hell-race/the-buddha-trails/",
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "JBG Goechala Trail Ultra",
@@ -2389,7 +5010,231 @@
   "sources": [
    "ultraracecalendar"
   ],
-  "id": "jbg-goechala-trail-ultra-2027"
+  "id": "jbg-goechala-trail-ultra-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "utmbIndex": "yes",
+  "detailsFrom": "https://ultraracecalendar.com/calendar/all/ultras/india/",
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "credentials": {
+     "f": 0.4,
+     "items": [
+      {
+       "t": "UTMB Index race",
+       "u": "https://ultraracecalendar.com/calendar/all/ultras/india/"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "DEATHMAN - THE MOUNTAIN TRAIL 2027 ( 2ND EDITION )",
+  "start": "2027-05-02",
+  "source": "bookmyrace",
+  "url": "https://bookmyrace.in/events/deathman-the-mountain-trail-2027-2nd-edition",
+  "organiser": "Ambhos",
+  "end": "2027-05-03",
+  "city": "Dehradun",
+  "state": "Uttarakhand",
+  "terrain": "trail",
+  "distancesKm": [],
+  "regClose": "2026-12-14",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "offer_availability_ends",
+  "regUrl": "https://bookmyrace.in/events/deathman-the-mountain-trail-2027-2nd-edition/checkout?ticket_type_id=46",
+  "priceFromInr": 98.99,
+  "regStatus": "sold_out",
+  "perDistanceClose": [
+   {
+    "name": "Deathman - The Mountain Trail. ( Indian)",
+    "saleEnd": "2026-12-06",
+    "priceInr": "99.00"
+   },
+   {
+    "name": "Deathman - The Mountain Trail. ( Foreigner)",
+    "saleEnd": "2026-12-07",
+    "priceInr": "999.00"
+   },
+   {
+    "name": "Brand Representation",
+    "saleEnd": "2026-12-14",
+    "priceInr": "99.00"
+   },
+   {
+    "name": "Influencer Representation",
+    "saleEnd": "2026-12-14",
+    "priceInr": "98.99"
+   }
+  ],
+  "sourceUrl": "https://bookmyrace.in/events/deathman-the-mountain-trail-2027-2nd-edition",
+  "sources": [
+   "bookmyrace"
+  ],
+  "id": "deathman-the-mountain-trail-2027-2nd-edition-2027",
+  "thumb": "thumbs/deathman-the-mountain-trail-2027-2nd-edition-2027.webp",
+  "thumbCredit": "https://bookmyrace.in/events/deathman-the-mountain-trail-2027-2nd-edition",
+  "elevationGainM": 3048,
+  "detailsFrom": "https://bookmyrace.in/events/deathman-the-mountain-trail-2027-2nd-edition",
+  "score": {
+   "v": 42,
+   "checked": "2026-12-14",
+   "groups": {
+    "record": {
+     "f": 0.3,
+     "items": [
+      {
+       "t": "2nd edition",
+       "u": "https://bookmyrace.in/events/deathman-the-mountain-trail-2027-2nd-edition",
+       "d": "2026-12-14"
+      }
+     ]
+    },
+    "credentials": {
+     "f": 0.6,
+     "items": [
+      {
+       "t": "Chip timing",
+       "u": "https://bookmyrace.in/events/deathman-the-mountain-trail-2027-2nd-edition",
+       "d": "2026-12-14"
+      },
+      {
+       "t": "Medical cover stated: medical support",
+       "u": "https://bookmyrace.in/events/deathman-the-mountain-trail-2027-2nd-edition",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Goechala Trail Ultra",
+  "start": "2027-05-08",
+  "source": "capitaltrails",
+  "url": "https://www.capitaltrails.in/trail-races-in-india/goechala-trail-ultra",
+  "organiser": null,
+  "end": null,
+  "city": null,
+  "state": "Sikkim",
+  "terrain": "trail",
+  "distancesKm": [
+   12,
+   30,
+   50
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://www.capitaltrails.in/trail-races-in-india/goechala-trail-ultra",
+  "sources": [
+   "capitaltrails"
+  ],
+  "id": "goechala-trail-ultra-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "elevationGainM": 3700,
+  "detailsFrom": "https://www.capitaltrails.in/trail-races-in-india/goechala-trail-ultra",
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Summit Run Sethan Dome",
+  "start": "2027-05-29",
+  "source": "capitaltrails",
+  "url": "https://www.capitaltrails.in/trail-races-in-india/summit-run-sethan-dome---hamta",
+  "organiser": null,
+  "end": null,
+  "city": null,
+  "state": "Himachal Pradesh",
+  "terrain": "trail",
+  "distancesKm": [
+   16,
+   25,
+   50
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://www.capitaltrails.in/trail-races-in-india/summit-run-sethan-dome---hamta",
+  "sources": [
+   "capitaltrails"
+  ],
+  "id": "summit-run-sethan-dome-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "elevationGainM": 3562,
+  "detailsFrom": "https://www.capitaltrails.in/trail-races-in-india/summit-run-sethan-dome---hamta",
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Trail Races of India",
+  "start": "2027-05-29",
+  "source": "capitaltrails",
+  "url": "https://www.capitaltrails.in/trail-races-in-india/hanumangarh-epic",
+  "organiser": null,
+  "end": null,
+  "city": null,
+  "state": "Himachal Pradesh",
+  "terrain": "trail",
+  "distancesKm": [
+   19
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://www.capitaltrails.in/trail-races-in-india/hanumangarh-epic",
+  "sources": [
+   "capitaltrails"
+  ],
+  "id": "trail-races-of-india-2027-2",
+  "thumb": null,
+  "thumbCredit": null,
+  "elevationGainM": 2180,
+  "detailsFrom": "https://www.capitaltrails.in/trail-races-in-india/hanumangarh-epic",
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "record": {
+     "f": 1.0,
+     "items": [
+      {
+       "t": "11th edition",
+       "u": "https://www.capitaltrails.in/trail-races-in-india/himalayan-adventure-challenge",
+       "d": "2026-12-14"
+      },
+      {
+       "t": "2026 edition ran on its announced date, 25 Dec 2026",
+       "u": "https://www.capitaltrails.in/trail-races-in-india/hanumangarh-epic",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "Patnitop Marathon",
@@ -2413,7 +5258,220 @@
   "sources": [
    "ultraracecalendar"
   ],
-  "id": "patnitop-marathon-2027"
+  "id": "patnitop-marathon-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "elevationGainM": 2000,
+  "utmbIndex": "yes",
+  "detailsFrom": "https://ultraracecalendar.com/events/6256/patnitop-marathon/",
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "credentials": {
+     "f": 0.4,
+     "items": [
+      {
+       "t": "UTMB Index race",
+       "u": "https://ultraracecalendar.com/events/6256/patnitop-marathon/"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Bison Ultra",
+  "start": "2027-06-05",
+  "source": "organiser:bisonultra.com",
+  "url": "https://bisonultra.com/tandc.html",
+  "organiser": null,
+  "end": null,
+  "city": null,
+  "state": "Tamil Nadu",
+  "terrain": "trail",
+  "distancesKm": [
+   2,
+   10,
+   18,
+   21.1,
+   23.8,
+   30,
+   33,
+   36,
+   40.3,
+   42.2,
+   45,
+   49.5,
+   50,
+   60,
+   75,
+   90
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://bisonultra.com/tandc.html",
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://bisonultra.com/tandc.html",
+  "sources": [
+   "organiser:bisonultra.com",
+   "capitaltrails"
+  ],
+  "id": "bison-ultra-2027-2",
+  "thumb": null,
+  "thumbCredit": null,
+  "elevationGainM": 2100,
+  "cutoffs": [
+   {
+    "km": 18,
+    "hours": 6.5
+   },
+   {
+    "km": 36,
+    "hours": 6.5
+   },
+   {
+    "km": 45,
+    "hours": 7.0
+   },
+   {
+    "km": 45,
+    "hours": 8.5
+   },
+   {
+    "km": 60,
+    "hours": 9.0
+   },
+   {
+    "km": 60,
+    "hours": 10.5
+   }
+  ],
+  "itraPoints": 2,
+  "detailsFrom": "https://bisonultra.com/tandc.html",
+  "score": {
+   "v": 73,
+   "checked": "2026-12-14",
+   "groups": {
+    "record": {
+     "f": 0.95,
+     "items": [
+      {
+       "t": "9th edition",
+       "u": "https://bisonultra.com/register.html",
+       "d": "2026-12-14"
+      }
+     ]
+    },
+    "credentials": {
+     "f": 0.4,
+     "items": [
+      {
+       "t": "ITRA-listed, 2 ITRA points",
+       "u": "https://bisonultra.com/tandc.html"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Trail Races of India",
+  "start": "2027-06-10",
+  "source": "capitaltrails",
+  "url": "https://www.capitaltrails.in/trail-races-in-india/mana-pass-challenge",
+  "organiser": null,
+  "end": null,
+  "city": null,
+  "state": "Uttarakhand",
+  "terrain": "trail",
+  "distancesKm": [
+   25,
+   48
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://www.capitaltrails.in/trail-races-in-india/mana-pass-challenge",
+  "sources": [
+   "capitaltrails"
+  ],
+  "id": "trail-races-of-india-2027-3",
+  "thumb": null,
+  "thumbCredit": null,
+  "elevationGainM": 5600,
+  "detailsFrom": "https://www.capitaltrails.in/trail-races-in-india/mana-pass-challenge",
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "record": {
+     "f": 1.0,
+     "items": [
+      {
+       "t": "11th edition",
+       "u": "https://www.capitaltrails.in/trail-races-in-india/himalayan-adventure-challenge",
+       "d": "2026-12-14"
+      },
+      {
+       "t": "2026 edition ran on its announced date, 25 Dec 2026",
+       "u": "https://www.capitaltrails.in/trail-races-in-india/mana-pass-challenge",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "The Great Mawla Ghaati Ultra",
+  "start": "2027-06-17",
+  "source": "capitaltrails",
+  "url": "https://www.capitaltrails.in/trail-races-in-india/the-great-mawla-ghaati-ultra",
+  "organiser": null,
+  "end": null,
+  "city": "Pune",
+  "state": "Maharashtra",
+  "terrain": "trail",
+  "distancesKm": [
+   10,
+   25,
+   50,
+   75,
+   100,
+   161
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://www.capitaltrails.in/trail-races-in-india/the-great-mawla-ghaati-ultra",
+  "sources": [
+   "capitaltrails"
+  ],
+  "id": "the-great-mawla-ghaati-ultra-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "elevationGainM": 9183,
+  "detailsFrom": "https://www.capitaltrails.in/trail-races-in-india/the-great-mawla-ghaati-ultra",
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "Himalayan Xtreme Trail Running Fest",
@@ -2437,7 +5495,13 @@
   "sources": [
    "ultraracecalendar"
   ],
-  "id": "himalayan-xtreme-trail-running-fest-2027"
+  "id": "himalayan-xtreme-trail-running-fest-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "elevationGainM": 4560,
+  "detailsFrom": "https://ultraracecalendar.com/events/6454/himalayan-xtreme-trail-running-fest/",
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "Ladakh Umling La Challenge",
@@ -2468,7 +5532,163 @@
    "organiser:ladakhumlinglachallenge.sarmang.com",
    "ultraracecalendar"
   ],
-  "id": "ladakh-umling-la-challenge-2027"
+  "id": "ladakh-umling-la-challenge-2027",
+  "thumb": "thumbs/ladakh-umling-la-challenge-2027.webp",
+  "thumbCredit": "https://ladakhumlinglachallenge.sarmang.com/",
+  "elevationGainM": 5800,
+  "detailsFrom": "https://ladakhumlinglachallenge.sarmang.com/",
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "credentials": {
+     "f": 0.3,
+     "items": [
+      {
+       "t": "Medical cover stated: medical team",
+       "u": "https://ladakhumlinglachallenge.sarmang.com/",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Race Policy",
+  "start": "2027-07-10",
+  "source": "organiser:ladakhumlinglachallenge.sarmang.com",
+  "url": "https://ladakhumlinglachallenge.sarmang.com/race-policies.php",
+  "organiser": null,
+  "end": null,
+  "city": null,
+  "state": "Ladakh",
+  "terrain": "road",
+  "distancesKm": [
+   10,
+   21,
+   42,
+   50,
+   70
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://ladakhumlinglachallenge.sarmang.com/race-policies.php",
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://ladakhumlinglachallenge.sarmang.com/race-policies.php",
+  "sources": [
+   "organiser:ladakhumlinglachallenge.sarmang.com"
+  ],
+  "id": "race-policy-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "elevationGainM": 5800,
+  "detailsFrom": "https://ladakhumlinglachallenge.sarmang.com/race-policies.php",
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "credentials": {
+     "f": 0.3,
+     "items": [
+      {
+       "t": "Medical cover stated: medical support, medical team",
+       "u": "https://ladakhumlinglachallenge.sarmang.com/race-policies.php",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Belagavi Monsoon Ultra",
+  "start": "2027-07-11",
+  "source": "capitaltrails",
+  "url": "https://www.capitaltrails.in/trail-races-in-india/belagavi-monsoon-ultra",
+  "organiser": null,
+  "end": null,
+  "city": null,
+  "state": "Karnataka",
+  "terrain": "trail",
+  "distancesKm": [
+   21,
+   50
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://www.capitaltrails.in/trail-races-in-india/belagavi-monsoon-ultra",
+  "sources": [
+   "capitaltrails"
+  ],
+  "id": "belagavi-monsoon-ultra-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "elevationGainM": 1000,
+  "detailsFrom": "https://www.capitaltrails.in/trail-races-in-india/belagavi-monsoon-ultra",
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Trail Races of India",
+  "start": "2027-07-11",
+  "source": "capitaltrails",
+  "url": "https://www.capitaltrails.in/trail-races-in-india/lalkot",
+  "organiser": null,
+  "end": null,
+  "city": null,
+  "state": "Delhi",
+  "terrain": "trail",
+  "distancesKm": [],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://www.capitaltrails.in/trail-races-in-india/lalkot",
+  "sources": [
+   "capitaltrails"
+  ],
+  "id": "trail-races-of-india-2027-4",
+  "thumb": null,
+  "thumbCredit": null,
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "record": {
+     "f": 1.0,
+     "items": [
+      {
+       "t": "11th edition",
+       "u": "https://www.capitaltrails.in/trail-races-in-india/himalayan-adventure-challenge",
+       "d": "2026-12-14"
+      },
+      {
+       "t": "2026 edition ran on its announced date, 25 Dec 2026",
+       "u": "https://www.capitaltrails.in/trail-races-in-india/lalkot",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "Bir Billing Ultra",
@@ -2492,7 +5712,64 @@
   "sources": [
    "ultraracecalendar"
   ],
-  "id": "bir-billing-ultra-2027"
+  "id": "bir-billing-ultra-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "elevationGainM": 3378,
+  "detailsFrom": "https://ultraracecalendar.com/events/7865/bir-billing-ultra/",
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Trail Races of India",
+  "start": "2027-07-20",
+  "source": "capitaltrails",
+  "url": "https://www.capitaltrails.in/trail-races-in-india/ladakh-umlingla-challange",
+  "organiser": null,
+  "end": null,
+  "city": null,
+  "state": "Ladakh",
+  "terrain": "trail",
+  "distancesKm": [
+   70
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://www.capitaltrails.in/trail-races-in-india/ladakh-umlingla-challange",
+  "sources": [
+   "capitaltrails"
+  ],
+  "id": "trail-races-of-india-2027-5",
+  "thumb": null,
+  "thumbCredit": null,
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "record": {
+     "f": 1.0,
+     "items": [
+      {
+       "t": "11th edition",
+       "u": "https://www.capitaltrails.in/trail-races-in-india/himalayan-adventure-challenge",
+       "d": "2026-12-14"
+      },
+      {
+       "t": "2026 edition ran on its announced date, 25 Dec 2026",
+       "u": "https://www.capitaltrails.in/trail-races-in-india/ladakh-umlingla-challange",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "Bangalore Ultra Marathon",
@@ -2516,7 +5793,28 @@
   "sources": [
    "ultraracecalendar"
   ],
-  "id": "bangalore-ultra-marathon-2027"
+  "id": "bangalore-ultra-marathon-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "utmbIndex": "yes",
+  "detailsFrom": "https://ultraracecalendar.com/calendar/all/ultras/india/",
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "credentials": {
+     "f": 0.4,
+     "items": [
+      {
+       "t": "UTMB Index race",
+       "u": "https://ultraracecalendar.com/calendar/all/ultras/india/"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "Rajdari Monsoon Ultra | Ultrawarrior",
@@ -2540,7 +5838,161 @@
   "sources": [
    "ultraracecalendar"
   ],
-  "id": "rajdari-monsoon-ultra-ultrawarrior-2027"
+  "id": "rajdari-monsoon-ultra-ultrawarrior-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "elevationGainM": 288,
+  "utmbIndex": "yes",
+  "detailsFrom": "https://ultraracecalendar.com/events/7418/rajdari-monsoon-ultra-ultrawarrior/",
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "credentials": {
+     "f": 0.4,
+     "items": [
+      {
+       "t": "UTMB Index race",
+       "u": "https://ultraracecalendar.com/events/7418/rajdari-monsoon-ultra-ultrawarrior/"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Deathman - The Jungle Run ( Chapter 02 )",
+  "start": "2027-08-14",
+  "source": "bookmyrace",
+  "url": "https://bookmyrace.in/events/deathman-the-jungle-run-125-km-rohtas",
+  "organiser": "Ambhos",
+  "end": "2027-08-15",
+  "city": "Rohtas",
+  "state": "Bihar",
+  "terrain": "road",
+  "distancesKm": [
+   125
+  ],
+  "regClose": "2026-12-14",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "offer_availability_ends",
+  "regUrl": "https://bookmyrace.in/events/deathman-the-jungle-run-125-km-rohtas/checkout?ticket_type_id=51",
+  "priceFromInr": 99.0,
+  "regStatus": "sold_out",
+  "perDistanceClose": [
+   {
+    "name": "The Jungle Run ( Indian )",
+    "saleEnd": "2026-12-14",
+    "priceInr": "99.00"
+   },
+   {
+    "name": "The Jungle Run ( Foreigner )",
+    "saleEnd": "2026-12-14",
+    "priceInr": "99.00"
+   }
+  ],
+  "sourceUrl": "https://bookmyrace.in/events/deathman-the-jungle-run-125-km-rohtas",
+  "sources": [
+   "bookmyrace"
+  ],
+  "id": "deathman-the-jungle-run-chapter-02-2027",
+  "thumb": "thumbs/deathman-the-jungle-run-chapter-02-2027.webp",
+  "thumbCredit": "https://bookmyrace.in/events/deathman-the-jungle-run-125-km-rohtas",
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "credentials": {
+     "f": 0.6,
+     "items": [
+      {
+       "t": "Chip timing",
+       "u": "https://bookmyrace.in/events/deathman-the-jungle-run-125-km-rohtas",
+       "d": "2026-12-14"
+      },
+      {
+       "t": "Medical cover stated: medical support",
+       "u": "https://bookmyrace.in/events/deathman-the-jungle-run-125-km-rohtas",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "La Ultra",
+  "start": "2027-08-23",
+  "source": "organiser:laultra.in",
+  "url": "https://laultra.in/",
+  "organiser": null,
+  "end": null,
+  "city": null,
+  "state": "Ladakh",
+  "terrain": "trail",
+  "distancesKm": [
+   111,
+   150,
+   222,
+   300,
+   333,
+   450
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://laultra.in/",
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://laultra.in/",
+  "sources": [
+   "organiser:laultra.in"
+  ],
+  "id": "la-ultra-2027",
+  "thumb": "thumbs/la-ultra-2027.webp",
+  "thumbCredit": "https://laultra.in/",
+  "cutoffs": [
+   {
+    "km": 111,
+    "hours": 20.0
+   },
+   {
+    "km": 222,
+    "hours": 48.0
+   },
+   {
+    "km": 333,
+    "hours": 72.0
+   },
+   {
+    "km": 555,
+    "hours": 126.0
+   }
+  ],
+  "detailsFrom": "https://laultra.in/",
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "record": {
+     "f": 1.0,
+     "items": [
+      {
+       "t": "18th edition, first held in 2010",
+       "u": "https://laultra.in/",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
  },
  {
   "name": "Chennai Trail Ultra",
@@ -2564,6 +6016,464 @@
   "sources": [
    "ultraracecalendar"
   ],
-  "id": "chennai-trail-ultra-2027"
+  "id": "chennai-trail-ultra-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "elevationGainM": 190,
+  "detailsFrom": "https://ultraracecalendar.com/events/4124/chennai-trail-ultra/",
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Silk Route Ultra: Ladakh’s Extreme High-Altitude Race",
+  "start": "2027-09-09",
+  "source": "organiser:ladakhmarathon.com",
+  "url": "https://ladakhmarathon.com/races/silk-route-ultra/",
+  "organiser": null,
+  "end": null,
+  "city": null,
+  "state": "Ladakh",
+  "terrain": "trail",
+  "distancesKm": [
+   2,
+   5,
+   11.2,
+   21.1,
+   100,
+   122,
+   160.9
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://ladakhmarathon.com/races/silk-route-ultra/",
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://ladakhmarathon.com/races/silk-route-ultra/",
+  "sources": [
+   "organiser:ladakhmarathon.com"
+  ],
+  "id": "silk-route-ultra-ladakh-s-extreme-high-altitude-race-2027",
+  "thumb": "thumbs/silk-route-ultra-ladakh-s-extreme-high-altitude-race-2027.webp",
+  "thumbCredit": "https://ladakhmarathon.com/races/silk-route-ultra/",
+  "elevationGainM": 5370,
+  "itraPoints": 5,
+  "courseCert": "AIMS",
+  "detailsFrom": "https://ladakhmarathon.com/races/silk-route-ultra/",
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "credentials": {
+     "f": 1.0,
+     "items": [
+      {
+       "t": "AIMS-certified course",
+       "u": "https://ladakhmarathon.com/races/silk-route-ultra/"
+      },
+      {
+       "t": "Chip timing by Race Result",
+       "u": "https://ladakhmarathon.com/races/silk-route-ultra/",
+       "d": "2026-12-14"
+      },
+      {
+       "t": "Medical cover stated: medical support",
+       "u": "https://ladakhmarathon.com/races/silk-route-ultra/",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Khardung La Challenge: Ladakh’s Toughest Marathon",
+  "start": "2027-09-10",
+  "source": "organiser:ladakhmarathon.com",
+  "url": "https://ladakhmarathon.com/races/khardung-la-challenge/",
+  "organiser": null,
+  "end": null,
+  "city": null,
+  "state": "Ladakh",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   7,
+   11.2,
+   21.1,
+   42,
+   50,
+   60,
+   72,
+   75
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://ladakhmarathon.com/races/khardung-la-challenge/",
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://ladakhmarathon.com/races/khardung-la-challenge/",
+  "sources": [
+   "organiser:ladakhmarathon.com"
+  ],
+  "id": "khardung-la-challenge-ladakh-s-toughest-marathon-2027",
+  "thumb": "thumbs/khardung-la-challenge-ladakh-s-toughest-marathon-2027.webp",
+  "thumbCredit": "https://ladakhmarathon.com/races/khardung-la-challenge/",
+  "elevationGainM": 5370,
+  "itraPoints": 5,
+  "courseCert": "AIMS",
+  "detailsFrom": "https://ladakhmarathon.com/races/khardung-la-challenge/",
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "credentials": {
+     "f": 1.0,
+     "items": [
+      {
+       "t": "AIMS-certified course",
+       "u": "https://ladakhmarathon.com/races/khardung-la-challenge/"
+      },
+      {
+       "t": "Chip timing by Race Result",
+       "u": "https://ladakhmarathon.com/races/khardung-la-challenge/",
+       "d": "2026-12-14"
+      },
+      {
+       "t": "Medical cover stated: medical support",
+       "u": "https://ladakhmarathon.com/races/khardung-la-challenge/",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Mountain Trail Run Series",
+  "start": "2027-09-18",
+  "source": "organiser:thejumpinggorilla.com",
+  "url": "https://thejumpinggorilla.com/satmal-fortline-ultra/",
+  "organiser": null,
+  "end": "2027-09-19",
+  "city": "Nashik",
+  "state": "Maharashtra",
+  "terrain": "trail",
+  "distancesKm": [
+   10,
+   25,
+   50,
+   75,
+   321.8
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://thejumpinggorilla.com/satmal-fortline-ultra/",
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://thejumpinggorilla.com/satmal-fortline-ultra/",
+  "sources": [
+   "organiser:thejumpinggorilla.com"
+  ],
+  "id": "mountain-trail-run-series-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Trail Races of India",
+  "start": "2027-10-03",
+  "source": "capitaltrails",
+  "url": "https://www.capitaltrails.in/trail-races-in-india/belagavi-hill-survival-challenge",
+  "organiser": null,
+  "end": null,
+  "city": null,
+  "state": "Karnataka",
+  "terrain": "trail",
+  "distancesKm": [
+   10,
+   26,
+   52
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://www.capitaltrails.in/trail-races-in-india/belagavi-hill-survival-challenge",
+  "sources": [
+   "capitaltrails"
+  ],
+  "id": "trail-races-of-india-2027-6",
+  "thumb": null,
+  "thumbCredit": null,
+  "elevationGainM": 1622,
+  "detailsFrom": "https://www.capitaltrails.in/trail-races-in-india/belagavi-hill-survival-challenge",
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "record": {
+     "f": 1.0,
+     "items": [
+      {
+       "t": "11th edition",
+       "u": "https://www.capitaltrails.in/trail-races-in-india/himalayan-adventure-challenge",
+       "d": "2026-12-14"
+      },
+      {
+       "t": "2026 edition ran on its announced date, 25 Dec 2026",
+       "u": "https://www.capitaltrails.in/trail-races-in-india/belagavi-hill-survival-challenge",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Trail Races of India",
+  "start": "2027-10-24",
+  "source": "capitaltrails",
+  "url": "https://www.capitaltrails.in/trail-races-in-india/himalayan-100-mile-stage-race",
+  "organiser": null,
+  "end": null,
+  "city": null,
+  "state": "West Bengal",
+  "terrain": "trail",
+  "distancesKm": [
+   100
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://www.capitaltrails.in/trail-races-in-india/himalayan-100-mile-stage-race",
+  "sources": [
+   "capitaltrails"
+  ],
+  "id": "trail-races-of-india-2027-7",
+  "thumb": null,
+  "thumbCredit": null,
+  "elevationGainM": 7398,
+  "detailsFrom": "https://www.capitaltrails.in/trail-races-in-india/himalayan-100-mile-stage-race",
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "record": {
+     "f": 1.0,
+     "items": [
+      {
+       "t": "11th edition",
+       "u": "https://www.capitaltrails.in/trail-races-in-india/himalayan-adventure-challenge",
+       "d": "2026-12-14"
+      },
+      {
+       "t": "2026 edition ran on its announced date, 25 Dec 2026",
+       "u": "https://www.capitaltrails.in/trail-races-in-india/himalayan-100-mile-stage-race",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Vayalada Trail Run",
+  "start": "2027-11-14",
+  "source": "capitaltrails",
+  "url": "https://www.capitaltrails.in/trail-races-in-india/vayalada-ultra-trail-run",
+  "organiser": null,
+  "end": null,
+  "city": null,
+  "state": "Kerala",
+  "terrain": "trail",
+  "distancesKm": [
+   32,
+   62
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://www.capitaltrails.in/trail-races-in-india/vayalada-ultra-trail-run",
+  "sources": [
+   "capitaltrails"
+  ],
+  "id": "vayalada-trail-run-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "elevationGainM": 2825,
+  "detailsFrom": "https://www.capitaltrails.in/trail-races-in-india/vayalada-ultra-trail-run",
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Mountain Trail Run Series",
+  "start": "2027-11-27",
+  "source": "organiser:thejumpinggorilla.com",
+  "url": "https://thejumpinggorilla.com/the-trimbak-ultra/",
+  "organiser": null,
+  "end": "2027-11-28",
+  "city": "Nashik",
+  "state": "Maharashtra",
+  "terrain": "trail",
+  "distancesKm": [
+   10,
+   25,
+   50,
+   75,
+   321.8
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://thejumpinggorilla.com/the-trimbak-ultra/",
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://thejumpinggorilla.com/the-trimbak-ultra/",
+  "sources": [
+   "organiser:thejumpinggorilla.com"
+  ],
+  "id": "mountain-trail-run-series-2027-2",
+  "thumb": null,
+  "thumbCredit": null,
+  "elevationGainM": 3421,
+  "cutoffs": [
+   {
+    "km": 10,
+    "hours": 3.0
+   },
+   {
+    "km": 25,
+    "hours": 6.0
+   },
+   {
+    "km": 50,
+    "hours": 12.0
+   },
+   {
+    "km": 75,
+    "hours": 18.0
+   }
+  ],
+  "detailsFrom": "https://thejumpinggorilla.com/the-trimbak-ultra/",
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Trimbak Ultra",
+  "start": "2027-11-27",
+  "source": "capitaltrails",
+  "url": "https://www.capitaltrails.in/trail-races-in-india/the-trimbak-ultra",
+  "organiser": null,
+  "end": null,
+  "city": "Nashik",
+  "state": "Maharashtra",
+  "terrain": "trail",
+  "distancesKm": [
+   10,
+   25,
+   26,
+   50,
+   75
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://www.capitaltrails.in/trail-races-in-india/the-trimbak-ultra",
+  "sources": [
+   "capitaltrails"
+  ],
+  "id": "trimbak-ultra-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "elevationGainM": 3210,
+  "detailsFrom": "https://www.capitaltrails.in/trail-races-in-india/the-trimbak-ultra",
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Trail Races of India",
+  "start": "2027-11-28",
+  "source": "capitaltrails",
+  "url": "https://www.capitaltrails.in/trail-races-in-india/sohna",
+  "organiser": null,
+  "end": null,
+  "city": null,
+  "state": "Delhi",
+  "terrain": "trail",
+  "distancesKm": [
+   10,
+   25,
+   50
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": null,
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://www.capitaltrails.in/trail-races-in-india/sohna",
+  "sources": [
+   "capitaltrails"
+  ],
+  "id": "trail-races-of-india-2027-8",
+  "thumb": null,
+  "thumbCredit": null,
+  "elevationGainM": 500,
+  "detailsFrom": "https://www.capitaltrails.in/trail-races-in-india/sohna",
+  "score": {
+   "v": null,
+   "checked": "2026-12-14",
+   "groups": {
+    "record": {
+     "f": 1.0,
+     "items": [
+      {
+       "t": "11th edition",
+       "u": "https://www.capitaltrails.in/trail-races-in-india/himalayan-adventure-challenge",
+       "d": "2026-12-14"
+      },
+      {
+       "t": "2026 edition ran on its announced date, 25 Dec 2026",
+       "u": "https://www.capitaltrails.in/trail-races-in-india/sohna",
+       "d": "2026-12-14"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
  }
 ]

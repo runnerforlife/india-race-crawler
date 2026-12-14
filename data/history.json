@@ -321,6 +321,22 @@
   "evidence": "https://www.district.in/events/thump-celebration-bengaluru-12-marathon-and-10k-run-2026-dec19-2026-buy-tickets"
  },
  {
+  "name": "Tsw25k",
+  "lastStart": "2026-12-20",
+  "city": "Kolkata",
+  "state": "West Bengal",
+  "terrain": "road",
+  "distancesKm": [
+   2.5,
+   5,
+   10,
+   25
+  ],
+  "url": "https://tsw25k.impact360.org.in/",
+  "organiser": null,
+  "evidence": "https://tsw25k.impact360.org.in/"
+ },
+ {
   "name": "Garhwal Highline",
   "lastStart": "2026-12-25",
   "city": "Pauri Garhwal",
@@ -403,6 +419,19 @@
   "url": "https://www.zenmountain.in/event/matheran-ultra",
   "organiser": "Run Monks",
   "evidence": "https://www.zenmountain.in/event/matheran-ultra"
+ },
+ {
+  "name": "The Vagamon ULtrail",
+  "lastStart": "2027-01-09",
+  "city": "Kochi",
+  "state": "Kerala",
+  "terrain": "trail",
+  "distancesKm": [
+   30
+  ],
+  "url": "https://www.vagamonultrail.in/",
+  "organiser": null,
+  "evidence": "https://www.vagamonultrail.in/"
  },
  {
   "name": "Vagamon Ultrail",
@@ -494,6 +523,21 @@
   "url": "https://www.district.in/events/sbi-green-marathon-s7--trivandrum-buy-tickets",
   "organiser": "Entertainment Network India Limited - Radio Mirchi (Mumbai)",
   "evidence": "https://www.district.in/events/sbi-green-marathon-s7--trivandrum-buy-tickets"
+ },
+ {
+  "name": "NAINITAL ULTRA | ULTRAWARRIOR",
+  "lastStart": "2027-01-10",
+  "city": "Nainital",
+  "state": "Uttarakhand",
+  "terrain": "trail",
+  "distancesKm": [
+   10,
+   30,
+   50
+  ],
+  "url": "https://bookmyrace.in/events/copy-of-nainital-trail-ultra-ultrawarrior-2026",
+  "organiser": "RUNGREEN",
+  "evidence": "https://bookmyrace.in/events/copy-of-nainital-trail-ultra-ultrawarrior-2026"
  },
  {
   "name": "Tata Mumbai Marathon",
@@ -589,6 +633,22 @@
   "evidence": "https://www.district.in/events/trunk-road-marathon-20-jan16-2027-buy-tickets"
  },
  {
+  "name": "Sirmaur Ultra Run",
+  "lastStart": "2027-01-17",
+  "city": null,
+  "state": "Himachal Pradesh",
+  "terrain": "trail",
+  "distancesKm": [
+   8,
+   15,
+   37,
+   55
+  ],
+  "url": "https://www.capitaltrails.in/trail-races-in-india/sirmaur-ultra-run",
+  "organiser": null,
+  "evidence": "https://www.capitaltrails.in/trail-races-in-india/sirmaur-ultra-run"
+ },
+ {
   "name": "BURJ 100 Mountain Ultra Championship",
   "lastStart": "2027-01-22",
   "city": "Pune",
@@ -604,6 +664,22 @@
   "url": "https://www.zenmountain.in/event/burj-mountain-trail-run",
   "organiser": "The Jumping Gorilla",
   "evidence": "https://www.zenmountain.in/event/burj-mountain-trail-run"
+ },
+ {
+  "name": "Jumping Gorilla Mountain Ultra Running Championship",
+  "lastStart": "2027-01-22",
+  "city": "Pune",
+  "state": "Maharashtra",
+  "terrain": "trail",
+  "distancesKm": [
+   10,
+   25,
+   50,
+   100
+  ],
+  "url": "https://www.capitaltrails.in/trail-races-in-india/burj---jumping-gorilla-championships",
+  "organiser": null,
+  "evidence": "https://www.capitaltrails.in/trail-races-in-india/burj---jumping-gorilla-championships"
  },
  {
   "name": "Munnar Marathon",
@@ -821,6 +897,21 @@
   "evidence": "https://www.district.in/events/sbi-green-marathon-s7--pune-buy-tickets"
  },
  {
+  "name": "Hindustan Marathon 12th Edition",
+  "lastStart": "2027-01-31",
+  "city": "New Delhi",
+  "state": "Delhi",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1
+  ],
+  "url": "https://bookmyrace.in/events/hindustan-marathon-12th-edition-2027",
+  "organiser": "Hindustan Marathon",
+  "evidence": "https://bookmyrace.in/events/hindustan-marathon-12th-edition-2027"
+ },
+ {
   "name": "The Fort Ultra",
   "lastStart": "2027-02-06",
   "city": "Udaipur",
@@ -957,6 +1048,22 @@
   "evidence": "https://www.district.in/events/tata-electronics-guwahati-international-marathon-buy-tickets"
  },
  {
+  "name": "Dhanaulti Ultra – Dehradun",
+  "lastStart": "2027-02-07",
+  "city": "Dehradun",
+  "state": "Uttarakhand",
+  "terrain": "trail",
+  "distancesKm": [
+   10,
+   25,
+   50,
+   76
+  ],
+  "url": "https://bookmyrace.in/events/dhanaulti-ultra-dehradun-2027",
+  "organiser": "RUNGREEN",
+  "evidence": "https://bookmyrace.in/events/dhanaulti-ultra-dehradun-2027"
+ },
+ {
   "name": "Araku Valley Ultra Trail Run",
   "lastStart": "2027-02-12",
   "city": "Araku Valley",
@@ -971,6 +1078,17 @@
   "url": "https://arakuultrarun.com/",
   "organiser": "Sports Authority of Andhra Pradesh",
   "evidence": "https://arakuultrarun.com/"
+ },
+ {
+  "name": "ARAKU ULTRA",
+  "lastStart": "2027-02-12",
+  "city": "Alluri Sitharama Raju",
+  "state": "Andhra Pradesh",
+  "terrain": "trail",
+  "distancesKm": [],
+  "url": "https://kheldwar.com/event/araku-ultra",
+  "organiser": "Sports Authority of Andhra Pradesh",
+  "evidence": "https://kheldwar.com/event/araku-ultra"
  },
  {
   "name": "Auroville Marathon",
@@ -1068,6 +1186,21 @@
   "evidence": "https://www.district.in/events/times-internet-half-marathon--mumbai-buy-tickets"
  },
  {
+  "name": "Mumbai Green Marathon",
+  "lastStart": "2027-02-14",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21
+  ],
+  "url": "https://www.district.in/events/mumbai-green-marathon-mar28-2026-buy-tickets",
+  "organiser": "Omega Events",
+  "evidence": "https://www.district.in/events/mumbai-green-marathon-mar28-2026-buy-tickets"
+ },
+ {
   "name": "Tata Ultra Marathon",
   "lastStart": "2027-02-21",
   "city": "Lonavala",
@@ -1146,6 +1279,84 @@
   "evidence": "https://pangongfrozenlakemarathon.com/"
  },
  {
+  "name": "Full Marathon",
+  "lastStart": "2027-02-24",
+  "city": null,
+  "state": "Ladakh",
+  "terrain": "trail",
+  "distancesKm": [
+   5,
+   21.1,
+   42.195
+  ],
+  "url": "https://pangongfrozenlakemarathon.com/full-marathon/",
+  "organiser": null,
+  "evidence": "https://pangongfrozenlakemarathon.com/full-marathon/"
+ },
+ {
+  "name": "Pangong Ice Ultra",
+  "lastStart": "2027-02-24",
+  "city": null,
+  "state": "Ladakh",
+  "terrain": "trail",
+  "distancesKm": [
+   5,
+   21.1,
+   42.2,
+   55
+  ],
+  "url": "https://pangongfrozenlakemarathon.com/pangong-ice-ultra/",
+  "organiser": null,
+  "evidence": "https://pangongfrozenlakemarathon.com/pangong-ice-ultra/"
+ },
+ {
+  "name": "Amateaur Run",
+  "lastStart": "2027-02-25",
+  "city": null,
+  "state": "Ladakh",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   10,
+   21.1,
+   42.2
+  ],
+  "url": "https://pangongfrozenlakemarathon.com/amateaur-run/",
+  "organiser": null,
+  "evidence": "https://pangongfrozenlakemarathon.com/amateaur-run/"
+ },
+ {
+  "name": "Half Marathon",
+  "lastStart": "2027-02-25",
+  "city": null,
+  "state": "Ladakh",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   21.1,
+   21.9,
+   42.2
+  ],
+  "url": "https://pangongfrozenlakemarathon.com/half-marathon/",
+  "organiser": null,
+  "evidence": "https://pangongfrozenlakemarathon.com/half-marathon/"
+ },
+ {
+  "name": "Run for Fun",
+  "lastStart": "2027-02-25",
+  "city": null,
+  "state": "Ladakh",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   21.1,
+   42.2
+  ],
+  "url": "https://pangongfrozenlakemarathon.com/run-for-fun/",
+  "organiser": null,
+  "evidence": "https://pangongfrozenlakemarathon.com/run-for-fun/"
+ },
+ {
   "name": "Cognizant New Delhi Marathon",
   "lastStart": "2027-02-28",
   "city": "New Delhi",
@@ -1201,6 +1412,21 @@
   "url": "https://www.district.in/events/sbi-green-marathon-s7--chennai-buy-tickets",
   "organiser": "Entertainment Network India Limited - Radio Mirchi (Mumbai)",
   "evidence": "https://www.district.in/events/sbi-green-marathon-s7--chennai-buy-tickets"
+ },
+ {
+  "name": "Dharak",
+  "lastStart": "2027-02-28",
+  "city": "Dehradun",
+  "state": "Uttarakhand",
+  "terrain": "trail",
+  "distancesKm": [
+   5,
+   12,
+   33
+  ],
+  "url": "https://dharak.sarmang.com/chapters/dehradun-trails.php",
+  "organiser": null,
+  "evidence": "https://dharak.sarmang.com/chapters/dehradun-trails.php"
  },
  {
   "name": "Bhatti Mines Ultra",
@@ -1265,6 +1491,22 @@
   "evidence": "https://www.district.in/events/velachery-womens-day-run-mar13-2027-buy-tickets"
  },
  {
+  "name": "Western Ghats Running Foundation",
+  "lastStart": "2027-03-20",
+  "city": "Pune",
+  "state": "Maharashtra",
+  "terrain": "trail",
+  "distancesKm": [
+   10,
+   25,
+   50,
+   56
+  ],
+  "url": "https://www.wgrf.in/westernghtasultramarathon",
+  "organiser": null,
+  "evidence": "https://www.wgrf.in/westernghtasultramarathon"
+ },
+ {
   "name": "Ooty Ultra",
   "lastStart": "2027-03-21",
   "city": "Ooty",
@@ -1296,6 +1538,38 @@
   "url": "https://www.district.in/events/world-womens-day-run-namma-chennai-2027-mar20-2027-buy-tickets",
   "organiser": "Balaji Ramkumar",
   "evidence": "https://www.district.in/events/world-womens-day-run-namma-chennai-2027-mar20-2027-buy-tickets"
+ },
+ {
+  "name": "OOTYULTRA Powered by Tea Board India",
+  "lastStart": "2027-03-21",
+  "city": "Ooty",
+  "state": "Tamil Nadu",
+  "terrain": "trail",
+  "distancesKm": [
+   15,
+   30,
+   50,
+   60,
+   75,
+   90
+  ],
+  "url": "https://ootyultra.com/",
+  "organiser": null,
+  "evidence": "https://ootyultra.com/"
+ },
+ {
+  "name": "Race Day Info Box 5km Run: Reporting Time: 6:00 AM Flag Off…",
+  "lastStart": "2027-03-21",
+  "city": null,
+  "state": "Delhi",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   50
+  ],
+  "url": "https://bookmyrace.in/events/lakshya-run-for-a-circular-1st-edition",
+  "organiser": null,
+  "evidence": "https://bookmyrace.in/events/lakshya-run-for-a-circular-1st-edition"
  },
  {
   "name": "WHITE SAND ULTRA 2027 | KUTCH, BHUJ",
@@ -1459,6 +1733,47 @@
   "evidence": "https://bookmyrace.in/events/deathman-the-mountain-trail-2027-2nd-edition"
  },
  {
+  "name": "DEATHMAN - THE MOUNTAIN TRAIL 2027 ( 2ND EDITION )",
+  "lastStart": "2027-05-02",
+  "city": "Dehradun",
+  "state": "Uttarakhand",
+  "terrain": "trail",
+  "distancesKm": [],
+  "url": "https://bookmyrace.in/events/deathman-the-mountain-trail-2027-2nd-edition",
+  "organiser": "Ambhos",
+  "evidence": "https://bookmyrace.in/events/deathman-the-mountain-trail-2027-2nd-edition"
+ },
+ {
+  "name": "Goechala Trail Ultra",
+  "lastStart": "2027-05-08",
+  "city": null,
+  "state": "Sikkim",
+  "terrain": "trail",
+  "distancesKm": [
+   12,
+   30,
+   50
+  ],
+  "url": "https://www.capitaltrails.in/trail-races-in-india/goechala-trail-ultra",
+  "organiser": null,
+  "evidence": "https://www.capitaltrails.in/trail-races-in-india/goechala-trail-ultra"
+ },
+ {
+  "name": "Summit Run Sethan Dome",
+  "lastStart": "2027-05-29",
+  "city": null,
+  "state": "Himachal Pradesh",
+  "terrain": "trail",
+  "distancesKm": [
+   16,
+   25,
+   50
+  ],
+  "url": "https://www.capitaltrails.in/trail-races-in-india/summit-run-sethan-dome---hamta",
+  "organiser": null,
+  "evidence": "https://www.capitaltrails.in/trail-races-in-india/summit-run-sethan-dome---hamta"
+ },
+ {
   "name": "Patnitop Marathon",
   "lastStart": "2027-05-30",
   "city": "Pathankot",
@@ -1562,6 +1877,37 @@
   "evidence": "https://ladakhumlinglachallenge.sarmang.com/"
  },
  {
+  "name": "Race Policy",
+  "lastStart": "2027-07-10",
+  "city": null,
+  "state": "Ladakh",
+  "terrain": "road",
+  "distancesKm": [
+   10,
+   21,
+   42,
+   50,
+   70
+  ],
+  "url": "https://ladakhumlinglachallenge.sarmang.com/race-policies.php",
+  "organiser": null,
+  "evidence": "https://ladakhumlinglachallenge.sarmang.com/race-policies.php"
+ },
+ {
+  "name": "Belagavi Monsoon Ultra",
+  "lastStart": "2027-07-11",
+  "city": null,
+  "state": "Karnataka",
+  "terrain": "trail",
+  "distancesKm": [
+   21,
+   50
+  ],
+  "url": "https://www.capitaltrails.in/trail-races-in-india/belagavi-monsoon-ultra",
+  "organiser": null,
+  "evidence": "https://www.capitaltrails.in/trail-races-in-india/belagavi-monsoon-ultra"
+ },
+ {
   "name": "Bir Billing Ultra",
   "lastStart": "2027-07-17",
   "city": "Bir",
@@ -1608,6 +1954,19 @@
   "evidence": "https://bookmyrace.in/events/deathman-the-jungle-run-125-km-rohtas"
  },
  {
+  "name": "Deathman - The Jungle Run ( Chapter 02 )",
+  "lastStart": "2027-08-14",
+  "city": "Rohtas",
+  "state": "Bihar",
+  "terrain": "road",
+  "distancesKm": [
+   125
+  ],
+  "url": "https://bookmyrace.in/events/deathman-the-jungle-run-125-km-rohtas",
+  "organiser": "Ambhos",
+  "evidence": "https://bookmyrace.in/events/deathman-the-jungle-run-125-km-rohtas"
+ },
+ {
   "name": "La Ultra: The High",
   "lastStart": "2027-08-23",
   "city": "Leh",
@@ -1618,6 +1977,24 @@
    222,
    333,
    555
+  ],
+  "url": "https://laultra.in/",
+  "organiser": null,
+  "evidence": "https://laultra.in/"
+ },
+ {
+  "name": "La Ultra",
+  "lastStart": "2027-08-23",
+  "city": null,
+  "state": "Ladakh",
+  "terrain": "trail",
+  "distancesKm": [
+   111,
+   150,
+   222,
+   300,
+   333,
+   450
   ],
   "url": "https://laultra.in/",
   "organiser": null,
@@ -1654,6 +2031,46 @@
   "evidence": "https://ladakhmarathon.com/"
  },
  {
+  "name": "Silk Route Ultra: Ladakh’s Extreme High-Altitude Race",
+  "lastStart": "2027-09-09",
+  "city": null,
+  "state": "Ladakh",
+  "terrain": "trail",
+  "distancesKm": [
+   2,
+   5,
+   11.2,
+   21.1,
+   100,
+   122,
+   160.9
+  ],
+  "url": "https://ladakhmarathon.com/races/silk-route-ultra/",
+  "organiser": null,
+  "evidence": "https://ladakhmarathon.com/races/silk-route-ultra/"
+ },
+ {
+  "name": "Khardung La Challenge: Ladakh’s Toughest Marathon",
+  "lastStart": "2027-09-10",
+  "city": null,
+  "state": "Ladakh",
+  "terrain": "road",
+  "distancesKm": [
+   5,
+   7,
+   11.2,
+   21.1,
+   42,
+   50,
+   60,
+   72,
+   75
+  ],
+  "url": "https://ladakhmarathon.com/races/khardung-la-challenge/",
+  "organiser": null,
+  "evidence": "https://ladakhmarathon.com/races/khardung-la-challenge/"
+ },
+ {
   "name": "Jumping Gorilla Mountain Trail National Championship",
   "lastStart": "2027-09-25",
   "city": "Sahyadri, near Pune",
@@ -1666,6 +2083,20 @@
   "url": "https://thejumpinggorilla.com/championship/",
   "organiser": "The Jumping Gorilla",
   "evidence": "https://thejumpinggorilla.com/championship/"
+ },
+ {
+  "name": "Vayalada Trail Run",
+  "lastStart": "2027-11-14",
+  "city": null,
+  "state": "Kerala",
+  "terrain": "trail",
+  "distancesKm": [
+   32,
+   62
+  ],
+  "url": "https://www.capitaltrails.in/trail-races-in-india/vayalada-ultra-trail-run",
+  "organiser": null,
+  "evidence": "https://www.capitaltrails.in/trail-races-in-india/vayalada-ultra-trail-run"
  },
  {
   "name": "Trimbak Ultra",
@@ -1682,5 +2113,37 @@
   "url": "https://www.racesindia.com/races/trimbak-ultra/2027",
   "organiser": "The Jumping Gorilla",
   "evidence": "https://www.racesindia.com/races/trimbak-ultra/2027"
+ },
+ {
+  "name": "Mountain Trail Run Series",
+  "lastStart": "2027-11-27",
+  "city": "Nashik",
+  "state": "Maharashtra",
+  "terrain": "trail",
+  "distancesKm": [
+   10,
+   25,
+   50,
+   75,
+   321.8
+  ],
+  "url": "https://thejumpinggorilla.com/the-trimbak-ultra/",
+  "organiser": null,
+  "evidence": "https://thejumpinggorilla.com/the-trimbak-ultra/"
+ },
+ {
+  "name": "Trail Races of India",
+  "lastStart": "2027-11-28",
+  "city": null,
+  "state": "Delhi",
+  "terrain": "trail",
+  "distancesKm": [
+   10,
+   25,
+   50
+  ],
+  "url": "https://www.capitaltrails.in/trail-races-in-india/sohna",
+  "organiser": null,
+  "evidence": "https://www.capitaltrails.in/trail-races-in-india/sohna"
  }
 ]

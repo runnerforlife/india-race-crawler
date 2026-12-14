@@ -48,20 +48,6 @@
   },
   "from": "https://ultraracecalendar.com/events/4124/chennai-trail-ultra/"
  },
- "buddha-trails-2027": {
-  "checked": "2026-12-07",
-  "details": {
-   "elevationGainM": 3310
-  },
-  "from": "https://thehellrace.com/the-hell-race/the-buddha-trails/"
- },
- "mawla-ghaati-2027": {
-  "checked": "2026-12-07",
-  "details": {
-   "elevationGainM": 8520
-  },
-  "from": "https://thejumpinggorilla.com/great-mawala-ghaati-ultra/"
- },
  "bison-ultra-2027": {
   "checked": "2026-12-07",
   "details": {
@@ -69,11 +55,765 @@
   },
   "from": "https://bisonultra.com"
  },
- "jawai-2027": {
-  "checked": "2026-12-07",
+ "the-border-2026-jaisalmer-to-laungewala-100-miles-100-km-50-km-2026": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "athak-ultra-stadium-run-2026": {
+  "checked": "2026-12-14",
+  "details": {
+   "qualifiers": [
+    "utmb"
+   ],
+   "utmbIndex": "yes"
+  },
+  "from": "https://ultraracecalendar.com/events/5100/athak-ultra-stadium-run/"
+ },
+ "goda-epic-trail-marathon-2026": {
+  "checked": "2026-12-14",
+  "details": {
+   "elevationGainM": 400
+  },
+  "from": "https://www.capitaltrails.in/trail-races-in-india/goda-epic-trail-marathon"
+ },
+ "rotary-queen-city-half-marathon-2026": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "sbi-green-marathon-s7-hyderabad-2026": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "tsw25k-2026": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "trail-races-of-india-2026": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "kaziranga-trail-ultra-2026": {
+  "checked": "2026-12-14",
+  "details": {
+   "elevationGainM": 238
+  },
+  "from": "https://www.capitaltrails.in/trail-races-in-india/kaziranga-trail-ultra"
+ },
+ "aravali-trails-gurgaon-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "freshworks-chennai-marathon-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "matheran-ultra-2027": {
+  "checked": "2026-12-14",
+  "details": {
+   "elevationGainM": 2650
+  },
+  "from": "https://www.capitaltrails.in/trail-races-in-india/matheran-ultra"
+ },
+ "the-vagamon-ultrail-2027": {
+  "checked": "2026-12-14",
+  "details": {
+   "itraPoints": 1
+  },
+  "from": "https://www.vagamonultrail.in/faq"
+ },
+ "bgre-powai-run-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "ekal-run-kolkata-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "nainital-ultra-ultrawarrior-2027": {
+  "checked": "2026-12-14",
+  "details": {
+   "elevationGainM": 3080,
+   "cutoffs": [
+    {
+     "km": 30,
+     "hours": 6.0
+    },
+    {
+     "km": 50,
+     "hours": 10.0
+    }
+   ]
+  },
+  "from": "https://bookmyrace.in/events/copy-of-nainital-trail-ultra-ultrawarrior-2026"
+ },
+ "sbi-green-marathon-s7-jaipur-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "sbi-green-marathon-s7-trivandrum-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "climate-awareness-run-india-2027-kochi-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "empire-heritage-walk-run-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "healthon-half-marathon-dehradun-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "india-republic-half-marathon-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "sirmaur-ultra-run-2027": {
+  "checked": "2026-12-14",
+  "details": {
+   "elevationGainM": 1130
+  },
+  "from": "https://www.capitaltrails.in/trail-races-in-india/sirmaur-ultra-run"
+ },
+ "tata-mumbai-marathon-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "trunk-road-marathon-2-0-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "jumping-gorilla-mountain-ultra-running-championship-2027": {
+  "checked": "2026-12-14",
+  "details": {
+   "elevationGainM": 9855
+  },
+  "from": "https://www.capitaltrails.in/trail-races-in-india/burj---jumping-gorilla-championships"
+ },
+ "munnar-marathon-2027": {
+  "checked": "2026-12-14",
+  "details": {
+   "utmbIndex": "yes"
+  },
+  "from": "https://ultraracecalendar.com/calendar/all/ultras/india/"
+ },
+ "coorg-infinity-run-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "go-heritage-run-hampi-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "mit-wpu-aarohan-s-run-for-peace-marathon-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "red-stone-ultra-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "red-stone-ultra-2027-2": {
+  "checked": "2026-12-14",
+  "details": {
+   "elevationGainM": 743
+  },
+  "from": "https://www.capitaltrails.in/trail-races-in-india/red-stone-ultra"
+ },
+ "telangana-half-marathon-2k27-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "green-noida-half-marathon-2-0-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "hindustan-marathon-12th-edition-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "jawai-trail-run-2027": {
+  "checked": "2026-12-14",
   "details": {
    "elevationGainM": 213
   },
-  "from": "https://jawaitrailrun.com"
+  "from": "https://jawaitrailrun.com/"
+ },
+ "run2cure-marathon-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "sbi-green-marathon-s7-bengaluru-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "sbi-green-marathon-s7-pune-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "the-unity-ultra-run-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "the-fort-ultra-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "dentcare-muvattupuzha-marathon-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "dhanaulti-ultra-dehradun-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "hare-krishna-run-2027-2nd-edition-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "indian-navy-half-marathon-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "run-e-awadh-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "sbi-green-marathon-s7-ahmedabad-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "tata-electronics-guwahati-international-marathon-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "araku-ultra-2027": {
+  "checked": "2026-12-14",
+  "details": {
+   "courseCert": "AIMS"
+  },
+  "from": "https://kheldwar.com/event/araku-ultra"
+ },
+ "auroville-marathon-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "au-jaipur-marathon-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "federal-bank-kochi-marathon-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "healthon-half-marathon-meerut-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "mumbai-green-marathon-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "sbi-green-marathon-s7-delhi-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "times-internet-half-marathon-mumbai-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "accord-faridabad-half-marathon-5-o-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "iem-uem-kolkata-marathon-2027": {
+  "checked": "2026-12-14",
+  "details": {
+   "courseCert": "AIMS"
+  },
+  "from": "https://www.district.in/events/iem---uem-kolkata-marathon-2027-buy-tickets"
+ },
+ "sbi-green-marathon-s7-mumbai-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "pangong-frozen-lake-marathon-2027": {
+  "checked": "2026-12-14",
+  "details": {
+   "qualifiers": [
+    "boston"
+   ]
+  },
+  "from": "https://www.pangongfrozenlakemarathon.com/wp-content/uploads/2024/09/Pangongfrozenlake_SafetyGuidelines-.pdf"
+ },
+ "full-marathon-2027": {
+  "checked": "2026-12-14",
+  "details": {
+   "qualifiers": [
+    "boston"
+   ]
+  },
+  "from": "https://www.pangongfrozenlakemarathon.com/wp-content/uploads/2024/09/Pangongfrozenlake_SafetyGuidelines-.pdf"
+ },
+ "pangong-ice-ultra-2027": {
+  "checked": "2026-12-14",
+  "details": {
+   "qualifiers": [
+    "boston"
+   ]
+  },
+  "from": "https://www.pangongfrozenlakemarathon.com/wp-content/uploads/2024/09/Pangongfrozenlake_SafetyGuidelines-.pdf"
+ },
+ "amateaur-run-2027": {
+  "checked": "2026-12-14",
+  "details": {
+   "qualifiers": [
+    "boston"
+   ]
+  },
+  "from": "https://www.pangongfrozenlakemarathon.com/wp-content/uploads/2024/09/Pangongfrozenlake_SafetyGuidelines-.pdf"
+ },
+ "half-marathon-2027": {
+  "checked": "2026-12-14",
+  "details": {
+   "qualifiers": [
+    "boston"
+   ]
+  },
+  "from": "https://www.pangongfrozenlakemarathon.com/wp-content/uploads/2024/09/Pangongfrozenlake_SafetyGuidelines-.pdf"
+ },
+ "run-for-fun-2027": {
+  "checked": "2026-12-14",
+  "details": {
+   "qualifiers": [
+    "boston"
+   ]
+  },
+  "from": "https://www.pangongfrozenlakemarathon.com/wp-content/uploads/2024/09/Pangongfrozenlake_SafetyGuidelines-.pdf"
+ },
+ "dharak-2027": {
+  "checked": "2026-12-14",
+  "details": {
+   "elevationGainM": 3000,
+   "cutoffs": [
+    {
+     "km": null,
+     "hours": 1.5
+    },
+    {
+     "km": null,
+     "hours": 3.0
+    },
+    {
+     "km": null,
+     "hours": 8.0
+    }
+   ]
+  },
+  "from": "https://dharak.sarmang.com/chapters/dehradun-trails.php"
+ },
+ "jbg-aravalli-ultra-2027": {
+  "checked": "2026-12-14",
+  "details": {
+   "utmbIndex": "yes"
+  },
+  "from": "https://ultraracecalendar.com/calendar/all/ultras/india/"
+ },
+ "sbi-green-marathon-s7-chennai-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "international-women-s-day-run-mana-hyderabad-half-marathon-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "chase-delhi-half-marathon-2027": {
+  "checked": "2026-12-14",
+  "details": {
+   "cutoffs": [
+    {
+     "km": null,
+     "hours": 1.0
+    },
+    {
+     "km": null,
+     "hours": 3.0
+    }
+   ]
+  },
+  "from": "https://www.district.in/events/chase-delhi-half-marathon-2027-mar14-2027-buy-tickets"
+ },
+ "trail-races-of-india-2027": {
+  "checked": "2026-12-14",
+  "details": {
+   "elevationGainM": 450
+  },
+  "from": "https://www.capitaltrails.in/trail-races-in-india/panikot"
+ },
+ "velachery-women-s-day-run-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "western-ghats-running-foundation-2027": {
+  "checked": "2026-12-14",
+  "details": {
+   "elevationGainM": 850
+  },
+  "from": "https://www.wgrf.in/westernghtasultramarathon"
+ },
+ "ootyultra-powered-by-tea-board-india-2027": {
+  "checked": "2026-12-14",
+  "details": {
+   "cutoffs": [
+    {
+     "km": null,
+     "hours": 5.5
+    },
+    {
+     "km": null,
+     "hours": 9.5
+    },
+    {
+     "km": null,
+     "hours": 10.5
+    },
+    {
+     "km": null,
+     "hours": 12.0
+    }
+   ],
+   "elevationGainM": 2853
+  },
+  "from": "https://ootyultra.com/"
+ },
+ "race-day-info-box-5km-run-reporting-time-6-00-am-flag-off-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "world-women-s-day-run-namma-chennai-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "white-sand-ultra-2027-kutch-bhuj-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "times-internet-half-marathon-delhi-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "silk-route-ultra-trail-2027": {
+  "checked": "2026-12-14",
+  "details": {
+   "elevationGainM": 11240
+  },
+  "from": "https://www.capitaltrails.in/trail-races-in-india/silk-route-ultra-trail"
+ },
+ "the-silk-route-ultra-trail-2027": {
+  "checked": "2026-12-14",
+  "details": {
+   "elevationGainM": 6691,
+   "utmbIndex": "yes"
+  },
+  "from": "https://ultraracecalendar.com/events/3628/the-silk-route-ultra-trail/"
+ },
+ "dharak-nanda-sacred-trails-2027": {
+  "checked": "2026-12-14",
+  "details": {
+   "elevationGainM": 2670
+  },
+  "from": "https://www.capitaltrails.in/trail-races-in-india/dharak%3A-nanda-sacred-trails"
+ },
+ "the-buddha-trails-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "jbg-goechala-trail-ultra-2027": {
+  "checked": "2026-12-14",
+  "details": {
+   "utmbIndex": "yes"
+  },
+  "from": "https://ultraracecalendar.com/calendar/all/ultras/india/"
+ },
+ "deathman-the-mountain-trail-2027-2nd-edition-2027": {
+  "checked": "2026-12-14",
+  "details": {
+   "elevationGainM": 3048
+  },
+  "from": "https://bookmyrace.in/events/deathman-the-mountain-trail-2027-2nd-edition"
+ },
+ "goechala-trail-ultra-2027": {
+  "checked": "2026-12-14",
+  "details": {
+   "elevationGainM": 3700
+  },
+  "from": "https://www.capitaltrails.in/trail-races-in-india/goechala-trail-ultra"
+ },
+ "summit-run-sethan-dome-2027": {
+  "checked": "2026-12-14",
+  "details": {
+   "elevationGainM": 3562
+  },
+  "from": "https://www.capitaltrails.in/trail-races-in-india/summit-run-sethan-dome---hamta"
+ },
+ "trail-races-of-india-2027-2": {
+  "checked": "2026-12-14",
+  "details": {
+   "elevationGainM": 2180
+  },
+  "from": "https://www.capitaltrails.in/trail-races-in-india/hanumangarh-epic"
+ },
+ "patnitop-marathon-2027": {
+  "checked": "2026-12-14",
+  "details": {
+   "elevationGainM": 2000,
+   "utmbIndex": "yes"
+  },
+  "from": "https://ultraracecalendar.com/events/6256/patnitop-marathon/"
+ },
+ "bison-ultra-2027-2": {
+  "checked": "2026-12-14",
+  "details": {
+   "cutoffs": [
+    {
+     "km": 45,
+     "hours": 7.0
+    },
+    {
+     "km": 60,
+     "hours": 9.0
+    }
+   ],
+   "elevationGainM": 2100,
+   "itraPoints": 2
+  },
+  "from": "https://bisonultra.com/tandc.html"
+ },
+ "trail-races-of-india-2027-3": {
+  "checked": "2026-12-14",
+  "details": {
+   "elevationGainM": 5600
+  },
+  "from": "https://www.capitaltrails.in/trail-races-in-india/mana-pass-challenge"
+ },
+ "the-great-mawla-ghaati-ultra-2027": {
+  "checked": "2026-12-14",
+  "details": {
+   "elevationGainM": 9183
+  },
+  "from": "https://www.capitaltrails.in/trail-races-in-india/the-great-mawla-ghaati-ultra"
+ },
+ "ladakh-umling-la-challenge-2027": {
+  "checked": "2026-12-14",
+  "details": {
+   "elevationGainM": 5800
+  },
+  "from": "https://ladakhumlinglachallenge.sarmang.com/"
+ },
+ "race-policy-2027": {
+  "checked": "2026-12-14",
+  "details": {
+   "elevationGainM": 5800
+  },
+  "from": "https://ladakhumlinglachallenge.sarmang.com/race-policies.php"
+ },
+ "belagavi-monsoon-ultra-2027": {
+  "checked": "2026-12-14",
+  "details": {
+   "elevationGainM": 1000
+  },
+  "from": "https://www.capitaltrails.in/trail-races-in-india/belagavi-monsoon-ultra"
+ },
+ "trail-races-of-india-2027-4": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "trail-races-of-india-2027-5": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "bangalore-ultra-marathon-2027": {
+  "checked": "2026-12-14",
+  "details": {
+   "utmbIndex": "yes"
+  },
+  "from": "https://ultraracecalendar.com/calendar/all/ultras/india/"
+ },
+ "rajdari-monsoon-ultra-ultrawarrior-2027": {
+  "checked": "2026-12-14",
+  "details": {
+   "elevationGainM": 288,
+   "utmbIndex": "yes"
+  },
+  "from": "https://ultraracecalendar.com/events/7418/rajdari-monsoon-ultra-ultrawarrior/"
+ },
+ "deathman-the-jungle-run-chapter-02-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "la-ultra-2027": {
+  "checked": "2026-12-14",
+  "details": {
+   "cutoffs": [
+    {
+     "km": null,
+     "hours": 20.0
+    },
+    {
+     "km": null,
+     "hours": 48.0
+    },
+    {
+     "km": null,
+     "hours": 72.0
+    },
+    {
+     "km": null,
+     "hours": 126.0
+    }
+   ]
+  },
+  "from": "https://laultra.in/"
+ },
+ "silk-route-ultra-ladakh-s-extreme-high-altitude-race-2027": {
+  "checked": "2026-12-14",
+  "details": {
+   "elevationGainM": 5370,
+   "itraPoints": 5,
+   "courseCert": "AIMS"
+  },
+  "from": "https://ladakhmarathon.com/races/silk-route-ultra/"
+ },
+ "khardung-la-challenge-ladakh-s-toughest-marathon-2027": {
+  "checked": "2026-12-14",
+  "details": {
+   "elevationGainM": 5370,
+   "itraPoints": 5,
+   "courseCert": "AIMS"
+  },
+  "from": "https://ladakhmarathon.com/races/khardung-la-challenge/"
+ },
+ "mountain-trail-run-series-2027": {
+  "checked": "2026-12-14",
+  "details": {},
+  "from": null
+ },
+ "trail-races-of-india-2027-6": {
+  "checked": "2026-12-14",
+  "details": {
+   "elevationGainM": 1622
+  },
+  "from": "https://www.capitaltrails.in/trail-races-in-india/belagavi-hill-survival-challenge"
+ },
+ "trail-races-of-india-2027-7": {
+  "checked": "2026-12-14",
+  "details": {
+   "elevationGainM": 7398
+  },
+  "from": "https://www.capitaltrails.in/trail-races-in-india/himalayan-100-mile-stage-race"
+ },
+ "vayalada-trail-run-2027": {
+  "checked": "2026-12-14",
+  "details": {
+   "elevationGainM": 2825
+  },
+  "from": "https://www.capitaltrails.in/trail-races-in-india/vayalada-ultra-trail-run"
+ },
+ "mountain-trail-run-series-2027-2": {
+  "checked": "2026-12-14",
+  "details": {
+   "elevationGainM": 3421,
+   "cutoffs": [
+    {
+     "km": null,
+     "hours": 3.0
+    },
+    {
+     "km": null,
+     "hours": 6.0
+    },
+    {
+     "km": null,
+     "hours": 12.0
+    },
+    {
+     "km": null,
+     "hours": 18.0
+    }
+   ]
+  },
+  "from": "https://thejumpinggorilla.com/the-trimbak-ultra/"
+ },
+ "trimbak-ultra-2027": {
+  "checked": "2026-12-14",
+  "details": {
+   "elevationGainM": 3210
+  },
+  "from": "https://www.capitaltrails.in/trail-races-in-india/the-trimbak-ultra"
+ },
+ "trail-races-of-india-2027-8": {
+  "checked": "2026-12-14",
+  "details": {
+   "elevationGainM": 500
+  },
+  "from": "https://www.capitaltrails.in/trail-races-in-india/sohna"
  }
 }

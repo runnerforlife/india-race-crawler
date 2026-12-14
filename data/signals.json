@@ -1,5 +1,82 @@
 {
+ "accordfaridabadhalfmarathon5o": {
+  "editions": {
+   "2027": {
+    "announced": "2027-02-21",
+    "last": "2027-02-21",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://www.district.in/events/accord-faridabad-half-marathon-5o-feb20-2027-buy-tickets"
+  }
+ },
+ "amateaurrun": {
+  "editions": {
+   "2027": {
+    "announced": "2027-02-25",
+    "last": "2027-02-25",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://pangongfrozenlakemarathon.com/amateaur-run/",
+   "medical": [
+    "ambulance",
+    "medical support",
+    "medical team"
+   ]
+  }
+ },
+ "arakuultra": {
+  "editions": {
+   "2027": {
+    "announced": "2027-02-12",
+    "last": "2027-02-12",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://kheldwar.com/event/araku-ultra"
+  }
+ },
+ "aravalitrailsgurgaon": {
+  "editions": {
+   "2027": {
+    "announced": "2027-01-03",
+    "last": "2027-01-03",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://www.trailfemmes.com/event-details-registration/aravali-trails-gurgaon-1"
+  }
+ },
+ "athakultrastadiumrun": {
+  "editions": {
+   "2026": {
+    "announced": "2026-12-20",
+    "last": "2026-12-20",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://ultraracecalendar.com/events/5100/athak-ultra-stadium-run/"
+  }
+ },
  "aujaipurmarathon": {
+  "editions": {
+   "2027": {
+    "announced": "2027-02-14",
+    "last": "2027-02-14",
+    "lastSeen": "2026-12-14"
+   }
+  },
   "pages": {
    "checked": "2026-12-07",
    "credFrom": "https://www.au.bank.in/pdfs/press-release/2026/Press%20Release%20AU%20Jaipur%20Marathon%202026%20Over%201%20lakh%20runners%20take%20off%20with%20the%20flag-off%20by%20Chief%20Minister%20Bhajanlal%20Sharma.pdf",
@@ -10,6 +87,163 @@
     "medical teams",
     "ambulances"
    ]
+  }
+ },
+ "aurovillemarathon": {
+  "editions": {
+   "2027": {
+    "announced": "2027-02-13",
+    "last": "2027-02-13",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://www.aurovillemarathon.com/bibs-distribution/"
+  }
+ },
+ "bangaloreultramarathon": {
+  "editions": {
+   "2027": {
+    "announced": "2027-07-25",
+    "last": "2027-07-25",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://ultraracecalendar.com/events/6041/bangalore-ultra-marathon/"
+  }
+ },
+ "belagavimonsoonultra": {
+  "editions": {
+   "2027": {
+    "announced": "2027-07-11",
+    "last": "2027-07-11",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://www.capitaltrails.in/trail-races-in-india/belagavi-monsoon-ultra"
+  }
+ },
+ "bgrepowairun": {
+  "editions": {
+   "2027": {
+    "announced": "2027-01-10",
+    "last": "2027-01-10",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://www.district.in/events/bgre-powai-run-2027-buy-tickets",
+   "medical": [
+    "ambulance",
+    "medical support"
+   ]
+  }
+ },
+ "bhattiminesultra": {
+  "editions": {
+   "2027": {
+    "announced": "2027-03-07",
+    "last": "2027-03-07",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://www.trailfemmes.com/bhatti-mines-ultra-2027",
+   "medical": [
+    "medical support"
+   ],
+   "timing": "chip"
+  }
+ },
+ "birbillingultra": {
+  "editions": {
+   "2027": {
+    "announced": "2027-07-17",
+    "last": "2027-07-17",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://ultraracecalendar.com/events/7865/bir-billing-ultra/"
+  }
+ },
+ "bisonultra": {
+  "editions": {
+   "2027": {
+    "announced": "2027-03-21",
+    "last": "2027-06-05",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "editions": 9,
+   "from": "https://bisonultra.com/register.html"
+  }
+ },
+ "capitaltrailsraceseries": {
+  "editions": {
+   "2026": {
+    "announced": "2026-12-20",
+    "last": "2026-12-20",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://ultraracecalendar.com/events/5039/capitaltrails-race-series/"
+  }
+ },
+ "chasedelhihalfmarathon": {
+  "editions": {
+   "2027": {
+    "announced": "2027-03-14",
+    "last": "2027-03-14",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://www.district.in/events/chase-delhi-half-marathon-2027-mar14-2027-buy-tickets",
+   "medical": [
+    "medical assistance",
+    "physiotherapy support"
+   ]
+  }
+ },
+ "chennaitrailultra": {
+  "editions": {
+   "2027": {
+    "announced": "2027-09-05",
+    "last": "2027-09-05",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://ultraracecalendar.com/events/4124/chennai-trail-ultra/"
+  }
+ },
+ "climateawarenessrunindiakochi": {
+  "editions": {
+   "2027": {
+    "announced": "2027-01-17",
+    "last": "2027-01-17",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://www.district.in/events/climate-awareness-run-india-2027-kochi-jan16-2027-buy-tickets",
+   "timing": "chip"
   }
  },
  "cognizantnewdelhimarathon": {
@@ -72,7 +306,1047 @@
    ]
   }
  },
+ "coorginfinityrun": {
+  "editions": {
+   "2027": {
+    "announced": "2027-01-24",
+    "last": "2027-01-24",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://idovent.com/"
+  }
+ },
+ "deathmanthejunglerunchapter02": {
+  "editions": {
+   "2027": {
+    "announced": "2027-08-14",
+    "last": "2027-08-14",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://bookmyrace.in/events/deathman-the-jungle-run-125-km-rohtas",
+   "medical": [
+    "medical support"
+   ],
+   "timing": "chip"
+  }
+ },
+ "deathmanthemountaintrail": {
+  "editions": {
+   "2027": {
+    "announced": "2027-05-02",
+    "last": "2027-05-02",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "editions": 2,
+   "from": "https://bookmyrace.in/events/deathman-the-mountain-trail-2027-2nd-edition",
+   "medical": [
+    "medical support"
+   ],
+   "timing": "chip"
+  }
+ },
+ "deccanultra": {
+  "editions": {
+   "2027": {
+    "announced": "2027-01-24",
+    "last": "2027-01-24",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://www.capitaltrails.in/trail-races-in-india/deccan-ultra"
+  }
+ },
+ "dentcaremuvattupuzhamarathon": {
+  "editions": {
+   "2027": {
+    "announced": "2027-02-07",
+    "last": "2027-02-07",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://www.district.in/events/dentcare-muvattupuzha-marathon-2027-feb6-2027-buy-tickets",
+   "medical": [
+    "medical support"
+   ]
+  }
+ },
+ "dhanaultiultradehradun": {
+  "editions": {
+   "2027": {
+    "announced": "2027-02-07",
+    "last": "2027-02-07",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://bookmyrace.in/events/dhanaulti-ultra-dehradun-2027",
+   "medical": [
+    "medical support"
+   ],
+   "timing": "chip"
+  }
+ },
+ "dharak": {
+  "editions": {
+   "2027": {
+    "announced": "2027-02-28",
+    "last": "2027-02-28",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://dharak.sarmang.com/chapters/dehradun-trails.php",
+   "medical": [
+    "medical support"
+   ]
+  }
+ },
+ "dharaknandasacredtrails": {
+  "editions": {
+   "2027": {
+    "announced": "2027-04-11",
+    "last": "2027-04-11",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://www.capitaltrails.in/trail-races-in-india/dharak%3A-nanda-sacred-trails"
+  }
+ },
+ "ekalrunkolkata": {
+  "editions": {
+   "2027": {
+    "announced": "2027-01-10",
+    "last": "2027-01-10",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://bookmyrace.in/events/ekal-run-kolkata-2027",
+   "medical": [
+    "medical support"
+   ],
+   "timing": "chip"
+  }
+ },
+ "empireheritagewalkrun": {
+  "editions": {
+   "2027": {
+    "announced": "2027-01-17",
+    "last": "2027-01-17",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://www.district.in/events/empire-heritage-walk-run-pedal-2027-jan16-2027-buy-tickets",
+   "medical": [
+    "ambulance"
+   ]
+  }
+ },
+ "federalbankkochimarathon": {
+  "editions": {
+   "2027": {
+    "announced": "2027-02-14",
+    "last": "2027-02-14",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://www.district.in/events/federal-bank-kochi-marathon-2027-buy-tickets",
+   "medical": [
+    "ambulance",
+    "medical support"
+   ]
+  }
+ },
+ "freshworkschennaimarathon": {
+  "editions": {
+   "2027": {
+    "announced": "2027-01-03",
+    "last": "2027-01-03",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "editions": 15,
+   "firstYear": 2018,
+   "from": "https://bookmyrace.in/events/freshworks-chennai-marathon-2027",
+   "medical": [
+    "medical staff",
+    "medical support",
+    "medical team"
+   ],
+   "timing": "Race Result"
+  }
+ },
+ "fullmarathon": {
+  "editions": {
+   "2027": {
+    "announced": "2027-02-24",
+    "last": "2027-02-24",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://pangongfrozenlakemarathon.com/full-marathon/",
+   "medical": [
+    "ambulance",
+    "medical support",
+    "medical team"
+   ]
+  }
+ },
+ "godaepictrailmarathon": {
+  "editions": {
+   "2026": {
+    "announced": "2026-12-20",
+    "last": "2026-12-20",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://www.capitaltrails.in/trail-races-in-india/goda-epic-trail-marathon"
+  }
+ },
+ "goechalatrailultra": {
+  "editions": {
+   "2027": {
+    "announced": "2027-05-08",
+    "last": "2027-05-08",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://www.capitaltrails.in/trail-races-in-india/goechala-trail-ultra"
+  }
+ },
+ "goheritagerunhampi": {
+  "editions": {
+   "2027": {
+    "announced": "2027-01-24",
+    "last": "2027-01-24",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "editions": 9,
+   "firstYear": 2014,
+   "from": "https://www.goheritagerun.com/",
+   "medical": [
+    "medical support"
+   ],
+   "timing": "iFinish"
+  }
+ },
+ "greennoidahalfmarathon": {
+  "editions": {
+   "2027": {
+    "announced": "2027-01-31",
+    "last": "2027-01-31",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "editions": 2,
+   "from": "https://www.district.in/events/green-noida-half-marathon-20-oct9-2026-buy-tickets",
+   "medical": [
+    "physiotherapy support"
+   ]
+  }
+ },
+ "halfmarathon": {
+  "editions": {
+   "2027": {
+    "announced": "2027-02-25",
+    "last": "2027-02-25",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://pangongfrozenlakemarathon.com/half-marathon/",
+   "medical": [
+    "ambulance",
+    "medical support",
+    "medical team"
+   ]
+  }
+ },
+ "harekrishnarun": {
+  "editions": {
+   "2027": {
+    "announced": "2027-02-07",
+    "last": "2027-02-07",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "editions": 2,
+   "from": "https://www.district.in/events/hare-krishna-run-2027-2nd-edition-feb6-2027-buy-tickets"
+  }
+ },
+ "healthonhalfmarathondehradun": {
+  "editions": {
+   "2027": {
+    "announced": "2027-01-17",
+    "last": "2027-01-17",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://www.district.in/events/healthon-half-marathon-dehradun-jan10-2027-buy-tickets",
+   "medical": [
+    "ambulance",
+    "medical support"
+   ]
+  }
+ },
+ "healthonhalfmarathonmeerut": {
+  "editions": {
+   "2027": {
+    "announced": "2027-02-14",
+    "last": "2027-02-14",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://www.district.in/events/healthon-half-marathon-meerut-jan10-2027-buy-tickets",
+   "medical": [
+    "ambulance",
+    "medical support"
+   ]
+  }
+ },
+ "himalayanxtremetrailrunningfest": {
+  "editions": {
+   "2027": {
+    "announced": "2027-07-03",
+    "last": "2027-07-03",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://ultraracecalendar.com/events/6454/himalayan-xtreme-trail-running-fest/"
+  }
+ },
+ "hindustanmarathon": {
+  "editions": {
+   "2027": {
+    "announced": "2027-01-31",
+    "last": "2027-01-31",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "editions": 12,
+   "from": "https://bookmyrace.in/events/hindustan-marathon-12th-edition-2027",
+   "medical": [
+    "medical support"
+   ],
+   "timing": "chip"
+  }
+ },
+ "iemuemkolkatamarathon": {
+  "editions": {
+   "2027": {
+    "announced": "2027-02-21",
+    "last": "2027-02-21",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "editions": 10,
+   "from": "https://www.district.in/events/iem---uem-kolkata-marathon-2027-buy-tickets"
+  }
+ },
+ "indiannavyhalfmarathon": {
+  "editions": {
+   "2027": {
+    "announced": "2027-02-07",
+    "last": "2027-02-07",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://bookmyrace.in/events/indian-navy-half-marathon-2027",
+   "medical": [
+    "medical support"
+   ],
+   "timing": "chip"
+  }
+ },
+ "indiarepublichalfmarathon": {
+  "editions": {
+   "2027": {
+    "announced": "2027-01-17",
+    "last": "2027-01-17",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://www.district.in/events/india-republic-half-marathon-jan17-2027-buy-tickets",
+   "timing": "chip"
+  }
+ },
+ "internationalwomensdayrunmanahyderabadhalfmarathon": {
+  "editions": {
+   "2027": {
+    "announced": "2027-03-07",
+    "last": "2027-03-07",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://www.district.in/events/international-womens-day-run-mana-hyderabad-half-marathon-2027-mar6-2027-buy-tickets",
+   "medical": [
+    "medical support"
+   ],
+   "timing": "chip"
+  }
+ },
+ "jawaitrailrun": {
+  "editions": {
+   "2027": {
+    "announced": "2027-01-31",
+    "last": "2027-01-31",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://jawaitrailrun.com/"
+  }
+ },
+ "jbgaravalliultra": {
+  "editions": {
+   "2027": {
+    "announced": "2027-02-28",
+    "last": "2027-02-28",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://ultraracecalendar.com/events/10595/jbg-aravalli-ultra/"
+  }
+ },
+ "jbggoechalatrailultra": {
+  "editions": {
+   "2027": {
+    "announced": "2027-05-01",
+    "last": "2027-05-01",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://ultraracecalendar.com/events/6224/jbg-goechala-trail-ultra/"
+  }
+ },
+ "jumpinggorillamountainultrarunningchampionship": {
+  "editions": {
+   "2027": {
+    "announced": "2027-01-22",
+    "last": "2027-01-22",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://www.capitaltrails.in/trail-races-in-india/burj---jumping-gorilla-championships"
+  }
+ },
+ "kazirangatrailultra": {
+  "editions": {
+   "2026": {
+    "announced": "2026-12-27",
+    "last": "2026-12-27",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://www.capitaltrails.in/trail-races-in-india/kaziranga-trail-ultra"
+  }
+ },
+ "khardunglachallengeladakhstoughestmarathon": {
+  "editions": {
+   "2027": {
+    "announced": "2027-09-10",
+    "last": "2027-09-10",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://ladakhmarathon.com/races/khardung-la-challenge/",
+   "medical": [
+    "medical support"
+   ],
+   "timing": "Race Result"
+  }
+ },
+ "ladakhumlinglachallenge": {
+  "editions": {
+   "2027": {
+    "announced": "2027-07-10",
+    "last": "2027-07-10",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://ladakhumlinglachallenge.sarmang.com/",
+   "medical": [
+    "medical team"
+   ]
+  }
+ },
+ "laultra": {
+  "editions": {
+   "2027": {
+    "announced": "2027-08-23",
+    "last": "2027-08-23",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "firstYear": 2010,
+   "from": "https://laultra.in/"
+  }
+ },
+ "matheranultra": {
+  "editions": {
+   "2027": {
+    "announced": "2027-01-09",
+    "last": "2027-01-09",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://www.capitaltrails.in/trail-races-in-india/matheran-ultra"
+  }
+ },
+ "mitwpuaarohansrunforpeacemarathon": {
+  "editions": {
+   "2027": {
+    "announced": "2027-01-24",
+    "last": "2027-01-24",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://www.district.in/events/mitwpu-aarohans-run-for-peace-marathon-jan23-2027-buy-tickets"
+  }
+ },
+ "mountaintrailrunseries": {
+  "editions": {
+   "2027": {
+    "announced": "2027-09-18",
+    "last": "2027-11-27",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://thejumpinggorilla.com/satmal-fortline-ultra/"
+  }
+ },
+ "mukteshwarultrabyultrawarrior": {
+  "editions": {
+   "2027": {
+    "announced": "2027-04-11",
+    "last": "2027-04-11",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://ultraracecalendar.com/events/5873/mukteshwar-ultra-by-ultrawarrior/"
+  }
+ },
+ "mumbaigreenmarathon": {
+  "editions": {
+   "2027": {
+    "announced": "2027-02-14",
+    "last": "2027-02-14",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://www.district.in/events/mumbai-green-marathon-mar28-2026-buy-tickets",
+   "medical": [
+    "medical support"
+   ],
+   "timing": "chip"
+  }
+ },
+ "munnarmarathon": {
+  "editions": {
+   "2027": {
+    "announced": "2027-01-23",
+    "last": "2027-01-23",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://ultraracecalendar.com/events/3715/munnar-marathon/"
+  }
+ },
+ "nainitalultraultrawarrior": {
+  "editions": {
+   "2027": {
+    "announced": "2027-01-10",
+    "last": "2027-01-10",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "editions": 7,
+   "from": "https://bookmyrace.in/events/copy-of-nainital-trail-ultra-ultrawarrior-2026",
+   "medical": [
+    "medical support"
+   ],
+   "timing": "chip"
+  }
+ },
+ "ootyultrapoweredbyteaboardindia": {
+  "editions": {
+   "2027": {
+    "announced": "2027-03-21",
+    "last": "2027-03-21",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "editions": 10,
+   "from": "https://ootyultra.com/"
+  }
+ },
+ "pangongfrozenlakemarathon": {
+  "editions": {
+   "2027": {
+    "announced": "2027-02-22",
+    "last": "2027-02-22",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://pangongfrozenlakemarathon.com/"
+  }
+ },
+ "pangongiceultra": {
+  "editions": {
+   "2027": {
+    "announced": "2027-02-24",
+    "last": "2027-02-24",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://pangongfrozenlakemarathon.com/pangong-ice-ultra/",
+   "medical": [
+    "ambulance",
+    "medical support",
+    "medical team"
+   ]
+  }
+ },
+ "patnitopmarathon": {
+  "editions": {
+   "2027": {
+    "announced": "2027-05-30",
+    "last": "2027-05-30",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://ultraracecalendar.com/events/6256/patnitop-marathon/"
+  }
+ },
+ "racedayinfobox5kmrunreportingtime600amflagoff": {
+  "editions": {
+   "2027": {
+    "announced": "2027-03-21",
+    "last": "2027-03-21",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "editions": 1,
+   "from": "https://bookmyrace.in/events/lakshya-run-for-a-circular-1st-edition",
+   "medical": [
+    "medical support"
+   ],
+   "timing": "chip"
+  }
+ },
+ "racepolicy": {
+  "editions": {
+   "2027": {
+    "announced": "2027-07-10",
+    "last": "2027-07-10",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://ladakhumlinglachallenge.sarmang.com/race-policies.php",
+   "medical": [
+    "medical support",
+    "medical team"
+   ]
+  }
+ },
+ "rajdarimonsoonultraultrawarrior": {
+  "editions": {
+   "2027": {
+    "announced": "2027-08-01",
+    "last": "2027-08-01",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://ultraracecalendar.com/events/7418/rajdari-monsoon-ultra-ultrawarrior/"
+  }
+ },
+ "redstoneultra": {
+  "editions": {
+   "2027": {
+    "announced": "2027-01-24",
+    "last": "2027-01-24",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://konfhub.com/red-stone-ultra-2027"
+  }
+ },
+ "rotaryqueencityhalfmarathon": {
+  "editions": {
+   "2026": {
+    "announced": "2026-12-20",
+    "last": "2026-12-20",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://bookmyrace.in/events/rotary-queen-city-half-marathon-2026",
+   "medical": [
+    "medical support"
+   ],
+   "timing": "chip"
+  }
+ },
+ "run2curemarathon": {
+  "editions": {
+   "2027": {
+    "announced": "2027-01-31",
+    "last": "2027-01-31",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "editions": 6,
+   "from": "https://www.district.in/events/run2cure-marathon-2027-jan31-2027-buy-tickets",
+   "medical": [
+    "ambulance",
+    "medical support"
+   ]
+  }
+ },
+ "runeawadh": {
+  "editions": {
+   "2027": {
+    "announced": "2027-02-07",
+    "last": "2027-02-07",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://bookmyrace.in/events/run-the-spirit-of-awadh",
+   "medical": [
+    "ambulance",
+    "medical support"
+   ],
+   "timing": "chip"
+  }
+ },
+ "runforfun": {
+  "editions": {
+   "2027": {
+    "announced": "2027-02-25",
+    "last": "2027-02-25",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://pangongfrozenlakemarathon.com/run-for-fun/",
+   "medical": [
+    "ambulance",
+    "medical support",
+    "medical team"
+   ]
+  }
+ },
+ "sbigreenmarathonahmedabad": {
+  "editions": {
+   "2027": {
+    "announced": "2027-02-07",
+    "last": "2027-02-07",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "editions": 7,
+   "from": "https://www.district.in/events/sbi-green-marathon-s7--ahmedabad-buy-tickets"
+  }
+ },
+ "sbigreenmarathonbengaluru": {
+  "editions": {
+   "2027": {
+    "announced": "2027-01-31",
+    "last": "2027-01-31",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "editions": 7,
+   "from": "https://www.district.in/events/sbi-green-marathon-s7--bengaluru-buy-tickets"
+  }
+ },
+ "sbigreenmarathonchennai": {
+  "editions": {
+   "2027": {
+    "announced": "2027-02-28",
+    "last": "2027-02-28",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "editions": 7,
+   "from": "https://www.district.in/events/sbi-green-marathon-s7--chennai-buy-tickets"
+  }
+ },
+ "sbigreenmarathondelhi": {
+  "editions": {
+   "2027": {
+    "announced": "2027-02-14",
+    "last": "2027-02-14",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "editions": 7,
+   "from": "https://www.district.in/events/sbi-green-marathon-s7--delhi-buy-tickets"
+  }
+ },
+ "sbigreenmarathonhyderabad": {
+  "editions": {
+   "2026": {
+    "announced": "2026-12-20",
+    "last": "2026-12-20",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "editions": 7,
+   "from": "https://www.district.in/events/sbi-green-marathon-s7--hyderabad-buy-tickets"
+  }
+ },
+ "sbigreenmarathonjaipur": {
+  "editions": {
+   "2027": {
+    "announced": "2027-01-10",
+    "last": "2027-01-10",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "editions": 7,
+   "from": "https://www.district.in/events/sbi-green-marathon-s7--jaipur-buy-tickets"
+  }
+ },
+ "sbigreenmarathonmumbai": {
+  "editions": {
+   "2027": {
+    "announced": "2027-02-21",
+    "last": "2027-02-21",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "editions": 7,
+   "from": "https://www.district.in/events/sbi-green-marathon-s7--mumbai-buy-tickets"
+  }
+ },
+ "sbigreenmarathonpune": {
+  "editions": {
+   "2027": {
+    "announced": "2027-01-31",
+    "last": "2027-01-31",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "editions": 7,
+   "from": "https://www.district.in/events/sbi-green-marathon-s7--pune-buy-tickets"
+  }
+ },
+ "sbigreenmarathontrivandrum": {
+  "editions": {
+   "2027": {
+    "announced": "2027-01-10",
+    "last": "2027-01-10",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "editions": 7,
+   "from": "https://www.district.in/events/sbi-green-marathon-s7--trivandrum-buy-tickets"
+  }
+ },
+ "silkrouteultraladakhsextremehighaltituderace": {
+  "editions": {
+   "2027": {
+    "announced": "2027-09-09",
+    "last": "2027-09-09",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://ladakhmarathon.com/races/silk-route-ultra/",
+   "medical": [
+    "medical support"
+   ],
+   "timing": "Race Result"
+  }
+ },
+ "silkrouteultratrail": {
+  "editions": {
+   "2027": {
+    "announced": "2027-04-10",
+    "last": "2027-04-10",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://www.capitaltrails.in/trail-races-in-india/silk-route-ultra-trail"
+  }
+ },
+ "sirmaurultrarun": {
+  "editions": {
+   "2027": {
+    "announced": "2027-01-17",
+    "last": "2027-01-17",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://www.capitaltrails.in/trail-races-in-india/sirmaur-ultra-run"
+  }
+ },
+ "summitrunsethandome": {
+  "editions": {
+   "2027": {
+    "announced": "2027-05-29",
+    "last": "2027-05-29",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://www.capitaltrails.in/trail-races-in-india/summit-run-sethan-dome---hamta"
+  }
+ },
+ "tataelectronicsguwahatiinternationalmarathon": {
+  "editions": {
+   "2027": {
+    "announced": "2027-02-07",
+    "last": "2027-02-07",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://www.district.in/events/tata-electronics-guwahati-international-marathon-buy-tickets",
+   "medical": [
+    "medical support"
+   ]
+  }
+ },
  "tatamumbaimarathon": {
+  "editions": {
+   "2027": {
+    "announced": "2027-01-17",
+    "last": "2027-01-17",
+    "lastSeen": "2026-12-14"
+   }
+  },
   "pages": {
    "checked": "2026-12-07",
    "dated": "2026-01-08",
@@ -170,6 +1444,279 @@
      "u": "https://shuvankar.com/tata-steel-kolkata-ananda-run-2025/"
     }
    ]
+  }
+ },
+ "telanganahalfmarathon2k27": {
+  "editions": {
+   "2027": {
+    "announced": "2027-01-24",
+    "last": "2027-01-24",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "editions": 2,
+   "from": "https://www.district.in/events/telangana-half-marathon-2k27-jan23-2027-buy-tickets",
+   "medical": [
+    "medical support"
+   ]
+  }
+ },
+ "theborderjaisalmertolaungewala100miles100km50km": {
+  "editions": {
+   "2026": {
+    "announced": "2026-12-19",
+    "last": "2026-12-19",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://konfhub.com/the-border-2026"
+  }
+ },
+ "thebuddhatrails": {
+  "editions": {
+   "2027": {
+    "announced": "2027-04-25",
+    "last": "2027-04-25",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://konfhub.com/the-buddha-trails-2027"
+  }
+ },
+ "thefortultra": {
+  "editions": {
+   "2027": {
+    "announced": "2027-02-06",
+    "last": "2027-02-06",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://konfhub.com/thefortultra"
+  }
+ },
+ "thegreatmawlaghaatiultra": {
+  "editions": {
+   "2027": {
+    "announced": "2027-06-17",
+    "last": "2027-06-17",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://www.capitaltrails.in/trail-races-in-india/the-great-mawla-ghaati-ultra"
+  }
+ },
+ "thesilkrouteultratrail": {
+  "editions": {
+   "2027": {
+    "announced": "2027-04-10",
+    "last": "2027-04-10",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://ultraracecalendar.com/events/3628/the-silk-route-ultra-trail/"
+  }
+ },
+ "theunityultrarun": {
+  "editions": {
+   "2027": {
+    "announced": "2027-01-31",
+    "last": "2027-01-31",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://www.district.in/events/the-unity-ultra-run-jan31-2027-buy-tickets",
+   "medical": [
+    "ambulance",
+    "medical team"
+   ]
+  }
+ },
+ "thevagamonultrail": {
+  "editions": {
+   "2027": {
+    "announced": "2027-01-09",
+    "last": "2027-01-09",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "firstYear": 2014,
+   "from": "https://www.vagamonultrail.in/"
+  }
+ },
+ "timesinternethalfmarathondelhi": {
+  "editions": {
+   "2027": {
+    "announced": "2027-03-28",
+    "last": "2027-03-28",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://www.district.in/events/times-internet-half-marathon--delhi-buy-tickets"
+  }
+ },
+ "timesinternethalfmarathonmumbai": {
+  "editions": {
+   "2027": {
+    "announced": "2027-02-14",
+    "last": "2027-02-14",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://www.district.in/events/times-internet-half-marathon--mumbai-buy-tickets"
+  }
+ },
+ "trailracesofindia": {
+  "editions": {
+   "2026": {
+    "announced": "2026-12-25",
+    "last": "2026-12-25",
+    "lastSeen": "2026-12-14"
+   },
+   "2027": {
+    "announced": "2027-03-14",
+    "last": "2027-11-28",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "editions": 11,
+   "from": "https://www.capitaltrails.in/trail-races-in-india/himalayan-adventure-challenge"
+  }
+ },
+ "trimbakultra": {
+  "editions": {
+   "2027": {
+    "announced": "2027-11-27",
+    "last": "2027-11-27",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://www.capitaltrails.in/trail-races-in-india/the-trimbak-ultra"
+  }
+ },
+ "trunkroadmarathon": {
+  "editions": {
+   "2027": {
+    "announced": "2027-01-17",
+    "last": "2027-01-17",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "editions": 2,
+   "from": "https://www.district.in/events/trunk-road-marathon-20-jan16-2027-buy-tickets"
+  }
+ },
+ "tsw25k": {
+  "editions": {
+   "2026": {
+    "announced": "2026-12-20",
+    "last": "2026-12-20",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "editions": 11,
+   "firstYear": 2014,
+   "from": "https://tsw25k.impact360.org.in/"
+  }
+ },
+ "vayaladatrailrun": {
+  "editions": {
+   "2027": {
+    "announced": "2027-11-14",
+    "last": "2027-11-14",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://www.capitaltrails.in/trail-races-in-india/vayalada-ultra-trail-run"
+  }
+ },
+ "velacherywomensdayrun": {
+  "editions": {
+   "2027": {
+    "announced": "2027-03-14",
+    "last": "2027-03-14",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://www.district.in/events/velachery-womens-day-run-mar13-2027-buy-tickets",
+   "medical": [
+    "ambulance"
+   ]
+  }
+ },
+ "westernghatsrunningfoundation": {
+  "editions": {
+   "2027": {
+    "announced": "2027-03-20",
+    "last": "2027-03-20",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "editions": 2,
+   "from": "https://www.wgrf.in/westernghtasultramarathon",
+   "medical": [
+    "physiotherapy support"
+   ],
+   "timing": "chip"
+  }
+ },
+ "whitesandultrakutchbhuj": {
+  "editions": {
+   "2027": {
+    "announced": "2027-03-27",
+    "last": "2027-03-27",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://konfhub.com/white-sand-ultra-2027"
+  }
+ },
+ "worldwomensdayrunnammachennai": {
+  "editions": {
+   "2027": {
+    "announced": "2027-03-21",
+    "last": "2027-03-21",
+    "lastSeen": "2026-12-14"
+   }
+  },
+  "pages": {
+   "checked": "2026-12-14",
+   "from": "https://www.district.in/events/world-womens-day-run-namma-chennai-2027-mar20-2027-buy-tickets"
   }
  }
 }
