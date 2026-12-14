@@ -1,5 +1,5 @@
 {
- "_comment": "Annual races and their last edition, for expected next editions (crawler/expected.py). Seed list Dec 2026 from public calendars; dates are month-level hints, not confirmed. Add races that repeat yearly.",
+ "_comment": "Annual races and their last edition, for expected next editions (crawler/expected.py). Seed list Dec 2026 from a public calendar that proved unreliable (about 1 in 4 months wrong in a spot check), so an entry is used only once 'verified' names the source that confirms its last date: the race's own site, or two independent sources agreeing.",
  "races": [
   {
    "name": "Bhopal Half Marathon",
@@ -791,7 +791,7 @@
   },
   {
    "name": "Satara Hill Half Marathon",
-   "lastStart": "2026-05-17",
+   "lastStart": "2026-09-06",
    "city": "Satara",
    "state": "Maharashtra",
    "distancesKm": [
@@ -800,7 +800,8 @@
     21
    ],
    "url": "https://runsatara.com/",
-   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/",
+   "verified": "https://runsatara.com/ (race site: 'RACE DAY ON 6 SEPT. 2026')"
   },
   {
    "name": "Bir Running Festival",
@@ -1805,7 +1806,8 @@
     10,
     21
    ],
-   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/",
+   "verified": "https://www.hdsports.org/running/india-races-running-calendar"
   },
   {
    "name": "NMDC Hyderabad Marathon",
@@ -1818,7 +1820,8 @@
     21,
     42
    ],
-   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/",
+   "verified": "https://telanganatoday.com/hyderabad-city-marathon-2026-to-be-held-on-august-29-30"
   },
   {
    "name": "Felix Plaza Family Run",
@@ -2176,7 +2179,8 @@
     21,
     42
    ],
-   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/",
+   "verified": "https://www.hdsports.org/running/india-races-running-calendar + https://mybestruns.com/results/BengaluruMarathon"
   },
   {
    "name": "Dehradun Against Drugs 10K",
@@ -2334,7 +2338,8 @@
     42,
     51
    ],
-   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/",
+   "verified": "https://www.hdsports.org/running/india-races-running-calendar"
   },
   {
    "name": "Darjeeling Mountain Marathon",
@@ -2477,7 +2482,9 @@
     60,
     100
    ],
-   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/",
+   "verified": "https://thehellrace.com/?p=12002 (organiser: 'Race Dates: 10 – 11 October, 2026')",
+   "url": "https://thehellrace.com/"
   },
   {
    "name": "World Mental Health Day Run Bengaluru",
@@ -2575,7 +2582,8 @@
     21
    ],
    "url": "https://vedantadelhihalfmarathon.procam.in/",
-   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/",
+   "verified": "https://www.hdsports.org/running/india-races-running-calendar + race site 'as autumn draws to an end'"
   },
   {
    "name": "Visakhapatnam Marathon",
@@ -2701,14 +2709,15 @@
   },
   {
    "name": "Himalayan 100 Mile Stage Race",
-   "lastStart": "2026-10-29",
+   "lastStart": "2026-10-27",
    "city": "Darjeeling",
    "state": "West Bengal",
    "distancesKm": [
     100,
     160
    ],
-   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/",
+   "verified": "https://www.hdsports.org/running/india-races-running-calendar"
   },
   {
    "name": "Jawadhu Hills Ultra",
@@ -2910,7 +2919,7 @@
   },
   {
    "name": "The Coffee Trails",
-   "lastStart": "2026-11-09",
+   "lastStart": "2026-11-08",
    "city": "Coorg",
    "state": "Karnataka",
    "distancesKm": [
@@ -2918,7 +2927,8 @@
     35,
     65
    ],
-   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/",
+   "verified": "checked by hand 7 Dec 2026 (Grand Indian Trails)"
   },
   {
    "name": "Bigfoot Backyard Ultra Chandigarh",
@@ -2931,7 +2941,7 @@
   },
   {
    "name": "Adani Ahmedabad Marathon",
-   "lastStart": "2026-11-15",
+   "lastStart": "2026-11-29",
    "city": "Ahmedabad",
    "state": "Gujarat",
    "distancesKm": [
@@ -2940,7 +2950,8 @@
     21,
     42
    ],
-   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/",
+   "verified": "https://thenewsmill.com/2026/07/ahmedabad-marathon-to-hold-10th-edition-on-november-29/"
   },
   {
    "name": "Bison Marathon",
@@ -3079,7 +3090,7 @@
   },
   {
    "name": "Mysuru Marathon",
-   "lastStart": "2026-11-22",
+   "lastStart": "2026-12-13",
    "city": "Mysuru",
    "state": "Karnataka",
    "distancesKm": [
@@ -3089,7 +3100,8 @@
     42
    ],
    "url": "https://mysurumarathon.com/",
-   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/",
+   "verified": "https://mysurumarathon.com/ ('13th December 2026')"
   },
   {
    "name": "Rourkela Half Marathon",
@@ -3248,7 +3260,8 @@
     10,
     21.1
    ],
-   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/",
+   "verified": "https://www.hdsports.org/running/india-races-running-calendar"
   },
   {
    "name": "Brute Basar Run",

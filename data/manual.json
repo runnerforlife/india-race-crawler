@@ -851,7 +851,7 @@
  },
  {
   "name": "Mana Pass Challenge",
-  "start": "2027-06-10",
+  "start": "2027-05-16",
   "source": "manual",
   "url": "https://manapasschallenge.sarmang.com/",
   "organiser": "Sarmang Society",
@@ -868,15 +868,17 @@
   "regCloseBasis": "none",
   "regUrl": null,
   "priceFromInr": null,
-  "regStatus": "unknown",
+  "regStatus": "not_open",
   "perDistanceClose": [],
-  "sourceUrl": null,
+  "sourceUrl": "https://theprint.in/india/ukhand-cm-announces-100-mile-himalayan-ultra-run-from-mana-pass-to-auli-in-2027/3081132/",
   "sources": [
    "manual"
   ],
   "id": "mana-pass-2027",
   "thumb": null,
-  "thumbCredit": null
+  "thumbCredit": null,
+  "expected": true,
+  "dateNote": "Date not finalised: the organiser's site says 2027, date to be announced; Uttarakhand announced the Mana Pass to Auli run for May 2027 (theprint.in)"
  },
  {
   "name": "The Great Mawla Ghaati Ultra",
@@ -944,11 +946,11 @@
  },
  {
   "name": "Jumping Gorilla Mountain Trail National Championship",
-  "start": "2027-09-25",
+  "start": "2027-12-18",
   "source": "zenmountain",
   "url": "https://thejumpinggorilla.com/championship/",
   "organiser": "The Jumping Gorilla",
-  "end": "2027-09-26",
+  "end": "2027-12-19",
   "city": "Sahyadri, near Pune",
   "state": "Maharashtra",
   "terrain": "trail",
@@ -956,14 +958,14 @@
    50,
    100
   ],
-  "regClose": "2027-09-24",
+  "regClose": null,
   "regCloseConfirmed": false,
-  "regCloseBasis": "sale_end_after_race_day_capped",
+  "regCloseBasis": "none",
   "regUrl": "https://www.zenmountain.in/event/jumping-gorilla-mountain-trail-national-championship",
   "priceFromInr": 3000,
   "regStatus": "sold_out",
   "perDistanceClose": [],
-  "sourceUrl": null,
+  "sourceUrl": "https://thejumpinggorilla.com/championship/",
   "sources": [
    "zenmountain"
   ],
@@ -1734,5 +1736,59 @@
   "id": "thump-celebration-bengaluru-half-marathon-and-10k-2026",
   "thumb": null,
   "thumbCredit": null
+ },
+ {
+  "source": "manual",
+  "url": "https://ladakhmarathon.com/race-information/",
+  "organiser": "Ladakh Marathon (Rimo Expeditions)",
+  "city": "Leh",
+  "state": "Ladakh",
+  "terrain": "road",
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regStatus": "unknown",
+  "regUrl": "https://ladakhmarathon.com/",
+  "sourceUrl": "https://ladakhmarathon.com/race-information/",
+  "name": "Khardung La Challenge",
+  "start": "2027-09-10",
+  "distancesKm": [
+   72
+  ]
+ },
+ {
+  "source": "manual",
+  "url": "https://ladakhmarathon.com/race-information/",
+  "organiser": "Ladakh Marathon (Rimo Expeditions)",
+  "city": "Leh",
+  "state": "Ladakh",
+  "terrain": "road",
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regStatus": "unknown",
+  "regUrl": "https://ladakhmarathon.com/",
+  "sourceUrl": "https://ladakhmarathon.com/race-information/",
+  "name": "Silk Route Ultra",
+  "start": "2027-09-09",
+  "distancesKm": [
+   122
+  ]
+ },
+ {
+  "source": "manual",
+  "url": "https://ladakhmarathon.com/race-information/",
+  "organiser": "Ladakh Marathon (Rimo Expeditions)",
+  "city": "Leh",
+  "state": "Ladakh",
+  "terrain": "road",
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regStatus": "unknown",
+  "regUrl": "https://ladakhmarathon.com/",
+  "sourceUrl": "https://ladakhmarathon.com/race-information/",
+  "name": "Siachen Ultra",
+  "start": "2027-09-09",
+  "distancesKm": [
+   180
+  ]
  }
 ]

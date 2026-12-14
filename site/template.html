@@ -763,7 +763,7 @@ const DOW=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
 const loc=e=>[e.city,e.state].filter(Boolean).join(', ')||'Location to be announced';
 /* expected editions (e.expected): annual races whose next date isn't out yet, placed in last year's month */
 const TBA='Date not finalised';
-const lastHeld=e=>{const m=/last edition ([^)]+)\)/.exec(e.dateNote||'');return m?'Held '+m[1]+' last time':'Held in '+MONL[e.s.getMonth()]+' last year'};
+const lastHeld=e=>{const m=/last edition ([^)]+)\)/.exec(e.dateNote||'');return m?'Held '+m[1]+' last time':'Expected '+MONL[e.s.getMonth()]+' '+e.s.getFullYear()};
 const raceLink=e=>e.url?safeUrl(e.url):'https://www.google.com/search?q='+encodeURIComponent(e.name+' '+e.s.getFullYear()+' '+(e.city||''));
 const closeTxt=e=>e.st==='hot'?(e.left===0?'Closes today':'Closes in '+e.left+' day'+(e.left>1?'s':'')):e.est?'Open':'Open to '+fmt(e.close);
 const closeSub=e=>e.est?'Close date not published':'Entries close '+fmt(e.close);

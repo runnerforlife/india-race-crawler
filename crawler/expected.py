@@ -103,8 +103,11 @@ def expected_editions(known: list[dict], listed: list, today: str, horizon_days:
         if listed_match(r["name"], nxt, listed):
             continue
         month = MONTHS[nxt.month - 1]
+        url = r.get("url") or ""
+        if re.search(r"20\d\d|district\.in/events|zenmountain\.in/event|/e/|konfhub\.com/", url):
+            url = ""  # a page for last year's edition: the site shows a search link instead
         ev = Event(
-            name=r["name"], start=nxt.isoformat(), source="expected", url=r.get("url") or "",
+            name=r["name"], start=nxt.isoformat(), source="expected", url=url,
             city=title_case(r.get("city")), state=r.get("state") or find_state(r.get("city") or ""),
             terrain=r.get("terrain"), distancesKm=r.get("distancesKm") or [], organiser=r.get("organiser"),
             regStatus="not_open", expected=True, sourceUrl=r.get("evidence"),
