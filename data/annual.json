@@ -167,7 +167,7 @@
   },
   {
    "name": "Tsomgo Ultra",
-   "lastStart": "2026-03-09",
+   "lastStart": "2026-03-08",
    "city": "Gangtok",
    "state": "Sikkim",
    "distancesKm": [
@@ -176,7 +176,8 @@
     42,
     75
    ],
-   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/",
+   "verified": "India Today NE + News On Air"
   },
   {
    "name": "Anant Raj Runathon",
@@ -635,7 +636,7 @@
   },
   {
    "name": "IPA Neerathon Delhi",
-   "lastStart": "2026-04-18",
+   "lastStart": "2026-04-19",
    "city": "New Delhi",
    "state": "Delhi",
    "distancesKm": [
@@ -643,7 +644,8 @@
     10.5,
     21.1
    ],
-   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/",
+   "verified": "Lokmat Times + ThePrint (organiser release)"
   },
   {
    "name": "Delhi Marathon Women Empowerment Run",
@@ -1059,7 +1061,8 @@
     30,
     42
    ],
-   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/",
+   "verified": "Kheldwar listing (happeningnext) + seed"
   },
   {
    "name": "Pune Monsoon Stadium Run",
@@ -1258,7 +1261,8 @@
     10,
     21.1
    ],
-   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/",
+   "verified": "hexaware.com press release"
   },
   {
    "name": "Lakes Forest Trail Run",
@@ -1490,7 +1494,8 @@
    "distancesKm": [
     23
    ],
-   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/",
+   "verified": "Punekar News (organiser release) + seed"
   },
   {
    "name": "Himachal Heritage Run",
@@ -1676,7 +1681,8 @@
     10.5,
     21.1
    ],
-   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/",
+   "verified": "CityWoofer listing + seed"
   },
   {
    "name": "Fit India Bengaluru Run",
@@ -1735,7 +1741,8 @@
     10,
     21.1
    ],
-   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/",
+   "verified": "Coimbatore Junction + seed"
   },
   {
    "name": "Jotiba Dakkhan Hill Half Marathon",
@@ -2614,16 +2621,17 @@
    "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
   },
   {
-   "name": "Aizawl Marathon",
-   "lastStart": "2026-10-25",
+   "name": "Aizawl International Half Marathon",
+   "lastStart": "2026-02-14",
    "city": "Aizawl",
    "state": "Mizoram",
    "distancesKm": [
+    5,
     10,
-    21,
-    42
+    21.1
    ],
-   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/",
+   "verified": "News On Air + India Today NE (held 14 Feb 2026)"
   },
   {
    "name": "Kohima Autumn Run",
@@ -2705,7 +2713,9 @@
     21.1,
     42.2
    ],
-   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/",
+   "verified": "kashmirmarathon.jk.gov.in ('Third Edition ... 25th October 2026') + Dynamite News + IANS",
+   "url": "https://kashmirmarathon.jk.gov.in/"
   },
   {
    "name": "Himalayan 100 Mile Stage Race",
@@ -2729,7 +2739,9 @@
     50,
     85
    ],
-   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/",
+   "verified": "chennaitrailclub.in",
+   "url": "https://chennaitrailclub.in"
   },
   {
    "name": "Manali Marathon",
@@ -2757,7 +2769,7 @@
   },
   {
    "name": "Adi Kailash Parikrama Run",
-   "lastStart": "2026-11-01",
+   "lastStart": "2026-10-24",
    "city": "Gunji",
    "state": "Uttarakhand",
    "distancesKm": [
@@ -2767,7 +2779,8 @@
     42,
     60
    ],
-   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/",
+   "verified": "ThePrint + DD India"
   },
   {
    "name": "Winter Delhi Half Marathon",
@@ -2797,7 +2810,7 @@
   },
   {
    "name": "Khadakwasla Ultra",
-   "lastStart": "2026-11-01",
+   "lastStart": "2026-11-22",
    "city": "Pune",
    "state": "Maharashtra",
    "distancesKm": [
@@ -2807,7 +2820,9 @@
     75,
     100
    ],
-   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/",
+   "verified": "khadakwaslaultra.com",
+   "url": "https://khadakwaslaultra.com/"
   },
   {
    "name": "Hoysala Hustle",
@@ -3013,7 +3028,9 @@
     21,
     42
    ],
-   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/",
+   "verified": "trivandrummarathon.com + UNI",
+   "url": "https://trivandrummarathon.com"
   },
   {
    "name": "Lokmat MahaMarathon Kolhapur",
@@ -3079,14 +3096,16 @@
   },
   {
    "name": "Malnad Ultra",
-   "lastStart": "2026-11-22",
+   "lastStart": "2026-11-28",
    "city": "Mallanduru",
    "state": "Karnataka",
    "distancesKm": [
     50,
     100
    ],
-   "evidence": "https://fatmarathoner.com/india-marathon-calendar/"
+   "evidence": "https://fatmarathoner.com/india-marathon-calendar/",
+   "verified": "malnadultra.com + tracedetrail",
+   "url": "https://malnadultra.com"
   },
   {
    "name": "Mysuru Marathon",

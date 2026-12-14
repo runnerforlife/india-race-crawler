@@ -1790,5 +1790,24 @@
   "distancesKm": [
    180
   ]
+ },
+ {
+  "source": "manual",
+  "url": null,
+  "organiser": "Government of Mizoram",
+  "city": "Aizawl",
+  "state": "Mizoram",
+  "terrain": "road",
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regStatus": "unknown",
+  "sourceUrl": "https://www.newkerala.com/news/a/aizawl-international-half-marathon-targets-5000-runners-rs-379.htm",
+  "name": "Aizawl International Half Marathon",
+  "start": "2027-02-20",
+  "distancesKm": [
+   5,
+   10,
+   21.1
+  ]
  }
 ]
