@@ -1,33 +1,33 @@
 {
- "ranAt": "2026-12-14T17:40:37+00:00",
- "recordsFound": 154,
- "upcomingRaces": 116,
+ "ranAt": "2026-12-18T07:34:14+00:00",
+ "recordsFound": 157,
+ "upcomingRaces": 119,
  "withConfirmedRegClose": 28,
  "onMoreThanOneSource": 13,
  "perSource": {
   "zenmountain": 0,
-  "district": 35,
+  "district": 36,
   "bookmyrace": 12,
   "capitaltrails": 31,
   "ultraracecalendar": 20,
-  "organisers": 56
+  "organisers": 58
  },
  "secondsPerSource": {
   "zenmountain": 2,
   "district": 228,
   "bookmyrace": 36,
-  "capitaltrails": 160,
+  "capitaltrails": 204,
   "ultraracecalendar": 3,
-  "organisers": 789
+  "organisers": 881
  },
  "skipped": {
   "https://cdn.district.in/sitemap/event-detail-pages.xml": "disallowed by robots.txt",
-  "https://thehimalayanexpedition.in/": "disallowed by robots.txt",
   "https://thedeccanultra.com/": "disallowed by robots.txt",
   "https://media.konfhub.com/741e0283-7ecd-4f25-8f19-12346c4f484b/thumbnail/poster_thumbnail.png": "disallowed by robots.txt",
-  "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M60M597B5MZBPA95Z3YR3CCT.png": "disallowed by robots.txt",
   "https://static.wixstatic.com/media/d5d8e4_c076dc07ecf64e88a537d168a711764a~mv2.jpg/v1/fill/w_720,h_554,al_c,q_85/d5d8e4_c076dc07ecf64e88a537d168a711764a~mv2.jpg": "disallowed by robots.txt",
   "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M7PSN0AHXQV203ZS1X3GS1J0.png": "disallowed by robots.txt",
+  "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M6TC8SHC1GDGAST47TNH5DY1.jpg": "disallowed by robots.txt",
+  "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M9ZFYJYW6HSFB1NYT3410EA2.jpg": "disallowed by robots.txt",
   "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M60M2WMGRYH8MS29QSNNXXGQ.png": "disallowed by robots.txt",
   "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M60M0DYWRBP7PFYFNXDAJ9NZ.png": "disallowed by robots.txt",
   "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M6TFS1KBXT49EJW3DBHRT689.jpg": "disallowed by robots.txt",
@@ -129,25 +129,25 @@
   }
  ],
  "errorCount": 12,
- "reviewCandidates": 32,
- "knownAnnualRaces": 144,
+ "reviewCandidates": 33,
+ "knownAnnualRaces": 147,
  "thumbs": {
-  "made": 18,
-  "reused": 0,
+  "made": 2,
+  "reused": 18,
   "sharedSkipped": 6,
-  "withThumb": 18
+  "withThumb": 20
  },
  "details": {
-  "pagesRead": 108,
+  "pagesRead": 4,
   "elevationGainM": 45,
-  "cutoffs": 10,
+  "cutoffs": 12,
   "itraPoints": 4,
   "utmbIndex": 8,
   "qualifiers": 7,
   "courseCert": 5
  },
  "scores": {
-  "pagesRead": 103,
+  "pagesRead": 4,
   "redditSearches": 0,
   "resultsMatched": 0,
   "scored": 14,

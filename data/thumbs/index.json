@@ -19,10 +19,6 @@
   "image": "https://bookmyrace.in/event-assets/36/share?v=d0d3c50196180cb43e752cc647ba8779cb50f8d1",
   "credit": "https://bookmyrace.in/events/rotary-queen-city-half-marathon-2026"
  },
- "sbi-green-marathon-s7-hyderabad-2026": {
-  "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M60M597B5MZBPA95Z3YR3CCT.png",
-  "credit": "https://www.district.in/events/sbi-green-marathon-s7--hyderabad-buy-tickets"
- },
  "tsw25k-2026": {
   "image": null,
   "credit": null
@@ -462,5 +458,21 @@
  "trail-races-of-india-2027-8": {
   "image": "https://static.wixstatic.com/media/18edb7_5363fdfe969c46ca9af6bdf14a881bb9~mv2.jpg/v1/fit/w_2500,h_1330,al_c/18edb7_5363fdfe969c46ca9af6bdf14a881bb9~mv2.jpg",
   "credit": "https://www.capitaltrails.in/trail-races-in-india/sohna"
+ },
+ "i-run-goa-marathon-2027": {
+  "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M6TC8SHC1GDGAST47TNH5DY1.jpg",
+  "credit": "https://www.district.in/events/irun-goa-marathon-2027-jan9-2027-buy-tickets"
+ },
+ "kids-parents-run-indore-first-ever-miniathon-2027": {
+  "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M9ZFYJYW6HSFB1NYT3410EA2.jpg",
+  "credit": "https://www.district.in/events/kids-parents-run-indore-first-ever-miniathon-jan10-2027-buy-tickets"
+ },
+ "schedule-2027": {
+  "image": "https://thehimalayanexpedition.in/wp-content/uploads/2023/05/Ultra-run-schedule-1.jpg",
+  "credit": "https://thehimalayanexpedition.in/schedule"
+ },
+ "adventure-treks-trail-runs-in-himachal-pradesh-2027": {
+  "image": "https://thehimalayanexpedition.in/wp-content/uploads/2022/03/THE-adventure-category.jpg",
+  "credit": "https://thehimalayanexpedition.in/"
  }
 }

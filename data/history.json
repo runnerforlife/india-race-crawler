@@ -540,6 +540,20 @@
   "evidence": "https://bookmyrace.in/events/copy-of-nainital-trail-ultra-ultrawarrior-2026"
  },
  {
+  "name": "Kids & Parents Run - Indore First Ever Miniathon",
+  "lastStart": "2027-01-10",
+  "city": "Indore",
+  "state": "Madhya Pradesh",
+  "terrain": "road",
+  "distancesKm": [
+   1,
+   2
+  ],
+  "url": "https://www.district.in/events/kids-parents-run-indore-first-ever-miniathon-jan10-2027-buy-tickets",
+  "organiser": "AYUSHI khandelwal",
+  "evidence": "https://www.district.in/events/kids-parents-run-indore-first-ever-miniathon-jan10-2027-buy-tickets"
+ },
+ {
   "name": "Tata Mumbai Marathon",
   "lastStart": "2027-01-17",
   "city": "Mumbai",
@@ -1616,6 +1630,22 @@
   "evidence": "https://www.zenmountain.in/event/the-ultra-beast"
  },
  {
+  "name": "Schedule",
+  "lastStart": "2027-04-09",
+  "city": null,
+  "state": null,
+  "terrain": "trail",
+  "distancesKm": [
+   13,
+   30,
+   55,
+   100
+  ],
+  "url": "https://thehimalayanexpedition.in/schedule",
+  "organiser": null,
+  "evidence": "https://thehimalayanexpedition.in/schedule"
+ },
+ {
   "name": "Silk Route Ultra Trail",
   "lastStart": "2027-04-10",
   "city": "Narkanda",
@@ -1641,6 +1671,23 @@
   "url": "https://ultraracecalendar.com/events/3628/the-silk-route-ultra-trail/",
   "organiser": null,
   "evidence": "https://ultraracecalendar.com/calendar/all/ultras/india/"
+ },
+ {
+  "name": "Adventure Treks & Trail Runs in Himachal Pradesh",
+  "lastStart": "2027-04-10",
+  "city": null,
+  "state": "Himachal Pradesh",
+  "terrain": "trail",
+  "distancesKm": [
+   15,
+   26.5,
+   33,
+   55,
+   100
+  ],
+  "url": "https://thehimalayanexpedition.in/",
+  "organiser": null,
+  "evidence": "https://thehimalayanexpedition.in/"
  },
  {
   "name": "DHARAK: Nanda Sacred Trails",

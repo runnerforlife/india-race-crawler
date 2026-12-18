@@ -63,7 +63,7 @@
   "detailsFrom": "https://ultraracecalendar.com/events/5100/athak-ultra-stadium-run/",
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "credentials": {
      "f": 0.4,
@@ -179,7 +179,7 @@
   "thumbCredit": "https://bookmyrace.in/events/rotary-queen-city-half-marathon-2026",
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "credentials": {
      "f": 0.6,
@@ -192,70 +192,6 @@
       {
        "t": "Medical cover stated: medical support",
        "u": "https://bookmyrace.in/events/rotary-queen-city-half-marathon-2026",
-       "d": "2026-12-14"
-      }
-     ]
-    }
-   }
-  },
-  "expected": false,
-  "dateNote": null
- },
- {
-  "name": "SBI Green Marathon S7 | Hyderabad",
-  "start": "2026-12-20",
-  "source": "district",
-  "url": "https://www.district.in/events/sbi-green-marathon-s7--hyderabad-buy-tickets",
-  "organiser": "Entertainment Network India Limited - Radio Mirchi (Mumbai)",
-  "end": null,
-  "city": "Hyderabad",
-  "state": "Telangana",
-  "terrain": "road",
-  "distancesKm": [
-   5,
-   10,
-   21.1
-  ],
-  "regClose": "2026-12-19",
-  "regCloseConfirmed": false,
-  "regCloseBasis": "sale_end_after_race_day_capped",
-  "regUrl": "https://www.district.in/events/sbi-green-marathon-s7--hyderabad-buy-tickets",
-  "priceFromInr": 1062.0,
-  "regStatus": "open",
-  "perDistanceClose": [
-   {
-    "name": "Half Marathon",
-    "saleEnd": "2026-12-20",
-    "priceInr": 1770
-   },
-   {
-    "name": "5K Marathon",
-    "saleEnd": "2026-12-20",
-    "priceInr": 1062
-   },
-   {
-    "name": "10K Marathon",
-    "saleEnd": "2026-12-20",
-    "priceInr": 1416
-   }
-  ],
-  "sourceUrl": "https://www.district.in/events/sbi-green-marathon-s7--hyderabad-buy-tickets",
-  "sources": [
-   "district"
-  ],
-  "id": "sbi-green-marathon-s7-hyderabad-2026",
-  "thumb": null,
-  "thumbCredit": null,
-  "score": {
-   "v": null,
-   "checked": "2026-12-14",
-   "groups": {
-    "record": {
-     "f": 0.85,
-     "items": [
-      {
-       "t": "7th edition",
-       "u": "https://www.district.in/events/sbi-green-marathon-s7--hyderabad-buy-tickets",
        "d": "2026-12-14"
       }
      ]
@@ -297,7 +233,7 @@
   "thumbCredit": null,
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "record": {
      "f": 1.0,
@@ -341,7 +277,7 @@
   "thumbCredit": null,
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "record": {
      "f": 1.0,
@@ -468,7 +404,7 @@
   "detailsFrom": "https://thechennaimarathon.com/",
   "score": {
    "v": 100,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "record": {
      "f": 1.0,
@@ -571,7 +507,7 @@
   "detailsFrom": "https://www.capitaltrails.in/trail-races-in-india/vagamon-ultrail",
   "score": {
    "v": 76,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "record": {
      "f": 1.0,
@@ -638,7 +574,7 @@
   "thumbCredit": null,
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "credentials": {
      "f": 0.3,
@@ -693,7 +629,7 @@
   "thumbCredit": "https://bookmyrace.in/events/ekal-run-kolkata-2027",
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "credentials": {
      "f": 0.6,
@@ -712,6 +648,139 @@
     }
    }
   },
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "I-Run Goa Marathon",
+  "start": "2027-01-10",
+  "source": "district",
+  "url": "https://www.district.in/events/irun-goa-marathon-2027-jan9-2027-buy-tickets",
+  "organiser": "IRUNGOA MARATHON WELFARE FOUNDATION",
+  "end": null,
+  "city": "Taleigao",
+  "state": "Goa",
+  "terrain": "road",
+  "distancesKm": [
+   2,
+   5,
+   10,
+   21,
+   32
+  ],
+  "regClose": "2027-01-09",
+  "regCloseConfirmed": false,
+  "regCloseBasis": "sale_end_after_race_day_capped",
+  "regUrl": "https://www.district.in/events/irun-goa-marathon-2027-jan9-2027-buy-tickets",
+  "priceFromInr": 799.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "32K Run | Timed Entry Pass",
+    "saleEnd": "2027-01-09",
+    "priceInr": 2200
+   },
+   {
+    "name": "10K Run | Timed Entry Pass",
+    "saleEnd": "2027-01-09",
+    "priceInr": 1600
+   },
+   {
+    "name": "5K Run | Timed Entry Pass",
+    "saleEnd": "2027-01-09",
+    "priceInr": 1350
+   },
+   {
+    "name": "5K Fun Run | Non-Timed Entry Pass",
+    "saleEnd": "2027-01-09",
+    "priceInr": 999
+   },
+   {
+    "name": "I-Run & Rave | 5K Entry Pass",
+    "saleEnd": "2027-01-09",
+    "priceInr": 999
+   },
+   {
+    "name": "2K Run | Entry Pass",
+    "saleEnd": "2027-01-09",
+    "priceInr": 799
+   },
+   {
+    "name": "21K Run |  Timed Entry Pass",
+    "saleEnd": "2027-01-10",
+    "priceInr": 1900
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/irun-goa-marathon-2027-jan9-2027-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "i-run-goa-marathon-2027",
+  "thumb": null,
+  "thumbCredit": null,
+  "score": {
+   "v": null,
+   "checked": "2026-12-18",
+   "groups": {
+    "record": {
+     "f": 0.9,
+     "items": [
+      {
+       "t": "8th edition",
+       "u": "https://www.district.in/events/irun-goa-marathon-2027-jan9-2027-buy-tickets",
+       "d": "2026-12-18"
+      }
+     ]
+    }
+   }
+  },
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Kids & Parents Run - Indore First Ever Miniathon",
+  "start": "2027-01-10",
+  "source": "district",
+  "url": "https://www.district.in/events/kids-parents-run-indore-first-ever-miniathon-jan10-2027-buy-tickets",
+  "organiser": "AYUSHI khandelwal",
+  "end": null,
+  "city": "Indore",
+  "state": "Madhya Pradesh",
+  "terrain": "road",
+  "distancesKm": [
+   1,
+   2
+  ],
+  "regClose": "2027-01-09",
+  "regCloseConfirmed": false,
+  "regCloseBasis": "sale_end_after_race_day_capped",
+  "regUrl": "https://www.district.in/events/kids-parents-run-indore-first-ever-miniathon-jan10-2027-buy-tickets",
+  "priceFromInr": 299.0,
+  "regStatus": "open",
+  "perDistanceClose": [
+   {
+    "name": "Early Bird || Kid pass | 1KM/2KM",
+    "saleEnd": "2027-01-10",
+    "priceInr": 299
+   },
+   {
+    "name": "Early Bird || Adult pass | 1KM/2KM",
+    "saleEnd": "2027-01-10",
+    "priceInr": 299
+   },
+   {
+    "name": "Early Bird || Crawl and Fun Run 8 month to 3 year",
+    "saleEnd": "2027-01-10",
+    "priceInr": 299
+   }
+  ],
+  "sourceUrl": "https://www.district.in/events/kids-parents-run-indore-first-ever-miniathon-jan10-2027-buy-tickets",
+  "sources": [
+   "district"
+  ],
+  "id": "kids-parents-run-indore-first-ever-miniathon-2027",
+  "thumb": null,
+  "thumbCredit": null,
   "expected": false,
   "dateNote": null
  },
@@ -774,7 +843,7 @@
   "detailsFrom": "https://bookmyrace.in/events/copy-of-nainital-trail-ultra-ultrawarrior-2026",
   "score": {
    "v": 75,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "record": {
      "f": 0.85,
@@ -853,7 +922,7 @@
   "thumbCredit": null,
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "record": {
      "f": 0.85,
@@ -917,7 +986,7 @@
   "thumbCredit": null,
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "record": {
      "f": 0.85,
@@ -981,7 +1050,7 @@
   "thumbCredit": null,
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "credentials": {
      "f": 0.3,
@@ -1056,7 +1125,7 @@
   "thumbCredit": null,
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "credentials": {
      "f": 0.3,
@@ -1126,7 +1195,7 @@
   "thumbCredit": null,
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "credentials": {
      "f": 0.3,
@@ -1196,7 +1265,7 @@
   "thumbCredit": null,
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "credentials": {
      "f": 0.3,
@@ -1283,7 +1352,7 @@
   "thumbCredit": "https://bookmyrace.in/events/tata-mumbai-marathon-2027",
   "score": {
    "v": 72,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "record": {
      "f": 1.0,
@@ -1408,7 +1477,7 @@
   "thumbCredit": null,
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "record": {
      "f": 0.3,
@@ -1489,7 +1558,7 @@
   "detailsFrom": "https://ultraracecalendar.com/calendar/all/ultras/india/",
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "credentials": {
      "f": 0.4,
@@ -1625,7 +1694,7 @@
   "thumbCredit": null,
   "score": {
    "v": 81,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "record": {
      "f": 0.95,
@@ -1813,7 +1882,7 @@
   "thumbCredit": null,
   "score": {
    "v": 30,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "record": {
      "f": 0.3,
@@ -1893,7 +1962,7 @@
   "thumbCredit": null,
   "score": {
    "v": 30,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "record": {
      "f": 0.3,
@@ -1957,7 +2026,7 @@
   "thumbCredit": "https://bookmyrace.in/events/hindustan-marathon-12th-edition-2027",
   "score": {
    "v": 84,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "record": {
      "f": 1.0,
@@ -2080,7 +2149,7 @@
   "thumbCredit": null,
   "score": {
    "v": 59,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "record": {
      "f": 0.78,
@@ -2154,7 +2223,7 @@
   "thumbCredit": null,
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "record": {
      "f": 0.85,
@@ -2218,7 +2287,7 @@
   "thumbCredit": null,
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "record": {
      "f": 0.85,
@@ -2292,7 +2361,7 @@
   "thumbCredit": null,
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "credentials": {
      "f": 0.3,
@@ -2372,7 +2441,7 @@
   "thumbCredit": null,
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "credentials": {
      "f": 0.3,
@@ -2442,7 +2511,7 @@
   "thumbCredit": "https://bookmyrace.in/events/dhanaulti-ultra-dehradun-2027",
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "credentials": {
      "f": 0.6,
@@ -2516,7 +2585,7 @@
   "thumbCredit": null,
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "record": {
      "f": 0.3,
@@ -2568,7 +2637,7 @@
   "thumbCredit": null,
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "credentials": {
      "f": 0.6,
@@ -2637,7 +2706,7 @@
   "thumbCredit": "https://bookmyrace.in/events/run-the-spirit-of-awadh",
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "credentials": {
      "f": 0.6,
@@ -2706,7 +2775,7 @@
   "thumbCredit": null,
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "record": {
      "f": 0.85,
@@ -2745,33 +2814,33 @@
   "regCloseConfirmed": false,
   "regCloseBasis": "sale_end_after_race_day_capped",
   "regUrl": "https://www.district.in/events/tata-electronics-guwahati-international-marathon-buy-tickets",
-  "priceFromInr": 708.0,
+  "priceFromInr": 802.0,
   "regStatus": "open",
   "perDistanceClose": [
    {
-    "name": "Phase 4 | Tata Electronics Silicon Run - 42km",
+    "name": "Phase 5 | Tata Electronics Silicon Run - 42km",
     "saleEnd": "2027-02-07",
-    "priceInr": 2007
+    "priceInr": 2323
    },
    {
-    "name": "Phase 4 | TOPCEM Mazboot Run - 21 Km",
+    "name": "Phase 5 | TOPCEM Mazboot Run - 21 Km",
+    "saleEnd": "2027-02-07",
+    "priceInr": 1747
+   },
+   {
+    "name": "Phase 5 | 10 KM Run",
     "saleEnd": "2027-02-07",
     "priceInr": 1510
    },
    {
-    "name": "Phase 4 | 10 KM Run",
+    "name": "Phase 5 |Tata Electronics Circuit Run - 5km",
     "saleEnd": "2027-02-07",
-    "priceInr": 1298
+    "priceInr": 1156
    },
    {
-    "name": "Phase 4 |Tata Electronics Circuit Run - 5km",
+    "name": "Phase 5 | 1.5 KM  Run",
     "saleEnd": "2027-02-07",
-    "priceInr": 991
-   },
-   {
-    "name": "Phase 4 | 1.5 KM  Run",
-    "saleEnd": "2027-02-07",
-    "priceInr": 708
+    "priceInr": 802
    },
    {
     "name": "Marathon (For international participants)",
@@ -2798,7 +2867,7 @@
   "thumbCredit": null,
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "credentials": {
      "f": 0.3,
@@ -2851,7 +2920,7 @@
   "detailsFrom": "https://kheldwar.com/event/araku-ultra",
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "credentials": {
      "f": 0.4,
@@ -2973,7 +3042,7 @@
   "thumbCredit": null,
   "score": {
    "v": 72,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "record": {
      "f": 1.0,
@@ -3053,7 +3122,7 @@
   "thumbCredit": null,
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "credentials": {
      "f": 0.3,
@@ -3123,7 +3192,7 @@
   "thumbCredit": null,
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "credentials": {
      "f": 0.3,
@@ -3187,7 +3256,7 @@
   "thumbCredit": null,
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "credentials": {
      "f": 0.6,
@@ -3256,7 +3325,7 @@
   "thumbCredit": null,
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "record": {
      "f": 0.85,
@@ -3450,7 +3519,7 @@
   "detailsFrom": "https://www.district.in/events/iem---uem-kolkata-marathon-2027-buy-tickets",
   "score": {
    "v": 76,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "record": {
      "f": 1.0,
@@ -3523,7 +3592,7 @@
   "thumbCredit": null,
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "record": {
      "f": 0.85,
@@ -3613,7 +3682,7 @@
   "detailsFrom": "https://www.pangongfrozenlakemarathon.com/wp-content/uploads/2024/09/Pangongfrozenlake_SafetyGuidelines-.pdf",
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "credentials": {
      "f": 0.3,
@@ -3666,7 +3735,7 @@
   "detailsFrom": "https://www.pangongfrozenlakemarathon.com/wp-content/uploads/2024/09/Pangongfrozenlake_SafetyGuidelines-.pdf",
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "credentials": {
      "f": 0.3,
@@ -3719,7 +3788,7 @@
   "detailsFrom": "https://www.pangongfrozenlakemarathon.com/wp-content/uploads/2024/09/Pangongfrozenlake_SafetyGuidelines-.pdf",
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "credentials": {
      "f": 0.3,
@@ -3772,7 +3841,7 @@
   "detailsFrom": "https://www.pangongfrozenlakemarathon.com/wp-content/uploads/2024/09/Pangongfrozenlake_SafetyGuidelines-.pdf",
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "credentials": {
      "f": 0.3,
@@ -3824,7 +3893,7 @@
   "detailsFrom": "https://www.pangongfrozenlakemarathon.com/wp-content/uploads/2024/09/Pangongfrozenlake_SafetyGuidelines-.pdf",
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "credentials": {
      "f": 0.3,
@@ -3889,7 +3958,7 @@
   "detailsFrom": "https://dharak.sarmang.com/chapters/dehradun-trails.php",
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "credentials": {
      "f": 0.3,
@@ -3935,7 +4004,7 @@
   "detailsFrom": "https://ultraracecalendar.com/calendar/all/ultras/india/",
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "credentials": {
      "f": 0.4,
@@ -3998,7 +4067,7 @@
   "thumbCredit": null,
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "record": {
      "f": 0.85,
@@ -4066,7 +4135,7 @@
   "detailsFrom": "https://www.trailfemmes.com/bhatti-mines-ultra-2027",
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "credentials": {
      "f": 0.6,
@@ -4141,7 +4210,7 @@
   "thumbCredit": null,
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "credentials": {
      "f": 0.6,
@@ -4227,7 +4296,7 @@
   "detailsFrom": "https://www.district.in/events/chase-delhi-half-marathon-2027-mar14-2027-buy-tickets",
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "credentials": {
      "f": 0.3,
@@ -4276,7 +4345,7 @@
   "detailsFrom": "https://www.capitaltrails.in/trail-races-in-india/panikot",
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "record": {
      "f": 1.0,
@@ -4289,7 +4358,7 @@
       {
        "t": "2026 edition ran on its announced date, 25 Dec 2026",
        "u": "https://www.capitaltrails.in/trail-races-in-india/panikot",
-       "d": "2026-12-14"
+       "d": "2026-12-18"
       }
      ]
     }
@@ -4370,7 +4439,7 @@
   "thumbCredit": null,
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "credentials": {
      "f": 0.3,
@@ -4421,7 +4490,7 @@
   "detailsFrom": "https://www.wgrf.in/westernghtasultramarathon",
   "score": {
    "v": 42,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "record": {
      "f": 0.3,
@@ -4487,7 +4556,7 @@
   "detailsFrom": "https://bisonultra.com",
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "record": {
      "f": 0.95,
@@ -4559,7 +4628,7 @@
   "detailsFrom": "https://ootyultra.com/",
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "record": {
      "f": 1.0,
@@ -4606,7 +4675,7 @@
   "thumbCredit": "https://bookmyrace.in/events/lakshya-run-for-a-circular-1st-edition",
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "record": {
      "f": null,
@@ -4800,6 +4869,111 @@
   "dateNote": null
  },
  {
+  "name": "Schedule",
+  "start": "2027-04-09",
+  "source": "organiser:thehimalayanexpedition.in",
+  "url": "https://thehimalayanexpedition.in/schedule",
+  "organiser": null,
+  "end": null,
+  "city": null,
+  "state": null,
+  "terrain": "trail",
+  "distancesKm": [
+   13,
+   30,
+   55,
+   100
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://thehimalayanexpedition.in/schedule",
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://thehimalayanexpedition.in/schedule",
+  "sources": [
+   "organiser:thehimalayanexpedition.in"
+  ],
+  "id": "schedule-2027",
+  "thumb": "thumbs/schedule-2027.webp",
+  "thumbCredit": "https://thehimalayanexpedition.in/schedule",
+  "cutoffs": [
+   {
+    "km": null,
+    "hours": 4.5
+   },
+   {
+    "km": null,
+    "hours": 7.0
+   },
+   {
+    "km": null,
+    "hours": 12.0
+   },
+   {
+    "km": null,
+    "hours": 26.0
+   }
+  ],
+  "detailsFrom": "https://thehimalayanexpedition.in/the-silk-route-ultra-trail/",
+  "expected": false,
+  "dateNote": null
+ },
+ {
+  "name": "Adventure Treks & Trail Runs in Himachal Pradesh",
+  "start": "2027-04-10",
+  "source": "organiser:thehimalayanexpedition.in",
+  "url": "https://thehimalayanexpedition.in/",
+  "organiser": null,
+  "end": null,
+  "city": null,
+  "state": "Himachal Pradesh",
+  "terrain": "trail",
+  "distancesKm": [
+   15,
+   26.5,
+   33,
+   55,
+   100
+  ],
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regUrl": "https://thehimalayanexpedition.in/",
+  "priceFromInr": null,
+  "regStatus": "unknown",
+  "perDistanceClose": [],
+  "sourceUrl": "https://thehimalayanexpedition.in/",
+  "sources": [
+   "organiser:thehimalayanexpedition.in"
+  ],
+  "id": "adventure-treks-trail-runs-in-himachal-pradesh-2027",
+  "thumb": "thumbs/adventure-treks-trail-runs-in-himachal-pradesh-2027.webp",
+  "thumbCredit": "https://thehimalayanexpedition.in/",
+  "cutoffs": [
+   {
+    "km": null,
+    "hours": 4.5
+   },
+   {
+    "km": null,
+    "hours": 7.0
+   },
+   {
+    "km": null,
+    "hours": 12.0
+   },
+   {
+    "km": null,
+    "hours": 26.0
+   }
+  ],
+  "detailsFrom": "https://thehimalayanexpedition.in/the-silk-route-ultra-trail/",
+  "expected": false,
+  "dateNote": null
+ },
+ {
   "name": "Silk Route Ultra Trail",
   "start": "2027-04-10",
   "source": "capitaltrails",
@@ -4864,7 +5038,7 @@
   "detailsFrom": "https://ultraracecalendar.com/events/3628/the-silk-route-ultra-trail/",
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "credentials": {
      "f": 0.4,
@@ -5017,7 +5191,7 @@
   "detailsFrom": "https://ultraracecalendar.com/calendar/all/ultras/india/",
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "credentials": {
      "f": 0.4,
@@ -5083,7 +5257,7 @@
   "detailsFrom": "https://bookmyrace.in/events/deathman-the-mountain-trail-2027-2nd-edition",
   "score": {
    "v": 42,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "record": {
      "f": 0.3,
@@ -5214,7 +5388,7 @@
   "detailsFrom": "https://www.capitaltrails.in/trail-races-in-india/hanumangarh-epic",
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "record": {
      "f": 1.0,
@@ -5227,7 +5401,7 @@
       {
        "t": "2026 edition ran on its announced date, 25 Dec 2026",
        "u": "https://www.capitaltrails.in/trail-races-in-india/hanumangarh-epic",
-       "d": "2026-12-14"
+       "d": "2026-12-18"
       }
      ]
     }
@@ -5266,7 +5440,7 @@
   "detailsFrom": "https://ultraracecalendar.com/events/6256/patnitop-marathon/",
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "credentials": {
      "f": 0.4,
@@ -5356,7 +5530,7 @@
   "detailsFrom": "https://bisonultra.com/tandc.html",
   "score": {
    "v": 73,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "record": {
      "f": 0.95,
@@ -5414,7 +5588,7 @@
   "detailsFrom": "https://www.capitaltrails.in/trail-races-in-india/mana-pass-challenge",
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "record": {
      "f": 1.0,
@@ -5427,7 +5601,7 @@
       {
        "t": "2026 edition ran on its announced date, 25 Dec 2026",
        "u": "https://www.capitaltrails.in/trail-races-in-india/mana-pass-challenge",
-       "d": "2026-12-14"
+       "d": "2026-12-18"
       }
      ]
     }
@@ -5539,7 +5713,7 @@
   "detailsFrom": "https://ladakhumlinglachallenge.sarmang.com/",
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "credentials": {
      "f": 0.3,
@@ -5591,7 +5765,7 @@
   "detailsFrom": "https://ladakhumlinglachallenge.sarmang.com/race-policies.php",
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "credentials": {
      "f": 0.3,
@@ -5668,7 +5842,7 @@
   "thumbCredit": null,
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "record": {
      "f": 1.0,
@@ -5681,7 +5855,7 @@
       {
        "t": "2026 edition ran on its announced date, 25 Dec 2026",
        "u": "https://www.capitaltrails.in/trail-races-in-india/lalkot",
-       "d": "2026-12-14"
+       "d": "2026-12-18"
       }
      ]
     }
@@ -5749,7 +5923,7 @@
   "thumbCredit": null,
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "record": {
      "f": 1.0,
@@ -5762,7 +5936,7 @@
       {
        "t": "2026 edition ran on its announced date, 25 Dec 2026",
        "u": "https://www.capitaltrails.in/trail-races-in-india/ladakh-umlingla-challange",
-       "d": "2026-12-14"
+       "d": "2026-12-18"
       }
      ]
     }
@@ -5800,7 +5974,7 @@
   "detailsFrom": "https://ultraracecalendar.com/calendar/all/ultras/india/",
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "credentials": {
      "f": 0.4,
@@ -5846,7 +6020,7 @@
   "detailsFrom": "https://ultraracecalendar.com/events/7418/rajdari-monsoon-ultra-ultrawarrior/",
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "credentials": {
      "f": 0.4,
@@ -5902,7 +6076,7 @@
   "thumbCredit": "https://bookmyrace.in/events/deathman-the-jungle-run-125-km-rohtas",
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "credentials": {
      "f": 0.6,
@@ -5977,7 +6151,7 @@
   "detailsFrom": "https://laultra.in/",
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "record": {
      "f": 1.0,
@@ -6063,7 +6237,7 @@
   "detailsFrom": "https://ladakhmarathon.com/races/silk-route-ultra/",
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "credentials": {
      "f": 1.0,
@@ -6130,7 +6304,7 @@
   "detailsFrom": "https://ladakhmarathon.com/races/khardung-la-challenge/",
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "credentials": {
      "f": 1.0,
@@ -6223,7 +6397,7 @@
   "detailsFrom": "https://www.capitaltrails.in/trail-races-in-india/belagavi-hill-survival-challenge",
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "record": {
      "f": 1.0,
@@ -6236,7 +6410,7 @@
       {
        "t": "2026 edition ran on its announced date, 25 Dec 2026",
        "u": "https://www.capitaltrails.in/trail-races-in-india/belagavi-hill-survival-challenge",
-       "d": "2026-12-14"
+       "d": "2026-12-18"
       }
      ]
     }
@@ -6276,7 +6450,7 @@
   "detailsFrom": "https://www.capitaltrails.in/trail-races-in-india/himalayan-100-mile-stage-race",
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "record": {
      "f": 1.0,
@@ -6289,7 +6463,7 @@
       {
        "t": "2026 edition ran on its announced date, 25 Dec 2026",
        "u": "https://www.capitaltrails.in/trail-races-in-india/himalayan-100-mile-stage-race",
-       "d": "2026-12-14"
+       "d": "2026-12-18"
       }
      ]
     }
@@ -6454,7 +6628,7 @@
   "detailsFrom": "https://www.capitaltrails.in/trail-races-in-india/sohna",
   "score": {
    "v": null,
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "groups": {
     "record": {
      "f": 1.0,
@@ -6467,7 +6641,7 @@
       {
        "t": "2026 edition ran on its announced date, 25 Dec 2026",
        "u": "https://www.capitaltrails.in/trail-races-in-india/sohna",
-       "d": "2026-12-14"
+       "d": "2026-12-18"
       }
      ]
     }

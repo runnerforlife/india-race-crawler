@@ -82,11 +82,6 @@
   "details": {},
   "from": null
  },
- "sbi-green-marathon-s7-hyderabad-2026": {
-  "checked": "2026-12-14",
-  "details": {},
-  "from": null
- },
  "tsw25k-2026": {
   "checked": "2026-12-14",
   "details": {},
@@ -815,5 +810,63 @@
    "elevationGainM": 500
   },
   "from": "https://www.capitaltrails.in/trail-races-in-india/sohna"
+ },
+ "i-run-goa-marathon-2027": {
+  "checked": "2026-12-18",
+  "details": {},
+  "from": null
+ },
+ "kids-parents-run-indore-first-ever-miniathon-2027": {
+  "checked": "2026-12-18",
+  "details": {},
+  "from": null
+ },
+ "schedule-2027": {
+  "checked": "2026-12-18",
+  "details": {
+   "cutoffs": [
+    {
+     "km": null,
+     "hours": 4.5
+    },
+    {
+     "km": null,
+     "hours": 7.0
+    },
+    {
+     "km": null,
+     "hours": 12.0
+    },
+    {
+     "km": null,
+     "hours": 26.0
+    }
+   ]
+  },
+  "from": "https://thehimalayanexpedition.in/the-silk-route-ultra-trail/"
+ },
+ "adventure-treks-trail-runs-in-himachal-pradesh-2027": {
+  "checked": "2026-12-18",
+  "details": {
+   "cutoffs": [
+    {
+     "km": null,
+     "hours": 4.5
+    },
+    {
+     "km": null,
+     "hours": 7.0
+    },
+    {
+     "km": null,
+     "hours": 12.0
+    },
+    {
+     "km": null,
+     "hours": 26.0
+    }
+   ]
+  },
+  "from": "https://thehimalayanexpedition.in/the-silk-route-ultra-trail/"
  }
 }
