@@ -1,5 +1,5 @@
 {
- "ranAt": "2026-12-18T07:34:14+00:00",
+ "ranAt": "2026-12-19T06:09:29+00:00",
  "recordsFound": 157,
  "upcomingRaces": 119,
  "withConfirmedRegClose": 28,
@@ -16,9 +16,9 @@
   "zenmountain": 2,
   "district": 228,
   "bookmyrace": 36,
-  "capitaltrails": 204,
+  "capitaltrails": 160,
   "ultraracecalendar": 3,
-  "organisers": 881
+  "organisers": 851
  },
  "skipped": {
   "https://cdn.district.in/sitemap/event-detail-pages.xml": "disallowed by robots.txt",
@@ -132,13 +132,13 @@
  "reviewCandidates": 33,
  "knownAnnualRaces": 147,
  "thumbs": {
-  "made": 2,
-  "reused": 18,
+  "made": 0,
+  "reused": 20,
   "sharedSkipped": 6,
   "withThumb": 20
  },
  "details": {
-  "pagesRead": 4,
+  "pagesRead": 0,
   "elevationGainM": 45,
   "cutoffs": 12,
   "itraPoints": 4,
@@ -147,7 +147,7 @@
   "courseCert": 5
  },
  "scores": {
-  "pagesRead": 4,
+  "pagesRead": 0,
   "redditSearches": 0,
   "resultsMatched": 0,
   "scored": 14,
