@@ -1020,10 +1020,10 @@
    161,
    167
   ],
-  "regClose": null,
-  "regCloseConfirmed": false,
-  "regCloseBasis": "none",
-  "regUrl": "https://kheldwar.com/event/araku-ultra",
+  "regClose": "2027-02-02",
+  "regCloseConfirmed": true,
+  "regCloseBasis": "ticket_sale_end",
+  "regUrl": "https://www.zenmountain.in/event/araku-ultra",
   "priceFromInr": null,
   "regStatus": "open",
   "perDistanceClose": [],
@@ -1809,5 +1809,46 @@
    10,
    21.1
   ]
+ },
+ {
+  "source": "manual",
+  "terrain": "road",
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regStatus": "unknown",
+  "name": "Mathrubhumi India VKC Kozhikode Marathon",
+  "organiser": "Mathrubhumi",
+  "start": "2027-01-10",
+  "city": "Kozhikode",
+  "state": "Kerala",
+  "distancesKm": [
+   5,
+   10,
+   21.1
+  ],
+  "url": "https://www.kozhikodemarathon.in/",
+  "sourceUrl": "https://www.zenmountain.in/event/vkc-kozhhikode-marathon"
+ },
+ {
+  "source": "manual",
+  "terrain": "road",
+  "regClose": null,
+  "regCloseConfirmed": false,
+  "regCloseBasis": "none",
+  "regStatus": "unknown",
+  "name": "JBG Durgapur Marathon",
+  "organiser": "Jai Balajii Group",
+  "start": "2027-01-17",
+  "city": "Durgapur",
+  "state": "West Bengal",
+  "distancesKm": [
+   2,
+   5,
+   10,
+   21.1
+  ],
+  "url": "https://www.jbgdurgapurmarathon.com/",
+  "sourceUrl": "https://www.zenmountain.in/event/jbg-durgapur-marathon"
  }
 ]
